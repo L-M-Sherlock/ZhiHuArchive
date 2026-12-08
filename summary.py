@@ -604,6 +604,11 @@ html_content = (
             box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.35);
             border-radius: 6px;
         }
+        .locked {
+            background-color: #dbeafe;
+            border-bottom-color: rgba(37, 99, 235, 0.45);
+            color: #1e3a5f;
+        }
         .censored {
             background-color: #fef08a;
             border-bottom-color: rgba(202, 138, 4, 0.6);
@@ -613,13 +618,6 @@ html_content = (
             background-color: #fed7aa;
             border-bottom-color: rgba(234, 88, 12, 0.65);
             color: #7c2d12;
-        }
-
-        .locked-marker {
-            color: #1e3a5f;
-            background-color: #dbeafe;
-            padding: 0.1em 0.3em;
-            border-radius: 4px;
         }
 
         /* Tab styles */
@@ -730,9 +728,10 @@ for answer in sorted(answers, key=favorite_sort_key, reverse=True):
     )
     answer_path = f"/answer/{answer['file_stem']}"
     question_id = str(answer.get("question", {}).get("id", ""))
+    is_locked = question_id in locked_questions
     locked_marker = (
-        ' <span class="locked-marker" title="知乎暂不支持新增和更新回答">(locked)</span>'
-        if question_id in locked_questions
+        ' <span title="知乎暂不支持新增和更新回答">(locked)</span>'
+        if is_locked
         else ""
     )
     is_censored = censorship_data.get(answer_path, False)
@@ -740,6 +739,7 @@ for answer in sorted(answers, key=favorite_sort_key, reverse=True):
     link_classes = " ".join(
         name
         for name, enabled in (
+            ("locked", is_locked),
             ("censored", is_censored),
             ("restored", restoration is not None),
         )
