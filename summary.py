@@ -15,6 +15,9 @@ with open("censorship.json", "r", encoding="utf-8") as f:
 with open("restorations.json", "r", encoding="utf-8") as f:
     restorations_data = json.load(f)
 
+with open("question_locks.json", "r", encoding="utf-8") as f:
+    locked_questions = set(json.load(f))
+
 with open("favorite_counts.json", "r", encoding="utf-8") as f:
     favorite_counts = {path: count for path, (_, count) in json.load(f).items()}
 
@@ -612,6 +615,13 @@ html_content = (
             color: #7c2d12;
         }
 
+        .locked-marker {
+            color: #1e3a5f;
+            background-color: #dbeafe;
+            padding: 0.1em 0.3em;
+            border-radius: 4px;
+        }
+
         /* Tab styles */
         .tabs { margin-bottom: 20px; }
         .tab-button {
@@ -719,6 +729,12 @@ for answer in sorted(answers, key=favorite_sort_key, reverse=True):
         else "Untitled"
     )
     answer_path = f"/answer/{answer['file_stem']}"
+    question_id = str(answer.get("question", {}).get("id", ""))
+    locked_marker = (
+        ' <span class="locked-marker" title="知乎暂不支持新增和更新回答">(locked)</span>'
+        if question_id in locked_questions
+        else ""
+    )
     is_censored = censorship_data.get(answer_path, False)
     restoration = restorations_data.get(answer_path)
     link_classes = " ".join(
@@ -734,7 +750,7 @@ for answer in sorted(answers, key=favorite_sort_key, reverse=True):
 
     html_content += f"""
         <div class="item">
-            <a href="./{answer['file_stem']}.html" class="{link_classes}" target="_blank" rel="noopener noreferrer">{question_title}{censored_text}{restored_text}</a>
+            <a href="./{answer['file_stem']}.html" class="{link_classes}" target="_blank" rel="noopener noreferrer">{question_title}{censored_text}{restored_text}{locked_marker}</a>
             <span class="votes">({favorite_label(answer['favorite_count'])} · {answer['voteup_count']} 赞同)</span>
             <span class="created_time">({datetime.fromtimestamp(answer['created_time']).strftime('%Y-%m-%d')})</span>
         </div>

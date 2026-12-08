@@ -19,6 +19,9 @@ AUTHOR_PROFILE_URLS = {
 with open("restorations.json", "r", encoding="utf-8") as f:
     restorations_data = json.load(f)
 
+with open("question_locks.json", "r", encoding="utf-8") as f:
+    locked_questions = set(json.load(f))
+
 article_ids = [file.stem for file in Path("./article").glob("*.json")]
 answer_ids = [file.stem for file in Path("./answer").glob("*.json")]
 
@@ -756,6 +759,12 @@ def fill_answer_template(
         question_block = question_template.replace(
             '${"question"}',
             process_content(question_detail),
+        )
+    if str(data["question"].get("id", "")) in locked_questions:
+        question_block += (
+            '<aside class="archive-lock-notice" data-pagefind-ignore>'
+            '<p><strong>locked</strong> · 知乎暂不支持在此问题下新增和更新回答。</p>'
+            '</aside>'
         )
     archive_url_value = archive_url(file.stem)
     source_url_value = source_url(data, file.stem)
