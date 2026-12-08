@@ -1,0 +1,357 @@
+{
+  "id": "2108218071651464179",
+  "title": "打造更好的胡特奖",
+  "type": "article",
+  "article_type": "normal",
+  "excerpt_title": "",
+  "url": "https://api.zhihu.com/articles/2108218071651464179",
+  "image_url": "https://pic1.zhimg.com/v2-c6d37942e609b41fecc892b12eb35e3a_720w.jpg?source=172ae18b",
+  "title_image": "https://pic1.zhimg.com/v2-c6d37942e609b41fecc892b12eb35e3a_720w.jpg?source=172ae18b",
+  "excerpt": "胡特奖（Hutter Prize）通过将模型体积计入成本，巧妙地防止了作弊行为；但正是这一规则，如今却将现代 AI 赖以进步的「规模化范式」排除在外。一个行之有效的继任方案应当在固定推理算力的前提下，评估模型对未来文本的增量预测信息，并允许参赛者继承往届…",
+  "created": 1795421519,
+  "updated": 1795421519,
+  "author": {
+    "is_followed": false,
+    "avatar_url_template": "https://pic1.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6.jpg?source=172ae18b",
+    "uid": "1521893281407864832",
+    "user_type": "people",
+    "is_following": false,
+    "url_token": "JarrettYe",
+    "id": "3c9990a12cdbcd92e20b1387b160f0a3",
+    "description": "本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+    "name": "Jarrett Ye",
+    "is_advertiser": false,
+    "headline": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。\n本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+    "gender": 1,
+    "url": "https://api.zhihu.com/people/3c9990a12cdbcd92e20b1387b160f0a3",
+    "avatar_url": "https://picx.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6_l.jpg?source=172ae18b",
+    "is_org": false,
+    "type": "people",
+    "badge": [],
+    "badge_v2": {
+      "title": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。\n本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+      "merged_badges": [],
+      "detail_badges": [],
+      "icon": "",
+      "night_icon": ""
+    },
+    "exposed_medal": {
+      "medal_id": "1463836052717301760",
+      "medal_name": "知「势」之星",
+      "avatar_url": "https://pic1.zhimg.com/v2-e66f695db706a1c8c79b8097c1565da2_r.png?source=172ae18b",
+      "mini_avatar_url": "https://picx.zhimg.com/v2-e66f695db706a1c8c79b8097c1565da2_l.png?source=172ae18b",
+      "description": "「知势榜」上榜答主即可获得",
+      "medal_avatar_frame": ""
+    }
+  },
+  "comment_permission": "all",
+  "copyright_permission": "need_review",
+  "state": "published",
+  "ip_info": "广东",
+  "image_width": 1200,
+  "image_height": 1200,
+  "content": "<p data-pid=\"VJx-M47_\">胡特奖（Hutter Prize）通过将模型体积计入成本，巧妙地防止了作弊行为；但正是这一规则，如今却将现代 AI 赖以进步的「规模化范式」排除在外。一个行之有效的继任方案应当在固定推理算力的前提下，评估模型对未来文本的增量预测信息，并允许参赛者继承往届获胜者的预测结果。</p><h2>摘要</h2><blockquote data-pid=\"APJ4O2dS\"> 「智能可归结为预测，预测可归结为压缩」，<a href=\"https://link.zhihu.com/?target=https%3A//en.wikipedia.org/wiki/Hutter_Prize\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">胡特奖</a>把这一理念体现得最为纯粹、彻底。 该奖项以<a href=\"https://link.zhihu.com/?target=https%3A//en.wikipedia.org/wiki/English_Wikipedia\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">英文维基百科</a>为测试语料，把参赛模型的体积与残差大小一并计入成本，极其巧妙地杜绝了死记硬背。<br/> 然而，正是这条在理论上极为优美的规则，如今却让胡特奖脱离了实际。 现代 AI 之所以不断进步，靠的是大模型、大语料和大规模硬件加速；而围绕 1GB 语料与单核 CPU 构建的基准测试，从机制设计上就几乎把这条路线拒之门外了。<br/> 要想打造真正实用的后继测试，就不该再问「你的解压程序有多小？」，而应该问：「限定推理算力，面对真正的未来文本，你能在现有最佳系统之上多贡献多少预测信息？」这需要两项改动：一是留出未来的新增数据做评测；二是把当前擂主的预测结果传递下去，让参赛者直接继承前人耗费算力得出的成果，不必反复重头摸索、重复买单。<br/> 这样一来，它就不再是一场理论上无懈可击、对下游研究却毫无影响的玩具级压缩比赛， 而会成为一个全新的基准：在样本外的未来数据上，直接以超越当前顶尖水平的新增比特数来衡量成绩。</blockquote><p data-pid=\"KH_veBuI\">AI 预测基准一旦选错了考察的技术范式，就会彻底失灵。 胡特奖大概是最典型的例子：理论上无懈可击，却困在规模定律（Scaling Laws）错误的一侧，成了无人问津的孤岛。</p><h2>构思巧妙，却偏离了方向</h2><p data-pid=\"OUZoo_s2\"><b>苛刻的规则。</b> 胡特奖围绕固定为 1GB 的维基百科快照 <code>enwik9</code> 展开。 评测对参赛程序的资源限制极为严格，官方<a href=\"https://link.zhihu.com/?target=http%3A//prize.hutter1.net/hfaq.htm\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">常见问题</a>和<a href=\"https://link.zhihu.com/?target=http%3A//prize.hutter1.net/hrules.htm\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">比赛规则</a>规定只能使用大约单核 CPU、不到 10GB 内存和不到 100GB 临时磁盘空间；此外，计入最终成绩的不只是压缩后的文件大小，还包括解压程序本身的体积。</p><p data-pid=\"iBBDqOZu\"><b>高明之处。</b> 这就彻底扭转了常规基准测试容易让人钻空子的弊病。 靠死记硬背答案来“作弊”的系统赢不了比赛，因为它只是把答案从压缩输出转移到了模型内部，放哪边都要占体积、扣分数。 用<a href=\"https://link.zhihu.com/?target=https%3A//en.wikipedia.org/wiki/Kolmogorov_complexity\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">柯尔莫哥洛夫复杂度</a>来解释，胡特奖追求的是最短总描述长度，而不仅是最低预测损失。</p><p data-pid=\"vFjfOY6y\"><b>缺乏影响力。</b> 问题不在于这个目标本身有漏洞， 而在于二十年过去了，主流 AI 的发展几乎完全没受它影响。 历届夺冠方案的演进路线，看着更像是在极限压榨底层性能的<a href=\"https://link.zhihu.com/?target=https%3A//en.wikipedia.org/wiki/demo_scene\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">极客演示圈（demoscene）</a>，而与孕育出当代<a href=\"https://link.zhihu.com/?target=https%3A//en.wikipedia.org/wiki/Large_language_model\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">大语言模型（LLM）</a>的研究路线相去甚远。 这个奖项最持久的贡献，恐怕就是留下了 <code>enwik8</code> 和 <code>enwik9</code> 这两个顺手的数据集，供其他研究人员做基线测试。</p><h2>规模扩张打破了原有逻辑</h2><p data-pid=\"T2fYJ82B\"><b>量级错位。</b> 这项基准测试讲究的是用小巧的程序在细枝末节上抠效率； 而当代 AI 奉行的法则，是用海量语料训练过度参数化的巨型模型，靠规模碾压小而巧的算法。 早在 GPT-3 时期，模型的体量就已远超 <code>enwik9</code> 的规模 <a href=\"https://link.zhihu.com/?target=https%3A//arxiv.org/abs/2005.14165%23openai\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">Brown et al 2020</a>；如今的 <a href=\"https://link.zhihu.com/?target=https%3A//openai.com/gpt-5/\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">GPT-5</a> 更是延续了这一趋势，丝毫没有掉头的迹象。</p><p data-pid=\"74dkuIh4\"><b>为模型体积买单。</b> 评测语料只有 1GB，一旦把模型体积也算作开销，真正实用的大模型几乎就会自动出局。 几百 GB 乃至更大的模型，要想赚回自身多占用的体积，要么得在每个输入字节上省下高得离谱的空间，要么得有大得离谱的评测文本。 如果模型体积增加 1TB，而处理每个输入字节能多省 0.01 比特，那么至少要压缩约 800TB 的文本才能回本。[1] 死抠胡特奖的字面规则，像 GPT-5 这样的模型算下来甚至比原样输出文件的 <code>cat</code> 命令还要“蠢”。</p><p data-pid=\"qXKl1wqh\"><b>放宽限制后的转变。</b> 限制条件一旦改变会发生什么，其实已经初现端倪。 Mahoney 创办的<a href=\"https://link.zhihu.com/?target=https%3A//www.mattmahoney.net/dc/text.html\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">大型文本压缩基准测试（Large Text Compression Benchmark）</a>突破了胡特奖的严格限制，Bellard 开发的 <code><a href=\"https://link.zhihu.com/?target=https%3A//bellard.org/nncp/\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">nncp</a></code> 便在那里拔得头筹。 在 <code>nncp v2</code> 的技术报告中，Bellard 仅用单张 GPU 运行 5600 万参数的 Transformer 模型，就在 <code>enwik9</code> 上击败了 CMIX <a href=\"https://link.zhihu.com/?target=https%3A//bellard.org/nncp/nncp_v2.pdf%23page%3D4\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">Bellard 2021</a>。 硬件束缚一经放宽，这项基准测试立刻向现代机器学习靠拢。</p><h2>预测未来的文本</h2><p data-pid=\"2Ox91qzP\"><b>体积惩罚规则。</b> 能不能对模型体积的惩罚规则小修小补一番，既允许数 GB 乃至更大的模型参赛，又不至于让死记硬背变得轻而易举？ 恐怕很难。 原有规则之所以巧妙，正是因为它把作弊问题彻底转化成了描述长度问题；可一旦算力受到限制，原本隐藏的常数因子就会占主导地位。 一段小程序在理论上的复杂度也许比巨型模型更低，但要是需要耗费漫长得离谱的时间才能找到并利用数据中的规律，那它照样毫无用处。</p><p data-pid=\"_WKcdsDy\"><b>新的防作弊机制。</b> 因此，防止过拟合的机制必须彻底更换。 最顺理成章的替代方案是按时间留出评测集：让参赛系统在公开的维基百科历史快照上训练，再用随后一个月或一年内新产生的编辑内容来评测。 这样一来，靠抄答案作弊在最字面的意义上成了不可能的事，因为答案根本还没诞生。</p><p data-pid=\"TDorIsnK\"><b>更有价值的目标。</b> 这也让比赛任务本身变得更有意思。 预测一份静止不变的百科全书，主要考察的是局部的文本统计规律；而预测百科全书在未来的修改，考察的则是系统对现实世界的认知模型（world model）。 哪些话题会扩充？ 哪些事实会过时？ 哪些词条会因为现实世界的变迁而重新修订？</p><p data-pid=\"eaE4CcnG\"><b>滚动评测。</b> 在实际操作中，参赛者提交的模型会先行封存，由主办方在规定的虚拟机与硬件加速预算下定期运行（比如每月一次），并按年度累计成绩颁奖。 既然参赛者提交前就已经掌握了原有的百科文本，最合理的预测对象就不再是整份语料库的下一个原始字节，而是提交之后各个词条的新增差异（diff）；评测前还可以做些简单的质量过滤，剔除恶意破坏和明显的编辑战内容。 后续还可以纳入 <a href=\"https://link.zhihu.com/?target=https%3A//en.wikipedia.org/wiki/arXiv\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">arXiv</a> 或<a href=\"https://link.zhihu.com/?target=https%3A//en.wikipedia.org/wiki/Wikidata\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">维基数据（Wikidata）</a>等高质量辅助数据源。 这么改还能让比赛更容易向外界宣传：比起「压缩几十年前的 <code>enwik9</code> 文件」，显然是「在预测今年维基百科的修改上击败 GPT-5」更能吸引眼球。</p><h2>汇聚所有算力</h2><p data-pid=\"SeOqK28D\"><b>从零开始。</b> 单靠上述改动还不够。 如果每位参赛者都必须从头构建系统，独自面对未来的文本，整个基准测试依然是在浪费算力。 现代机器学习之所以能不断进步，一定程度上是因为模型之间能借助<a href=\"https://link.zhihu.com/?target=https%3A//en.wikipedia.org/wiki/knowledge_distillation\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">知识蒸馏</a>和<a href=\"https://link.zhihu.com/?target=https%3A//en.wikipedia.org/wiki/Ensemble_learning\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">集成学习</a>互相借力，而不是由每个实验室把显而易见的基础规律反反复复重学一遍。</p><p data-pid=\"_dCzEZ3r\"><b>免费的基线。</b> 因此，基准测试应该把当前擂主的预测结果当作辅助信息公开出来。 最利落的实现方式，是按比特或按词元（token）把擂主的预测值与真实数据交错排列，但只针对真实数据给参赛模型打分。 这样一来，任何参赛者只要照抄擂主的预测，就能立刻追平最高分；而超出这一基线的部分，才是实打实的新增信息。 这相当于用学习的方式做<a href=\"https://link.zhihu.com/?target=https%3A//en.wikipedia.org/wiki/context_mixing\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">上下文混合（context mixing）</a>：擂主提供一条相关的数据流，参赛模型则学会何时采信它。</p><p data-pid=\"FFQ2zW-I\"><b>搜寻残差信号。</b> 比赛由此变成了明确针对残差信号的搜寻。 简陋的传统压缩器可以把这条辅助通道当作普通的相关数据流来用，神经网络模型则能从中学会更有条理的纠错方式。 无论采用哪种方式，最终得分衡量的都是「比当前最佳系统多预测出多少比特」，而不是「把前人花过的训练成本重新掏一遍之后得到的总成绩」。</p><p data-pid=\"BSwOI-gI\"><b>不再单纯拼规模。</b> 在这样的机制下，单纯堆砌规模的作用就没那么大了。 模型就算再大，如果只是复现擂主已有的答案，贡献也是零；只有找出擂主仍在犯的错误，才能拿到更高的分数。 这离我们真正关心的研究问题就近得多了。</p><h2>可行的扩展方向</h2><p data-pid=\"jQ7eYSXs\">扩展方向：一旦基准测试围绕「未来数据」和「继承基线」完成重构，多样性奖励、集成擂主以及额外语料库等设计就能顺理成章地融入其中。</p><p data-pid=\"taXoao7T\">有两项延伸设计尤为自然。</p><p data-pid=\"zLJFRURF\">首先，除了考核总体对数损失（log-loss），奖项还可以专门奖励那些与众不同的准确预测。 如果某个模型准确预测出了所有对手都没猜中的冷门比特，就可以获得一小笔额外加分；这既借鉴了<a href=\"https://link.zhihu.com/?target=https%3A//gwern.net/doc/reinforcement-learning/exploration/2011-lehman.pdf\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">新颖性搜索（novelty search）</a>的思路，又不会取代核心指标。</p><p data-pid=\"Vfy6cCEv\">其次，“擂主”未必非得是单一模型。 它完全可以由近期表现最好的几个参赛模型集成而来，每隔一段时间再蒸馏回一个便于部署的基线模型。 如此一来，这项基准测试本身就会演化成一个由竞赛孕育的混合专家系统（MoE）：不是靠委员会拍板拼凑，而是由各方在竞争与协作中共同构建。</p><h2>奖励新增比特</h2><p data-pid=\"ZfWQGW81\"><b>正确的衡量标准。</b> 排行榜上最合理的度量单位，不该是「玩具语料库上体积最小的解压程序」， 而应当是在限定推理算力的前提下，用真正处于样本外的未来文本做检验，看参赛者「在当前最佳系统的基础上多贡献了多少预测信息」。 这个目标依然贴合「智能即预测」的初心，但它顺应了现代 AI 讲求规模化与成果复用的发展规律，不再与之背道而驰。</p><p data-pid=\"2TSZ5esz\"><b>真正实用的基准。</b> 胡特奖若是能按此改版，就不再是一条空有理论之美的死胡同。 在这项新的基准测试中，哪怕只是微小的提升也极具价值，因为每一分进步都代表着实实在在的新信息。 这样的比赛，当代机器学习研究人员恐怕才会真正放在心上。</p><h2>尾注</h2><p data-pid=\"1_U4ZSSN\">[1] 每处理一个输入字节节省 0.01 比特，相当于每输入 1 字节节省 0.00125 字节。因此，要想抵消 1TB 的额外模型体积，大约需要处理 8 × 10¹⁴ 字节的输入文本。</p><hr/><blockquote data-pid=\"TpBLfitd\"><a href=\"https://link.zhihu.com/?target=http%3A//paratranz.cn/projects/3131\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">Thoughts Memo</a> 汉化组译制<br/>感谢主要译者 gemini-4-argon，校对 Jarrett Ye<br/>原文：<a href=\"https://link.zhihu.com/?target=https%3A//gwern.net/hutter-prize\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">“Towards a Better Hutter Prize”, by Gwern · Gwern.net</a><br/>初版于 2026 年 1 月 22 日；最后更新于 2026 年 3 月 10 日。<br/>Gwern 将本文标记为“完稿”，认为文中提议“可行”，重要程度评为 5/10。</blockquote>",
+  "content_need_truncated": false,
+  "force_login_when_click_read_more": false,
+  "admin_closed_comment": false,
+  "topics": [
+    {
+      "url": "https://api.zhihu.com/topics/19594552",
+      "type": "topic",
+      "id": "19594552",
+      "name": "压缩"
+    },
+    {
+      "url": "https://api.zhihu.com/topics/19551275",
+      "type": "topic",
+      "id": "19551275",
+      "name": "人工智能"
+    },
+    {
+      "url": "https://api.zhihu.com/topics/19577915",
+      "type": "topic",
+      "id": "19577915",
+      "name": "预测"
+    }
+  ],
+  "voteup_count": 9,
+  "voting": 0,
+  "heavy_up_status": "allow_heavy_up",
+  "column": {
+    "description": "",
+    "can_manage": true,
+    "intro": "<p>一个以其对各种复杂主题进行深入、数据驱动且常带有实验性质的长篇分析而著称的在线知识库。</p>",
+    "is_following": false,
+    "url_token": "c_1852018338747789312",
+    "id": "c_1852018338747789312",
+    "articles_count": 56,
+    "accept_submission": true,
+    "title": "Gwern Branwen",
+    "url": "https://api.zhihu.com/columns/c_1852018338747789312",
+    "comment_permission": "all",
+    "created": 1734335580,
+    "updated": 1748398995,
+    "image_url": "https://pica.zhimg.com/v2-4b910985349d5659b0bf280706fc6fa6_720w.jpg?source=172ae18b",
+    "author": {
+      "is_followed": false,
+      "avatar_url_template": "https://pica.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6.jpg?source=172ae18b",
+      "uid": "1521893281407864832",
+      "user_type": "people",
+      "is_following": false,
+      "url_token": "JarrettYe",
+      "id": "3c9990a12cdbcd92e20b1387b160f0a3",
+      "description": "本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+      "name": "Jarrett Ye",
+      "is_advertiser": false,
+      "headline": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。\n本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+      "gender": 1,
+      "url": "https://api.zhihu.com/people/3c9990a12cdbcd92e20b1387b160f0a3",
+      "avatar_url": "https://picx.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6_l.jpg?source=172ae18b",
+      "is_org": false,
+      "type": "people",
+      "badge_v2": {
+        "title": "",
+        "merged_badges": [],
+        "detail_badges": [],
+        "icon": "",
+        "night_icon": ""
+      }
+    },
+    "followers": 126,
+    "type": "column",
+    "column_type": "normal"
+  },
+  "comment_count": 0,
+  "contributions": [
+    {
+      "id": 55010052,
+      "state": "accepted",
+      "type": "first_publish",
+      "column": {
+        "description": "",
+        "can_manage": true,
+        "intro": "<p>一个以其对各种复杂主题进行深入、数据驱动且常带有实验性质的长篇分析而著称的在线知识库。</p>",
+        "is_following": false,
+        "url_token": "c_1852018338747789312",
+        "id": "c_1852018338747789312",
+        "articles_count": 56,
+        "accept_submission": true,
+        "title": "Gwern Branwen",
+        "url": "https://api.zhihu.com/columns/c_1852018338747789312",
+        "comment_permission": "all",
+        "created": 1734335580,
+        "updated": 1748398995,
+        "image_url": "https://pica.zhimg.com/v2-4b910985349d5659b0bf280706fc6fa6_720w.jpg?source=172ae18b",
+        "author": {
+          "is_followed": false,
+          "avatar_url_template": "https://pica.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6.jpg?source=172ae18b",
+          "uid": "1521893281407864832",
+          "user_type": "people",
+          "is_following": false,
+          "url_token": "JarrettYe",
+          "id": "3c9990a12cdbcd92e20b1387b160f0a3",
+          "description": "本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+          "name": "Jarrett Ye",
+          "is_advertiser": false,
+          "headline": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。\n本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+          "gender": 1,
+          "url": "https://api.zhihu.com/people/3c9990a12cdbcd92e20b1387b160f0a3",
+          "avatar_url": "https://picx.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6_l.jpg?source=172ae18b",
+          "is_org": false,
+          "type": "people",
+          "badge_v2": {
+            "title": "",
+            "merged_badges": [],
+            "detail_badges": [],
+            "icon": "",
+            "night_icon": ""
+          }
+        },
+        "followers": 126,
+        "type": "column",
+        "column_type": "normal"
+      }
+    }
+  ],
+  "is_title_image_full_screen": false,
+  "upvoted_followees": [],
+  "commercial_info": {
+    "is_commercial": false,
+    "plugin": {}
+  },
+  "suggest_edit": {
+    "status": false,
+    "reason": "",
+    "tip": "",
+    "url": "",
+    "title": ""
+  },
+  "reason": "",
+  "annotation_action": [],
+  "can_tip": false,
+  "can_open_tipjar": true,
+  "tipjarors_count": 0,
+  "is_labeled": false,
+  "has_publishing_draft": false,
+  "is_favorited": false,
+  "favlists_count": 5,
+  "is_normal": true,
+  "status": 0,
+  "activity_topping_info": {
+    "state": "untopped"
+  },
+  "share_text": "打造更好的胡特奖 - 来自知乎专栏「Gwern Branwen」，作者: Jarrett Ye https://zhuanlan.zhihu.com/p/2108218071651464179 （想看更多？下载 @知乎 App：http://weibo.com/p/100404711598 ）",
+  "can_comment": {
+    "status": true,
+    "reason": ""
+  },
+  "linkbox": {
+    "url": "",
+    "category": "",
+    "pic": "",
+    "title": ""
+  },
+  "mcn_fp_show": -1,
+  "is_visible": true,
+  "is_liked": false,
+  "liked_count": 0,
+  "has_column": true,
+  "republishers": [],
+  "is_new_link_card": true,
+  "emoji_reaction": {
+    "like_count": 0,
+    "like_has_set": false
+  },
+  "ab_param": {
+    "qa_hidden_voteup": "",
+    "rs_interest1": "",
+    "zp_zhi_style": ""
+  },
+  "attached_info": "kgIuCgkyODgwODg5ODESEzIxMDgyMTgwNzE2NTE0NjQxNzkYByIKSU1BR0VfVEVYVA==",
+  "share_guide": {
+    "has_positive_bubble": false,
+    "has_time_bubble": false,
+    "hit_share_guide_cluster": false
+  },
+  "settings": {
+    "table_of_contents": {
+      "enabled": true
+    }
+  },
+  "can_reference": false,
+  "reaction_instruction": {},
+  "reaction": {
+    "statistics": {
+      "up_vote_count": 9,
+      "down_vote_count": 0,
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "play_count": 0,
+      "interest_play_count": 0,
+      "favorites": 5,
+      "pv_count": 0,
+      "bullet_count": 0,
+      "applaud_count": 0,
+      "question_follower_count": 0,
+      "question_answer_count": 0,
+      "plaincontent_vote_up_count": 0,
+      "plaincontent_like_count": 0,
+      "img_like_count": {
+        "v2-c6d37942e609b41fecc892b12eb35e3a": 0
+      },
+      "subscribe_count": 0,
+      "republishers": []
+    },
+    "relation": {
+      "is_author": true,
+      "vote": "Neutral",
+      "liked": false,
+      "img_liked": {
+        "v2-c6d37942e609b41fecc892b12eb35e3a": false
+      },
+      "faved": false,
+      "following": false,
+      "subcribed": false,
+      "is_navigator_vote": false,
+      "current_user_is_navigator": false,
+      "vote_next_step": ""
+    },
+    "image_reactions": {
+      "v2-c6d37942e609b41fecc892b12eb35e3a": {
+        "like_count": 0,
+        "is_liked": false
+      }
+    },
+    "share_count_string": ""
+  },
+  "interaction_bar_plugins": [
+    {
+      "type": "comment",
+      "comment": {
+        "enable": true,
+        "placeholder": "发条带图评论"
+      }
+    }
+  ],
+  "bar_plugins_flip_time": 3000,
+  "podcast_audio_enter": {
+    "text": "听内容",
+    "text_color": "MapBrand",
+    "text_size": 13,
+    "action_url": "zhihu://podcast/audio_player/105498835266?contentId=2108218071651464179&contentType=article"
+  },
+  "endorsements": [
+    {
+      "elements": [
+        {
+          "type": "IMAGE",
+          "image_key": "zhicon_icon_24_column_fill",
+          "image_color": {
+            "alpha": 1,
+            "group": "GBL01A"
+          },
+          "width": 16,
+          "height": 16
+        },
+        {
+          "type": "TEXT",
+          "content": "收录于 · Gwern Branwen",
+          "font_size": 13,
+          "font_color": {
+            "alpha": 1,
+            "group": "GBL01A"
+          },
+          "is_bold": false,
+          "max_line": 1
+        },
+        {
+          "type": "IMAGE",
+          "image_key": "zhicon_icon_16_arrow_right",
+          "image_color": {
+            "alpha": 1,
+            "group": "GBL01A"
+          },
+          "width": 12,
+          "height": 12
+        }
+      ],
+      "sub_elements": [],
+      "sub_elements_type": "DESCRIPTION",
+      "background_color": {
+        "alpha": 0.08,
+        "group": "GBL01A"
+      },
+      "action_url": "https://www.zhihu.com/column/c_1852018338747789312",
+      "za": {
+        "block_text": "Column",
+        "type": "text",
+        "text": "收录于 · Gwern Branwen"
+      }
+    }
+  ],
+  "allow_segment_interaction": 1,
+  "is_navigator": false,
+  "navigator_vote": false,
+  "vote_next_step": "vote"
+}

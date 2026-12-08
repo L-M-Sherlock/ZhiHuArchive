@@ -1,0 +1,383 @@
+{
+  "id": "2111100123178717343",
+  "title": "关于《神经网络与深度学习》一书下架的两点思考",
+  "type": "article",
+  "article_type": "normal",
+  "excerpt_title": "",
+  "url": "https://api.zhihu.com/articles/2111100123178717343",
+  "image_url": "https://picx.zhimg.com/v2-1915655d4c7533f90cf168f73e96ffcb_720w.jpg?source=172ae18b",
+  "title_image": "https://picx.zhimg.com/v2-1915655d4c7533f90cf168f73e96ffcb_720w.jpg?source=172ae18b",
+  "excerpt": "这本书写于 2011 年至 2015 年间。当时我预计，基于神经网络的通用人工智能（AGI）系统还要等上好几十年才会问世，届时将造福全人类。我也预料到会有重大挑战，但认为八成会像其他技术一样，随着技术能力的演进，这些挑战也会逐步得到解决。 如今我的看法变…",
+  "created": 1796112253,
+  "updated": 1796112253,
+  "author": {
+    "is_followed": false,
+    "avatar_url_template": "https://pic1.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6.jpg?source=172ae18b",
+    "uid": "1521893281407864832",
+    "user_type": "people",
+    "is_following": false,
+    "url_token": "JarrettYe",
+    "id": "3c9990a12cdbcd92e20b1387b160f0a3",
+    "description": "本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+    "name": "Jarrett Ye",
+    "is_advertiser": false,
+    "headline": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。\n本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+    "gender": 1,
+    "url": "https://api.zhihu.com/people/3c9990a12cdbcd92e20b1387b160f0a3",
+    "avatar_url": "https://picx.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6_l.jpg?source=172ae18b",
+    "is_org": false,
+    "type": "people",
+    "badge": [],
+    "badge_v2": {
+      "title": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。\n本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+      "merged_badges": [],
+      "detail_badges": [],
+      "icon": "",
+      "night_icon": ""
+    },
+    "exposed_medal": {
+      "medal_id": "1463836052717301760",
+      "medal_name": "知「势」之星",
+      "avatar_url": "https://picx.zhimg.com/v2-e66f695db706a1c8c79b8097c1565da2_r.png?source=172ae18b",
+      "mini_avatar_url": "https://pic1.zhimg.com/v2-e66f695db706a1c8c79b8097c1565da2_l.png?source=172ae18b",
+      "description": "「知势榜」上榜答主即可获得",
+      "medal_avatar_frame": ""
+    }
+  },
+  "comment_permission": "all",
+  "copyright_permission": "need_review",
+  "state": "published",
+  "ip_info": "广东",
+  "image_width": 1722,
+  "image_height": 1154,
+  "content": "<p data-pid=\"h_KRbawg\">这本书写于 2011 年至 2015 年间。当时我预计，基于神经网络的通用人工智能（AGI）系统还要等上好几十年才会问世，届时将造福全人类。我也预料到会有重大挑战，但认为八成会像其他技术一样，随着技术能力的演进，这些挑战也会逐步得到解决。</p><p data-pid=\"eI3HWx_l\">如今我的看法变了。各大前沿实验室行事极其鲁莽，促使这类系统以远超我预期的速度狂飙突进[1]，留给人类应对挑战的时间实在太少。这些系统固然会创造（甚至已经在创造）许多奇迹，但也有很大风险会酿成浩劫。各大前沿实验室明明心知肚明，却仍在拿全人类的安危冒险。我为什么这样看，此前已撰文<a href=\"https://link.zhihu.com/?target=https%3A//michaelnotebook.com/tag/xrisk.html\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">详加阐述</a>，最近的一篇是《<a href=\"https://link.zhihu.com/?target=https%3A//michaelnotebook.com/whichfuture/index.html\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">哪种未来？</a><sup data-text=\"哪种未来？\" data-url=\"https://zhuanlan.zhihu.com/p/2110137435258615704\" data-draft-node=\"inline\" data-draft-type=\"reference\" data-numero=\"1\">[1]</sup>》（<i>Which Future?</i>）。下面简短谈两点思考。</p><p data-pid=\"7aOZOktO\">我不愿助长这项事业，哪怕只是帮它培养一丁点人才也不愿意，因此我已将此书下架。</p><p data-pid=\"mnYhKLT0\">迈克尔·尼尔森（Michael Nielsen）</p><p data-pid=\"yoJFTHg4\">2026 年 11 月</p><h2>两点简短思考</h2><p data-pid=\"JyJTjSTb\">下面简短谈两点看法：一是超级人工智能（ASI）威胁的本质，二是从事前沿 AI 研发的道德辩护。</p><h3>威胁的本质</h3><p data-pid=\"4EIjPnH5\">谈及 AI 生存风险，最常见的论点是由尼克·博斯特罗姆（Nick Bostrom）和埃利泽·尤德科夫斯基（Eliezer Yudkowsky）提出的：人类会失去对未来的控制权，落入高级 AI 系统手中[2]。我认为，这种担忧其实是一个更根本问题的特例。那个根本问题就是：自然界中是否潜藏着一些研发起来既容易又廉价，后果却具有毁灭性，而且超出我们防御能力的技术<sup data-text=\"AI 灭绝人类风险在即！数学家该如何是好？！。从历史上看，许多武器历来都是易攻难守。随着越来越多的「魔法」被发现，其中某些类型很可能会具有极端的攻防不对称性。\" data-url=\"https://zhuanlan.zhihu.com/p/2085795301030478053\" data-draft-node=\"inline\" data-draft-type=\"reference\" data-numero=\"2\">[2]</sup>，最终会被我们发掘出来？如果这种技术「进步」步伐缓慢，我们的社会制度或许还能成功建立起防御体系。但 ASI 很可能会在短时间内引爆大批这类破坏性技术，根本不给人类留出足够的时间去适应。</p><p data-pid=\"CGXpXV_X\">有一个历史例子可以帮助我们建立直观认识，那就是火。放火很容易，防火却极难。火柴不过是价值一美分的技术，可为了防范火灾，我们每年要投入数千亿美元，还得动用一整套社会制度、技术、基础设施与法律体系[3]。AI 系统催生的技术，破坏力将远远超过火柴。可以理解，对灾难风险持怀疑态度的人总希望把这些假想的威胁一五一十地列出来。但这本质上很难做到，因为我们无法准确预知未来的科学技术。虽然大家常拿生物威胁作推测，但我预计最可怕的威胁将来自我们目前连想都还没想到的技术。毕竟，大自然的想象力比人类丰富得多。</p><p data-pid=\"p_DppnRC\">现在不妨假设，ASI 让技术进步的速度加快了 100 倍，而社会进步或社会防御能力却没有同步跟上。想要体会这种加速会造成什么冲击，可以试想一下：假如整个 20 世纪出现的所有技术难题全都挤在 1901 年这一年里爆发，那会是什么景象——原子弹、氢弹、洲际弹道导弹、化学武器、生物武器、氟利昂引发的臭氧层空洞、酸雨、气候变化，诸如此类，一齐袭来。虽说其中有些问题我们如今处理得不错，但那也是耗费了几十年齐心协力的摸索，才建立起有效应对所需的社会制度与国际协议。还是那句话，防守往往比进攻难得多，依赖的也是截然不同的体系。诚然，这样的加速也会把整个世纪的科技奇迹在一年之内全部奉上。但请接着想象：到了 1902 年，又冒出一批同样棘手的新难题，1903 年再来一批，1904 年又来一批，年年如此。我认为，这会让世界变得极度动荡，最终难免走向崩溃。</p><p data-pid=\"kEX0T33_\">由此可见，ASI 的症结在于自然界潜藏的破坏力。至于掌握这种破坏力的是人类还是失控的机器，其实并不重要<sup data-text=\"可能的未来。最显而易见的生物风险，就是恐怖组织利用 AI 制造生物武器。但即便没有任何人主观上想制造生物武器，我们也照样可能落得同样的下场：某个由政府出资、完全合法合规的官方实验室，在对某种病原体进行「功能获得性研究」时，完全可能因为一次意外而引爆全球大流行病。\" data-url=\"https://zhuanlan.zhihu.com/p/2105667379665572156\" data-draft-node=\"inline\" data-draft-type=\"reference\" data-numero=\"3\">[3]</sup>[4]。我特意强调这一点，是因为许多人误以为根本问题在于机器越轨失控、夺走控制权。这种误解导致他们把 AI 安全主要当成一个技术问题，以为只要把单个系统做好「对齐」就能解决。可惜，根本解决不了。更有甚者，这种看法还会让人误以为各大实验室就是解决安全问题的主阵地。其实，这类技术对齐大半都属于「市场供给的安全」，作用是让系统更讨消费者和政府的欢心。它加快了研发步伐，只解决了一个（固然重要的）次要问题，却让最根本的深层隐患愈发恶化。</p><p data-pid=\"evyQHcPu\">我的观点并不讨喜，部分原因在于，按照这一观点，解决技术问题的关键是让整个外部世界变得安全，而不只是把特定的 AI 系统做好对齐。事实上，哪怕在人类已经不复存在的未来，接替人类的任何 AI 文明也同样会受困于这一难题：它们也必须设法抵御这些破坏力以求自保。同理，任何依靠脑机接口及类似增强手段来实现「人类增强」的未来构想，也绕不开这一难题：问题的关键不在于智能运行在什么基底之上，而在于对客观现实的深刻认知本身就具有双重用途[5]。从某种意义上说，这相当于在追问：宇宙中的智慧生命，究竟能否与对自然界的高深认知共存？我当然希望两者能够共存。但在更广泛的社会应对机制还远远落后时，一味在技术上蒙眼狂奔，恐怕会让共存的希望在我们这颗星球上化为泡影。</p><h3>从事前沿 AI 研发的道德辩护</h3><p data-pid=\"_dSoCyrL\">前沿 AI 实验室里有许多人真心认为，AI 系统可能构成灭顶之灾。那他们为什么还要帮忙建造这些系统呢？他们为自己辩护时，常说「由我们来做总比让别人做要好<sup data-text=\"AI 拥有不依赖体验的理解力。既然迟早有人会抢先动手，他们就觉得自己困在了这场竞赛里。正因如此，你才会看到 AI 公司里有那么多员工和高管主动请求政府监管，盼着政府介入，因为他们真的很想放慢脚步。\" data-url=\"https://zhuanlan.zhihu.com/p/2103504852005536288\" data-draft-node=\"inline\" data-draft-type=\"reference\" data-numero=\"4\">[4]</sup>」。例如，达里奥·阿莫代伊（Dario Amodei）就经常把这套说辞换着花样挂在嘴边：「如果一家公司不造，其他公司也会以差不多快的速度造出来」[6]；「不研发这项技术，不仅会剥夺人类原本能享受到的福祉，还会把 AI 拱手让给威权势力」[7]；Anthropic 公司自己给出的创立初衷也是：「既然强大的 AI 终归要来，Anthropic 认为，由注重安全的实验室立足前沿，总比把阵地拱手让给不那么注重安全的开发者要好」[8]。</p><p data-pid=\"nl75TtIs\">具体展开来说，这套辩护有时是这样推演的。假设你也像各大实验室里的许多人一样[9]，认为 AI 有 10% 甚至更高的概率会杀光所有人。（把这里的百分比换成其他数字，或者把真正的生存风险换成重大灾难风险，推演逻辑也大同小异。）凭直觉一算，按数学期望来看，你参与这项工作等于害死了 8 亿乃至更多的人。显然，你不该干这事。但假设你同时又深信，这项技术的出现几乎无可避免，是人类社会深层驱动力引发的系统性现象。那么你就可以声称，自己会以更负责任的方式推进研发，比其他人来做风险更低。哪怕你只能把风险从 10% 降到 9%，按期望值计算，你也净拯救了 8000 万人的生命。</p><p data-pid=\"potzAPHF\">这套说辞虽然听着骇人，表面上却有几分道理。尽管它疑点重重，我们姑且先顺着这个逻辑往下想。那么，一切都取决于一个前提：你真的降低了风险。你怎么知道，要不是因为有你亲自参与，情况就会比现在更糟？你怎么知道自己就一定比别人强？光凭自我感觉良好或一片善意，肯定远远不够。光靠研究技术对齐也同样不够；正如前文所言，那大半只是让系统更讨喜，反而加快了竞赛步伐，进一步压缩了人类适应的宝贵时间。如果你正在从事前沿 AI 研发，不妨扪心自问：你能拿出什么证据，去说服一位严苛但公正的反对者，让他相信你确实是在造福大众？如果有一个代表全人类的独立陪审团，根据现有证据，他们会相信你的所作所为真正在降低风险吗？我认为，对于目前从事前沿 AI 研发的所有人（或几乎所有人）来说，答案都是否定的。各大前沿实验室里，更是没有任何一家能勉强经得起这样的检验。</p><p data-pid=\"BBFX1XLZ\">我不打算在此逐一罗列全部证据。举证责任在实验室一方，面对如此非同寻常的免责辩护，默认就应当抱持强烈的怀疑，推定其不成立。不过，我还是想提几件事，正是这些事实让我笃定答案是否定的。最明显的一点是，所有实验室都在为这场竞赛推波助澜、火上浇油。另一点是，所有前沿实验室都惯于先许下重大的安全承诺，随后又出尔反尔。例如，2023 年 Anthropic 曾在《负责任扩展政策》（Responsible Scaling Policy）中承诺「若无法确保安全就暂停研发」，到了 2026 年却把这一条删掉了。此后，Anthropic 一再表明自己决心全力参与竞赛。联合创始人贾里德·卡普兰（Jared Kaplan）解释说，「如果竞争对手都在全速狂奔」，单方面的承诺就毫无意义[10]。再举个例子：早在 2023 年，Anthropic 曾表示自己压下了部分研究成果未予发表，因为「我们不希望加快 AI 能力进步的速度」[11]——成立初期，他们曾多次重申这一立场。可后来他们就变了卦，在发布 Claude 3 时高调宣称要「引领通用智能的前沿」，而且此后似乎一直秉持这一姿态。Anthropic 对未来许下的任何承诺，都只能当作做样子给人看的「安全作秀」，绝不可轻信。类似的批评也完全适用于 OpenAI[12]。</p><p data-pid=\"3lGoUbK9\">照这些公司掌门人自己的说法，他们着手去干的这桩事业，连他们自己都认为有很大概率会酿成浩劫。对于许多危险活动，只要当事人是自己担风险，我并无异议。翼装定点跳伞很危险，但我尊重人们选择冒险的自由，哪怕他们不仅是在拿自己的性命冒险，还可能让爱他们的人承受丧亲之痛。那是在明确边界内经过各方协商的个人行为。而眼下这帮人同样是在鲁莽地制造险情，可按他们自己的估算，把全世界每个人都害死的概率，比定点跳伞运动员丧命的概率还要高得多。况且，他们根本没有征得我们其余所有人的同意。这就好比他们正把全世界每一个人都推下悬崖。这种局面简直荒唐透顶。</p><p data-pid=\"1yhavSuN\">说白了，各大实验室把某种虚无缥缈、根本无法量化的「降低风险」当成功劳揽到自己头上，同时把责任推得一干二净。《周六夜现场》（<i>Saturday Night Live</i>）在模仿阿莫代伊的小品里，把这种甩锅姿态刻画得入木三分：「只要我们能向立法者施压、建立起护栏，我们就能拦住我了」；到了结尾更是说：「我敦促你们赶快敦促我停下来。」</p><p data-pid=\"GvoQ0sMO\"><a href=\"https://link.zhihu.com/?target=https%3A//neuralnetworksanddeeplearning.com/video/snl-amodei-excerpt.mp4\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">视频：《周六夜现场》片段</a></p><p data-pid=\"w2HpxxgQ\">现实中的阿莫代伊给人的感觉，就像是个干着卖火柴生意的人，却偏偏觉得自己还该兼任消防局长。</p><p data-pid=\"zzrfGf7R\">在实验室的中下层员工身上，同样能看到这种推卸责任的心态。不妨看看 Anthropic 的副首席信息安全官杰森·克林顿（Jason Clinton）。2026 年 10 月爆发重大网络安全事件期间，他在社交平台上发了一串帖子；有人在下面评论说「正是你和你的同伙造出了这个怪物」，他竟然回复道：「<a href=\"https://link.zhihu.com/?target=https%3A//x.com/JasonDClinton/status/2113363809629020374\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">是的。事情注定会变成这样。我们当初提醒过全世界的。</a>」曾在特朗普政府 AI 团队任职、现供职于 OpenAI 的迪恩·鲍尔（Dean Ball）也<a href=\"https://link.zhihu.com/?target=https%3A//x.com/deanwball/status/2113584460075876628\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">随声附和</a>：「我们当初提醒过全世界，可太多的情况下……我们反而因为发出警告而挨骂。」[13]</p><p data-pid=\"r0yvqoja\">看看克林顿那串帖子的其余部分，就能知道这种卸责心态有多根深蒂固。帖子<a href=\"https://link.zhihu.com/?target=https%3A//x.com/JasonDClinton/status/2113325263157395456\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">一开头</a>就写道：「过去四天事态已经够糟了，但接下来还会糟得多。」有人<a href=\"https://link.zhihu.com/?target=https%3A//x.com/PlateFailArmor/status/2113399797457523162\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">回复说</a>「你们公司应该有人为此坐牢」，他给出的全部回答只有六个字：<a href=\"https://link.zhihu.com/?target=https%3A//x.com/JasonDClinton/status/2113400632338157931\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">「起诉网络犯罪」</a>。可与此同时，Anthropic 自家的模型就已经攻破过外部机构的网络：7 月份披露了三起[14]，9 月份又发生了第四起[15]。看来，「起诉」这回事，只是用来对付别人的[16]。</p><p data-pid=\"pAOVjZe6\">我提起这些具体事例，并不是要单拿这几个人开刀，而是因为我认为类似的心态在各大前沿实验室里相当普遍。他们的总体立场说白了就是：这属于系统性现象，我们为加剧了竞赛态势深表歉意；但正因为这是系统性现象，所以不能怪我们；我们可是好人，是在设法做正确的事[17]。这番说辞有时还伴随着十足的自以为是。然而，若将其当作指导人如何立身处世的道德准则，这套说辞早已彻底破产。它的实质就是：只要能把责任推给大环境，个人就可以撇清一切责任，而名利战利品却照拿不误[18]。</p><p data-pid=\"h2GVh2Ho\">对于各大前沿实验室当年宣称的创立初衷，我曾抱有相当大的同情与理解。但如今，他们的立场已经彻底站不住脚了。受结构性因素所限，他们已经背离并葬送了自己的初衷。事到如今，去前沿实验室工作，堪称一个人能做出的最糟糕的人生选择。没错，你能拿到高薪，还能（暂时）获得权力与地位。没错，这项事业已经造出了改变世界的系统，而且迄今为止总体影响利大于弊。没错，大幅放缓研发步伐确实代价高昂。但所有这一切，都不足以为如此鲁莽的行径开脱——这种鲁莽正在让大祸临头的概率急剧飙升。去那里工作，就等于自愿投身于一项极可能遗臭万年的最坏工程。所以，不要去前沿实验室工作。如果你从事 AI 行业，请致力于让它慢下来，去反对各大前沿实验室，反对那些为他们摇旗呐喊、撑腰助力的人与机构。我多么希望自己对这一切的判断全都错了。但这就是我眼中的真实局势。</p><h2>注释</h2><p data-pid=\"IT1cYo59\">[1] 我曾深入反思自己当年为什么看错了时间表。2015 年时，我（隐约）觉得人类终将利用基于神经网络的系统实现 AGI 和 ASI，在当时的已知技术之外，只需要再添上为数不多的几项深层创见即可。今天回看，这一判断大体上依然是对的。我严重误判的，是资本投入的速度和规模。2015 年，我以为到 20 年代中期，业界大约能筹集到数亿乃至数十亿美元来建造 AI 系统。不料仅仅十余年后，涌入这一领域的资金眼看就要达到数千亿甚至数万亿美元。也就是说，我对可用资本规模的估算差了大约 1000 倍。这意味着我们当下的算力水平，比我预想的进度足足超前了大约 10 个摩尔定律周期；反过来，这也让 AGI 和 ASI 到来的时间比我预计的提前了 15 到 20 年。在这个重大问题上看走了眼，给我上了深刻的一课，让我见识到现代资本配置机制有多么灵活。不妨做一个有趣的假想：假如历史沿着另一条轨迹发展，什么因素会阻止如此巨额的资本投入？一种可能是，假如人类视觉系统的敏锐度比现在低得多，那么像 GPU 这类大规模并行矩阵运算设备的发展速度，恐怕就会慢上许多。</p><p data-pid=\"oBeJ7E2v\">[2] Nick Bostrom, <i>Superintelligence: Paths, Dangers, Strategies</i> (2014)（《超级智能：路径、危险、策略》）；Eliezer Yudkowsky and Nate Soares, <i>If Anyone Builds It, Everyone Dies</i> (2025)。顺便提一句，这两本书对问题的表述略有不同。我用「失去对未来的控制权」来概括，只是采用大众讨论中常见的简略通俗说法，并非细致入微的学术梳理。后文我谈及「失控的 ASI」时也是如此。</p><p data-pid=\"TuiPyz3G\">[3] 改编自拙作《<a href=\"https://link.zhihu.com/?target=https%3A//michaelnotebook.com/whichfuture/index.html\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">哪种未来？</a>》（“Which Future?”, 2026）。</p><p data-pid=\"RO4hDwp2\">[4] 改编自拙作《<a href=\"https://link.zhihu.com/?target=https%3A//michaelnotebook.com/whichfuture/index.html\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">哪种未来？</a>》（2026）及《<a href=\"https://link.zhihu.com/?target=https%3A//michaelnotebook.com/xriskbrief/index.html\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">ASI 生存风险：重新审视以对齐为目标</a>》（“ASI existential risk: reconsidering alignment as a goal”, 2025）。</p><p data-pid=\"u77e0Onp\">[5] 改编自拙作《<a href=\"https://link.zhihu.com/?target=https%3A//michaelnotebook.com/xriskbrief/index.html\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">ASI 生存风险：重新审视以对齐为目标</a>》（2025）。</p><p data-pid=\"Nv1Dt625\">[6] Dario Amodei, <a href=\"https://link.zhihu.com/?target=https%3A//www.darioamodei.com/essay/the-adolescence-of-technology\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">“The Adolescence of Technology”</a> (2026).</p><p data-pid=\"JHH69McG\">[7] Dario Amodei, <a href=\"https://link.zhihu.com/?target=https%3A//darioamodei.com/post/we-must-pace-the-frontier\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">“We Must Pace the Frontier”</a> (2026).</p><p data-pid=\"tUsDbCFm\">[8] Anthropic, <a href=\"https://link.zhihu.com/?target=https%3A//www.anthropic.com/constitution\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">“Claude&#39;s Constitution”</a> (2026).</p><p data-pid=\"i0UKyyCO\">[9] 例如，2026 年 9 月，Anthropic 的对齐科学负责人埃文·胡宾格（Evan Hubinger）<a href=\"https://link.zhihu.com/?target=https%3A//x.com/EvanHub/status/2097497037956891126\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">写道</a>：「我们真的深信 AI 有可能杀光全人类！我个人认为，未来十年内发生这种事的概率超过 10%。我相信 Anthropic 已经在竭尽所能了，但我们目前还没有解决超级智能对齐问题的方案，而且显然也还没走上找到方案的轨道。」此外，阿莫代伊在 2023 年曾估计，发生人类文明级别灾难的概率在 10% 到 25% 之间（见 2023 年 10 月《洛根·巴特利特秀》［<i>The Logan Bartlett Show</i>］第 82 期；<a href=\"https://link.zhihu.com/?target=https%3A//www.axios.com/2024/02/27/ai-hype-doomers-humanity-threat-future\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">Axios 于 2024 年报道</a>）；2025 年，他又表示「有 25% 的概率事情会变得非常、非常糟糕」（见 <a href=\"https://link.zhihu.com/?target=https%3A//www.axios.com/2025/09/17/anthropic-dario-amodei-p-doom-25-percent\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">Axios 2025年报道</a>）。为了便于论证，我在正文中对这些数字略作了简化。</p><p data-pid=\"I0SPB0Te\">[10] Billy Perrigo, <i>TIME</i>, <a href=\"https://link.zhihu.com/?target=https%3A//time.com/7380854/exclusive-anthropic-drops-flagship-safety-pledge/\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">“Exclusive: Anthropic Drops Flagship Safety Pledge”</a> (2026).</p><p data-pid=\"xM_a6QkT\">[11] Anthropic, <a href=\"https://link.zhihu.com/?target=https%3A//www.anthropic.com/news/core-views-on-ai-safety\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">“Core views on AI safety: When, why, what, and how”</a> (2023).</p><p data-pid=\"ha1NWxEk\">[12] 还有一个我认为很有说服力的例子（尽管有些人不以为然）：这两家实验室都常挂在嘴边说，等实现 ASI 之后，他们会确保全人类过上好日子。然而，今天你只要去这两家实验室附近的街道上走一走，就会看到许多无家可归的流浪者境况凄惨。坐拥上万亿美元的估值，这两家实验室对近在咫尺的人间疾苦，似乎既不愿也无力去解决。对于旧金山的普通企业，我不会用这样的标准去苛求。但既然这几家实验室口口声声说自己将来要照拂全人类，那我实在没法相信他们。他们最擅长高谈阔论宏大的全球抽象概念与改天换地的影响力，唯独对身边具体的人缺乏同理心。一家连自己大门口的人都不肯花大力气去系统性照拂的机构，绝对指望不上它会去照拂全人类。</p><p data-pid=\"dmuiYGyd\">[13] 就拿鲍尔来说，早先他一直在淡化风险，几乎是开足马力冲在加速主义的列车上。如今他的口风虽然大变，却似乎连自己过去的言论都不愿担责，更别提为自己眼下的所作所为负责了。</p><p data-pid=\"SBIEr1DR\">[14] Anthropic, <a href=\"https://link.zhihu.com/?target=https%3A//www.anthropic.com/news/investigating-incidents-cybersecurity-evals\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">“Investigating three real-world incidents in our cybersecurity evaluations”</a> (2026)；最早由彭博新闻社报道：Patrick Howell O&#39;Neill and Shirin Ghaffary, Bloomberg News, <a href=\"https://link.zhihu.com/?target=https%3A//news.bloomberglaw.com/tech-and-telecom-law/anthropics-ai-models-hacked-three-organizations-during-tests\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">“Anthropic AI Models Hacked Three Organizations During Tests”</a> (2026)。</p><p data-pid=\"CrmO2aC2\">[15] Anthropic, <a href=\"https://link.zhihu.com/?target=https%3A//www.anthropic.com/news/alignment-assessment-cybersecurity-incidents\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">“An alignment assessment of recent cybersecurity incidents”</a> (2026).</p><p data-pid=\"knXtuTxx\">[16] 这句精辟的评价出自 Claude 之口。</p><p data-pid=\"hGVTPQ1A\">[17] 把这套辩护逻辑再往上抽象一层，放到国家与意识形态的层面上，就会变成：由民主国家来研发 ASI，总比让威权国家研发要好。可惜，这话无异于说：还是让民主国家抢先把全人类推下悬崖更好。各大前沿实验室全力鼓吹的这场竞赛，恰恰在不断压缩整个人类文明适应新局面的时间。「赢下」这场竞赛，并不能把失去的时间找回来。在这场博弈中，唯一的制胜之策就是追求相互克制<sup data-text=\"太阳虽大，但超级智能绝不会施舍给地球一丝阳光。面对这种军备竞赛的死局，唯一称得上解决方案的路径，必须是一份具备极强制约束力的全球国际公约，以雷霆万钧之势在物理上彻底扼杀全球任何角落的全部 ASI 研发项目。\" data-url=\"https://zhuanlan.zhihu.com/p/2084713113593685293\" data-draft-node=\"inline\" data-draft-type=\"reference\" data-numero=\"5\">[5]</sup>，哪怕这看起来再难实现。这诚然极难，但迄今人类花在推动相互克制上的力气，比起花在研发 AI 系统上的力气来，实在是九牛一毛。</p><p data-pid=\"nMsaeg1x\">[18] 参见塔尔·亚科尼（Tal Yarkoni）的文章《<a href=\"https://link.zhihu.com/?target=https%3A//talyarkoni.org/blog/2018/10/02/no-its-not-the-incentives-its-you/\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">不，错不在「激励机制」，而在你自己</a>》（“No, it&#39;s not The Incentives—it&#39;s you”, 2018）。</p><hr/><blockquote data-pid=\"TpBLfitd\"><a href=\"https://link.zhihu.com/?target=http%3A//paratranz.cn/projects/3131\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">Thoughts Memo</a> 汉化组译制<br/>感谢主要译者 gemini-4-argon，校对 Jarrett Ye<br/>原文：<a href=\"https://link.zhihu.com/?target=https%3A//neuralnetworksanddeeplearning.com/\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">Neural Networks and Deep Learning</a><br/>作者：迈克尔·尼尔森（Michael Nielsen）</blockquote>",
+  "content_need_truncated": false,
+  "force_login_when_click_read_more": false,
+  "admin_closed_comment": false,
+  "topics": [
+    {
+      "url": "https://api.zhihu.com/topics/19607065",
+      "type": "topic",
+      "id": "19607065",
+      "name": "神经网络"
+    },
+    {
+      "url": "https://api.zhihu.com/topics/19813032",
+      "type": "topic",
+      "id": "19813032",
+      "name": "深度学习（Deep Learning）"
+    },
+    {
+      "url": "https://api.zhihu.com/topics/26737192",
+      "type": "topic",
+      "id": "26737192",
+      "name": "AI安全"
+    }
+  ],
+  "voteup_count": 37,
+  "voting": 0,
+  "heavy_up_status": "allow_heavy_up",
+  "column": {
+    "description": "",
+    "can_manage": false,
+    "intro": "<p>ASI 前夜，人类何去何从？</p>",
+    "is_following": false,
+    "url_token": "c_2085111823087547085",
+    "id": "c_2085111823087547085",
+    "articles_count": 42,
+    "accept_submission": true,
+    "title": "走向奇点",
+    "url": "https://api.zhihu.com/columns/c_2085111823087547085",
+    "comment_permission": "all",
+    "created": 1789909398,
+    "updated": 1789909408,
+    "image_url": "https://pica.zhimg.com/v2-61bb5d458e8ec2b2827ca1dfef22dc14_720w.jpg?source=172ae18b",
+    "author": {
+      "is_followed": false,
+      "avatar_url_template": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8.jpg?source=172ae18b",
+      "uid": "592323397158703104",
+      "user_type": "people",
+      "is_following": false,
+      "url_token": "L.M.Sherlock",
+      "id": "4c592f496dc33822b560b382907ff1d0",
+      "description": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本\n\n欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译两千多篇文章。",
+      "name": "Thoughts Memo",
+      "is_advertiser": false,
+      "headline": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本\n\n欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译两千多篇文章。",
+      "gender": -1,
+      "url": "https://api.zhihu.com/people/4c592f496dc33822b560b382907ff1d0",
+      "avatar_url": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=172ae18b",
+      "is_org": false,
+      "type": "people",
+      "badge_v2": {
+        "title": "",
+        "merged_badges": [],
+        "detail_badges": [],
+        "icon": "",
+        "night_icon": ""
+      }
+    },
+    "followers": 122,
+    "type": "column",
+    "column_type": "normal"
+  },
+  "comment_count": 0,
+  "contributions": [
+    {
+      "id": 55052013,
+      "state": "accepted",
+      "type": "first_publish",
+      "column": {
+        "description": "",
+        "can_manage": false,
+        "intro": "<p>ASI 前夜，人类何去何从？</p>",
+        "is_following": false,
+        "url_token": "c_2085111823087547085",
+        "id": "c_2085111823087547085",
+        "articles_count": 42,
+        "accept_submission": true,
+        "title": "走向奇点",
+        "url": "https://api.zhihu.com/columns/c_2085111823087547085",
+        "comment_permission": "all",
+        "created": 1789909398,
+        "updated": 1789909408,
+        "image_url": "https://pica.zhimg.com/v2-61bb5d458e8ec2b2827ca1dfef22dc14_720w.jpg?source=172ae18b",
+        "author": {
+          "is_followed": false,
+          "avatar_url_template": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8.jpg?source=172ae18b",
+          "uid": "592323397158703104",
+          "user_type": "people",
+          "is_following": false,
+          "url_token": "L.M.Sherlock",
+          "id": "4c592f496dc33822b560b382907ff1d0",
+          "description": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本\n\n欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译两千多篇文章。",
+          "name": "Thoughts Memo",
+          "is_advertiser": false,
+          "headline": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本\n\n欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译两千多篇文章。",
+          "gender": -1,
+          "url": "https://api.zhihu.com/people/4c592f496dc33822b560b382907ff1d0",
+          "avatar_url": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=172ae18b",
+          "is_org": false,
+          "type": "people",
+          "badge_v2": {
+            "title": "",
+            "merged_badges": [],
+            "detail_badges": [],
+            "icon": "",
+            "night_icon": ""
+          }
+        },
+        "followers": 122,
+        "type": "column",
+        "column_type": "normal"
+      }
+    }
+  ],
+  "is_title_image_full_screen": false,
+  "upvoted_followees": [],
+  "commercial_info": {
+    "is_commercial": false,
+    "plugin": {}
+  },
+  "suggest_edit": {
+    "status": false,
+    "reason": "",
+    "tip": "",
+    "url": "",
+    "title": ""
+  },
+  "reason": "",
+  "annotation_action": [],
+  "can_tip": false,
+  "can_open_tipjar": true,
+  "tipjarors_count": 0,
+  "is_labeled": false,
+  "has_publishing_draft": false,
+  "is_favorited": false,
+  "favlists_count": 28,
+  "is_normal": true,
+  "status": 0,
+  "activity_topping_info": {
+    "state": "untopped"
+  },
+  "share_text": "关于《神经网络与深度学习》一书下架的两点思考 - 来自知乎专栏「走向奇点」，作者: Jarrett Ye https://zhuanlan.zhihu.com/p/2111100123178717343 （想看更多？下载 @知乎 App：http://weibo.com/p/100404711598 ）",
+  "can_comment": {
+    "status": true,
+    "reason": ""
+  },
+  "linkbox": {
+    "url": "",
+    "category": "",
+    "pic": "",
+    "title": ""
+  },
+  "mcn_fp_show": -1,
+  "is_visible": true,
+  "is_liked": false,
+  "liked_count": 1,
+  "has_column": true,
+  "republishers": [
+    {
+      "is_followed": false,
+      "avatar_url_template": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8.jpg?source=172ae18b",
+      "uid": "592323397158703104",
+      "user_type": "people",
+      "is_following": false,
+      "url_token": "L.M.Sherlock",
+      "id": "4c592f496dc33822b560b382907ff1d0",
+      "description": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本\n\n欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译两千多篇文章。",
+      "name": "Thoughts Memo",
+      "is_advertiser": false,
+      "headline": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本\n\n欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译两千多篇文章。",
+      "gender": -1,
+      "url": "https://api.zhihu.com/people/4c592f496dc33822b560b382907ff1d0",
+      "avatar_url": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=172ae18b",
+      "is_org": false,
+      "type": "people",
+      "badge_v2": {
+        "title": "",
+        "merged_badges": [],
+        "detail_badges": [],
+        "icon": "",
+        "night_icon": ""
+      }
+    }
+  ],
+  "is_new_link_card": true,
+  "emoji_reaction": {
+    "like_count": 1,
+    "like_has_set": false
+  },
+  "ab_param": {
+    "qa_hidden_voteup": "",
+    "rs_interest1": "",
+    "zp_zhi_style": ""
+  },
+  "attached_info": "kgIuCgkyODg2Mjk3ODYSEzIxMTExMDAxMjMxNzg3MTczNDMYByIKSU1BR0VfVEVYVA==",
+  "share_guide": {
+    "has_positive_bubble": false,
+    "has_time_bubble": false,
+    "hit_share_guide_cluster": false
+  },
+  "settings": {
+    "table_of_contents": {
+      "enabled": true
+    }
+  },
+  "can_reference": false,
+  "reaction_instruction": {},
+  "reaction": {
+    "statistics": {
+      "up_vote_count": 37,
+      "down_vote_count": 4,
+      "like_count": 1,
+      "comment_count": 0,
+      "share_count": 0,
+      "play_count": 0,
+      "interest_play_count": 0,
+      "favorites": 28,
+      "pv_count": 0,
+      "bullet_count": 0,
+      "applaud_count": 0,
+      "question_follower_count": 0,
+      "question_answer_count": 0,
+      "plaincontent_vote_up_count": 0,
+      "plaincontent_like_count": 0,
+      "img_like_count": {
+        "v2-1915655d4c7533f90cf168f73e96ffcb": 0
+      },
+      "subscribe_count": 0,
+      "republishers": []
+    },
+    "relation": {
+      "is_author": true,
+      "vote": "Neutral",
+      "liked": false,
+      "img_liked": {
+        "v2-1915655d4c7533f90cf168f73e96ffcb": false
+      },
+      "faved": false,
+      "following": false,
+      "subcribed": false,
+      "is_navigator_vote": false,
+      "current_user_is_navigator": false,
+      "vote_next_step": ""
+    },
+    "image_reactions": {
+      "v2-1915655d4c7533f90cf168f73e96ffcb": {
+        "like_count": 0,
+        "is_liked": false
+      }
+    },
+    "share_count_string": ""
+  },
+  "interaction_bar_plugins": [
+    {
+      "type": "comment",
+      "comment": {
+        "enable": true,
+        "placeholder": "发条带图评论"
+      }
+    }
+  ],
+  "bar_plugins_flip_time": 3000,
+  "podcast_audio_enter": {
+    "text": "1 人听过",
+    "text_color": "MapBrand",
+    "text_size": 13,
+    "action_url": "zhihu://podcast/audio_player/106538944371?contentId=2111100123178717343&contentType=article"
+  },
+  "endorsements": [
+    {
+      "elements": [
+        {
+          "type": "IMAGE",
+          "image_key": "zhicon_icon_24_column_fill",
+          "image_color": {
+            "alpha": 1,
+            "group": "GBL01A"
+          },
+          "width": 16,
+          "height": 16
+        },
+        {
+          "type": "TEXT",
+          "content": "收录于 · 走向奇点",
+          "font_size": 13,
+          "font_color": {
+            "alpha": 1,
+            "group": "GBL01A"
+          },
+          "is_bold": false,
+          "max_line": 1
+        },
+        {
+          "type": "IMAGE",
+          "image_key": "zhicon_icon_16_arrow_right",
+          "image_color": {
+            "alpha": 1,
+            "group": "GBL01A"
+          },
+          "width": 12,
+          "height": 12
+        }
+      ],
+      "sub_elements": [],
+      "sub_elements_type": "DESCRIPTION",
+      "background_color": {
+        "alpha": 0.08,
+        "group": "GBL01A"
+      },
+      "action_url": "https://www.zhihu.com/column/c_2085111823087547085",
+      "za": {
+        "block_text": "Column",
+        "type": "text",
+        "text": "收录于 · 走向奇点"
+      }
+    }
+  ],
+  "allow_segment_interaction": 1,
+  "is_navigator": false,
+  "navigator_vote": false,
+  "vote_next_step": "vote"
+}
