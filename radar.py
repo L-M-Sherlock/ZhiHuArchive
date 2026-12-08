@@ -8,6 +8,7 @@ from tqdm import tqdm  # type: ignore
 from collections import OrderedDict
 from dotenv import load_dotenv
 import os
+from check_question_locks import check_archived_questions
 
 load_dotenv()
 _CENSORSHIP_PATH = Path("censorship.json")
@@ -212,6 +213,12 @@ def parse_args() -> argparse.Namespace:
         help="从排序后的文件列表第几个开始检查，用于恢复中断任务；0 表示从头开始。",
     )
     parser.add_argument(
+        "--lock-cookie-key",
+        choices=("COOKIE_A", "COOKIE_B"),
+        default="COOKIE_B",
+        help="用于检查问题回答权限的账号（默认：COOKIE_B）。",
+    )
+    parser.add_argument(
         "--sleep-min",
         type=float,
         default=1,
@@ -258,6 +265,9 @@ def main() -> None:
             sleep_between_requests(args.sleep_min, args.sleep_max)
 
     save_censorship(censorship)
+
+    if args.content in ("all", "answers"):
+        check_archived_questions(get_cookie(args.lock_cookie_key))
 
 
 if __name__ == "__main__":
