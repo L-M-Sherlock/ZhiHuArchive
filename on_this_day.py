@@ -324,13 +324,13 @@ def render_on_this_day_html(base_url: str = BASE_URL) -> str:
         }}
         .item-title-row {{
             display: flex;
-            flex-wrap: wrap;
             align-items: baseline;
-            gap: 6px;
+            gap: 8px;
             margin-bottom: 4px;
         }}
         .badge {{
             display: inline-block;
+            flex-shrink: 0;
             padding: 1px 7px;
             border-radius: 999px;
             font-size: 0.78em;
@@ -351,6 +351,8 @@ def render_on_this_day_html(base_url: str = BASE_URL) -> str:
         .item-title {{
             font-size: 1.02em;
             font-weight: 500;
+            min-width: 0;
+            overflow-wrap: anywhere;
         }}
         .item-meta {{
             display: flex;

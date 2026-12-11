@@ -570,7 +570,16 @@ for file in tqdm(list(Path("article").glob("*.json"))):
 
     add_item(data, rss_content)
 
-question_template = """<div style="margin: 0; padding: 0.5em 1em; border-left: 4px solid #999; font-size: 0.86em; background: #f9f9f9;">
+question_template = """<div class="question-detail-box">
+<h2>问题描述</h2>
+<div class="question-detail-body">
+${"question"}
+</div>
+<button type="button" class="question-detail-toggle" hidden aria-expanded="false" data-pagefind-ignore>展开全部问题描述</button>
+</div>
+<hr>"""
+
+rss_question_template = """<div style="margin: 0; padding: 0.5em 1em; border-left: 4px solid #999; font-size: 0.86em; background: #f9f9f9;">
 <h2>问题描述</h2>
 ${"question"}
 </div>
@@ -674,6 +683,50 @@ answer_template = """<!DOCTYPE html>
             border-left: 4px solid #f97316;
             background: #fff7ed;
         }
+        .question-detail-box {
+            margin: 0;
+            padding: 0.5em 1em;
+            border-left: 4px solid #999;
+            font-size: 0.86em;
+            background: #f9f9f9;
+        }
+        .question-detail-body {
+            position: relative;
+        }
+        .question-detail-body.is-collapsed {
+            max-height: 220px;
+            overflow: hidden;
+        }
+        .question-detail-body.is-collapsed::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            height: 64px;
+            background: linear-gradient(to bottom, rgba(249, 249, 249, 0), #f9f9f9);
+            pointer-events: none;
+        }
+        .question-detail-toggle {
+            display: inline-block;
+            margin-top: 0.6em;
+            padding: 0.25em 0.75em;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            background: #ffffff;
+            color: #2563eb;
+            font-size: 0.92em;
+            cursor: pointer;
+            transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+        }
+        .question-detail-toggle:hover {
+            border-color: #93c5fd;
+            background: #eff6ff;
+            color: #1d4ed8;
+        }
+        .question-detail-toggle[hidden] {
+            display: none;
+        }
     </style>
 </head>
 <body style="max-width: 1000px; margin: 0 auto; padding: 0 1em 0 1em;" class="yue">
@@ -722,6 +775,53 @@ answer_template = """<!DOCTYPE html>
             crossorigin="anonymous"
             async>
     </script>
+    <script>
+        (function () {
+            const box = document.querySelector(".question-detail-box");
+            if (!box) return;
+            const body = box.querySelector(".question-detail-body");
+            const btn = box.querySelector(".question-detail-toggle");
+            if (!body || !btn) return;
+            const maxCollapsedHeight = 220;
+            let userExpanded = false;
+
+            const syncState = () => {
+                const isOverflowing = body.scrollHeight > maxCollapsedHeight + 8;
+                if (!isOverflowing) {
+                    body.classList.remove("is-collapsed");
+                    btn.hidden = true;
+                    btn.setAttribute("aria-expanded", "true");
+                    return;
+                }
+                btn.hidden = false;
+                if (userExpanded) {
+                    body.classList.remove("is-collapsed");
+                    btn.textContent = "收起问题描述";
+                    btn.setAttribute("aria-expanded", "true");
+                } else {
+                    body.classList.add("is-collapsed");
+                    btn.textContent = "展开全部问题描述";
+                    btn.setAttribute("aria-expanded", "false");
+                }
+            };
+
+            btn.addEventListener("click", () => {
+                userExpanded = !userExpanded;
+                syncState();
+            });
+
+            body.querySelectorAll("img").forEach((img) => {
+                if (!img.complete) {
+                    img.addEventListener("load", syncState);
+                    img.addEventListener("error", syncState);
+                }
+            });
+
+            window.addEventListener("load", syncState);
+            window.addEventListener("resize", syncState);
+            syncState();
+        })();
+    </script>
 </body>
 </html>"""
 
@@ -756,7 +856,8 @@ def fill_answer_template(
     question_detail = data["question"].get("detail", "")
     question_block = ""
     if question_detail and question_detail.strip():
-        question_block = question_template.replace(
+        q_tmpl = rss_question_template if is_rss else question_template
+        question_block = q_tmpl.replace(
             '${"question"}',
             process_content(question_detail),
         )
