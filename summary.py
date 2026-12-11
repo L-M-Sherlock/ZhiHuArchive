@@ -6,6 +6,8 @@ from datetime import datetime, timezone
 
 from bs4 import BeautifulSoup
 
+from on_this_day import generate_on_this_day
+
 BASE_URL = "https://l-m-sherlock.github.io/ZhiHuArchive"
 
 # Load censorship data
@@ -667,6 +669,7 @@ html_content = (
     <p>RSS: <a href="./feed.xml" target="_blank" rel="noopener noreferrer">Atom Feed</a></p>
     <p>译文索引：<a href="https://l-m-sherlock.github.io/tm-index/" target="_blank" rel="noopener noreferrer">译文摘要与关键词</a></p>
     <p>NotebookLM 精选笔记：<a href="https://notebooklm.google.com/notebook/dbe190a1-1122-462d-ab4f-40400d9f1d2a" target="_blank" rel="noopener noreferrer">汉化组文章合集</a></p>
+    <p>历史上的今天：<a href="./on-this-day.html">查看历年今日发布的文章与回答</a></p>
 
     <div id="search">
         <label class="search-label" for="search-input">站内搜索</label>
@@ -772,6 +775,16 @@ if asset_src.exists():
 with open("./html/index.html", "w", encoding="utf-8") as f:
     f.write(html_content)
 
+generate_on_this_day(
+    articles=articles,
+    answers=answers,
+    censorship_data=censorship_data,
+    restorations_data=restorations_data,
+    locked_questions=locked_questions,
+    output_dir=Path("html"),
+    base_url=BASE_URL,
+)
+
 search_docs = build_search_index(articles, answers)
 with open("./html/search-index.json", "w", encoding="utf-8") as f:
     json.dump(search_docs, f, ensure_ascii=False)
@@ -797,6 +810,14 @@ def generate_sitemap(articles, answers):
     <lastmod>{index_lastmod}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+  </url>\n"""
+
+    # Add On This Day page
+    sitemap_content += f"""  <url>
+    <loc>{BASE_URL}/on-this-day.html</loc>
+    <lastmod>{index_lastmod}</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
   </url>\n"""
 
     # Add articles
