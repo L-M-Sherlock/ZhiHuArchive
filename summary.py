@@ -623,7 +623,15 @@ html_content = (
         }
 
         /* Tab styles */
-        .tabs { margin-bottom: 20px; }
+        .list-controls {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px 16px;
+            margin: 16px 0 20px;
+        }
+        .tabs { margin: 0; }
         .tab-button {
             padding: 10px 20px;
             border: none;
@@ -634,6 +642,56 @@ html_content = (
         .tab-button.active {
             background: #007bff;
             color: white;
+        }
+        .sort-controls {
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.9em;
+            color: #4b5563;
+        }
+        .sort-btn {
+            padding: 5px 11px;
+            border: 1px solid #d1d5db;
+            border-radius: 999px;
+            background: #fff;
+            color: #374151;
+            font-size: 0.92em;
+            cursor: pointer;
+            transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+        }
+        .sort-btn:hover {
+            border-color: #93c5fd;
+            color: #1d4ed8;
+            background: #eff6ff;
+        }
+        .sort-btn.active {
+            border-color: #2563eb;
+            background: #2563eb;
+            color: #fff;
+        }
+        .sort-divider {
+            width: 1px;
+            height: 18px;
+            background: #d1d5db;
+            margin: 0 2px;
+        }
+        .sort-dir-btn {
+            padding: 5px 10px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            background: #f1f5f9;
+            color: #1f2937;
+            font-size: 0.92em;
+            font-weight: 500;
+            cursor: pointer;
+            transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+        }
+        .sort-dir-btn:hover {
+            border-color: #94a3b8;
+            background: #e2e8f0;
+            color: #111827;
         }
         .tab-content {
             display: none;
@@ -654,6 +712,9 @@ html_content = (
             }
             document.getElementById(tabName).classList.add("active");
             evt.currentTarget.classList.add("active");
+            if (window.syncActiveListSort) {
+                window.syncActiveListSort();
+            }
         }
     </script>
 </head>
@@ -681,14 +742,24 @@ html_content = (
     </div>
     {search_script}
 
-    <p>列表按收藏量从高到低排列。</p>
-    <div class="tabs">
-        <button class="tab-button active" onclick="openTab(event, 'articles-tab')">文章 ({len(articles)})</button>
-        <button class="tab-button" onclick="openTab(event, 'answers-tab')">回答 ({len(answers)})</button>
+    <div class="list-controls">
+        <div class="tabs">
+            <button class="tab-button active" onclick="openTab(event, 'articles-tab')">文章 ({len(articles)})</button>
+            <button class="tab-button" onclick="openTab(event, 'answers-tab')">回答 ({len(answers)})</button>
+        </div>
+        <div class="sort-controls" role="group" aria-label="列表排序">
+            <span>排序：</span>
+            <button class="sort-btn active" type="button" data-sort-by="favorites">收藏</button>
+            <button class="sort-btn" type="button" data-sort-by="votes">赞同</button>
+            <button class="sort-btn" type="button" data-sort-by="created">日期</button>
+            <span class="sort-divider" aria-hidden="true"></span>
+            <button id="sort-dir-btn" class="sort-dir-btn" type="button" aria-label="切换升序或降序">降序 ↓</button>
+        </div>
     </div>
 
     <div id="articles-tab" class="tab-content active">
         <h2>文章</h2>
+        <div id="articles-list" class="item-list">
 """
 )
 
@@ -707,8 +778,9 @@ for article in sorted(articles, key=favorite_sort_key, reverse=True):
     )
     censored_text = " (censored)" if is_censored else ""
     restored_text = f" ({restoration['label']})" if restoration else ""
+    fav_attr = "" if article["favorite_count"] is None else str(article["favorite_count"])
     html_content += f"""
-        <div class="item">
+        <div class="item" data-favorites="{fav_attr}" data-votes="{article['voteup_count']}" data-created="{int(article['created'])}">
             <a href="./{article['file_stem']}.html" class="{link_classes}" target="_blank" rel="noopener noreferrer">{article['title']}{censored_text}{restored_text}</a>
             <span class="votes">({favorite_label(article['favorite_count'])} · {article['voteup_count']} 赞同)</span>
             <span class="created_time">({datetime.fromtimestamp(article['created']).strftime('%Y-%m-%d')})</span>
@@ -716,10 +788,12 @@ for article in sorted(articles, key=favorite_sort_key, reverse=True):
 """
 
 html_content += """
+        </div>
     </div>
 
     <div id="answers-tab" class="tab-content">
         <h2>回答</h2>
+        <div id="answers-list" class="item-list">
 """
 
 # Add answers
@@ -751,8 +825,9 @@ for answer in sorted(answers, key=favorite_sort_key, reverse=True):
     censored_text = " (censored)" if is_censored else ""
     restored_text = f" ({restoration['label']})" if restoration else ""
 
+    fav_attr = "" if answer["favorite_count"] is None else str(answer["favorite_count"])
     html_content += f"""
-        <div class="item">
+        <div class="item" data-favorites="{fav_attr}" data-votes="{answer['voteup_count']}" data-created="{int(answer['created_time'])}">
             <a href="./{answer['file_stem']}.html" class="{link_classes}" target="_blank" rel="noopener noreferrer">{question_title}{censored_text}{restored_text}{locked_marker}</a>
             <span class="votes">({favorite_label(answer['favorite_count'])} · {answer['voteup_count']} 赞同)</span>
             <span class="created_time">({datetime.fromtimestamp(answer['created_time']).strftime('%Y-%m-%d')})</span>
@@ -760,7 +835,122 @@ for answer in sorted(answers, key=favorite_sort_key, reverse=True):
 """
 
 html_content += """
+        </div>
     </div>
+    <script>
+        (function () {
+            const sortButtons = Array.from(document.querySelectorAll(".sort-btn"));
+            const dirButton = document.getElementById("sort-dir-btn");
+            const lists = {
+                "articles-tab": { el: document.getElementById("articles-list"), items: null, appliedKey: "favorites:desc" },
+                "answers-tab": { el: document.getElementById("answers-list"), items: null, appliedKey: "favorites:desc" },
+            };
+
+            const state = {
+                sortBy: "favorites",
+                order: "desc",
+            };
+
+            const parseItems = (entry) => {
+                if (entry.items) return entry.items;
+                entry.items = Array.from(entry.el.children).map((el, idx) => {
+                    const favRaw = el.dataset.favorites;
+                    const hasFavorites = favRaw !== undefined && favRaw !== "";
+                    return {
+                        el,
+                        idx,
+                        hasFavorites,
+                        favorites: hasFavorites ? Number(favRaw) : -1,
+                        votes: Number(el.dataset.votes || 0),
+                        created: Number(el.dataset.created || 0),
+                    };
+                });
+                return entry.items;
+            };
+
+            const compareItems = (a, b, sortBy, order) => {
+                const factor = order === "asc" ? 1 : -1;
+                if (sortBy === "favorites") {
+                    if (a.hasFavorites !== b.hasFavorites) {
+                        return a.hasFavorites ? -1 : 1;
+                    }
+                    if (a.favorites !== b.favorites) {
+                        return (a.favorites - b.favorites) * factor;
+                    }
+                    if (a.votes !== b.votes) {
+                        return (a.votes - b.votes) * factor;
+                    }
+                    return b.created - a.created;
+                }
+                if (sortBy === "votes") {
+                    if (a.votes !== b.votes) {
+                        return (a.votes - b.votes) * factor;
+                    }
+                    if (a.favorites !== b.favorites) {
+                        return b.favorites - a.favorites;
+                    }
+                    return b.created - a.created;
+                }
+                if (a.created !== b.created) {
+                    return (a.created - b.created) * factor;
+                }
+                return b.votes - a.votes;
+            };
+
+            const applySortToTab = (tabId) => {
+                const entry = lists[tabId];
+                if (!entry || !entry.el) return;
+                const key = state.sortBy + ":" + state.order;
+                if (entry.appliedKey === key) return;
+                const items = parseItems(entry);
+                items.sort((a, b) => compareItems(a, b, state.sortBy, state.order));
+                const frag = document.createDocumentFragment();
+                for (let i = 0; i < items.length; i += 1) {
+                    frag.appendChild(items[i].el);
+                }
+                entry.el.appendChild(frag);
+                entry.appliedKey = key;
+            };
+
+            const getActiveTabId = () => {
+                const active = document.querySelector(".tab-content.active");
+                return active ? active.id : "articles-tab";
+            };
+
+            const updateUI = () => {
+                sortButtons.forEach((btn) => {
+                    btn.classList.toggle("active", btn.dataset.sortBy === state.sortBy);
+                });
+                dirButton.textContent = state.order === "desc" ? "降序 ↓" : "升序 ↑";
+            };
+
+            const syncActiveListSort = () => {
+                applySortToTab(getActiveTabId());
+            };
+            window.syncActiveListSort = syncActiveListSort;
+
+            sortButtons.forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    const nextSort = btn.dataset.sortBy;
+                    if (state.sortBy === nextSort) {
+                        state.order = state.order === "desc" ? "asc" : "desc";
+                    } else {
+                        state.sortBy = nextSort;
+                    }
+                    updateUI();
+                    syncActiveListSort();
+                });
+            });
+
+            dirButton.addEventListener("click", () => {
+                state.order = state.order === "desc" ? "asc" : "desc";
+                updateUI();
+                syncActiveListSort();
+            });
+
+            updateUI();
+        })();
+    </script>
 </body>
 </html>
 """
