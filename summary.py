@@ -7,6 +7,7 @@ from datetime import datetime, timezone
 from bs4 import BeautifulSoup
 
 from on_this_day import generate_on_this_day
+from theme import THEME_HEAD_SNIPPET, THEME_SWITCHER_HTML, write_theme_assets
 
 BASE_URL = "https://l-m-sherlock.github.io/ZhiHuArchive"
 
@@ -717,11 +718,14 @@ html_content = (
             }
         }
     </script>
+"""
+    + f"""    {THEME_HEAD_SNIPPET}
 </head>
 <body data-pagefind-ignore="all">
-"""
-    + f"""
-    <h1>Thoughts Memo 和 Jarrett Ye 的知乎备份</h1>
+    <div class="index-header">
+        <h1>Thoughts Memo 和 Jarrett Ye 的知乎备份</h1>
+        {THEME_SWITCHER_HTML}
+    </div>
     <p>
         <a class="badge-link" href="https://github.com/L-M-Sherlock/ZhiHuArchive" target="_blank" rel="noopener noreferrer">
             <img src="https://img.shields.io/github/stars/L-M-Sherlock/ZhiHuArchive?style=social" alt="GitHub stars">
@@ -964,6 +968,8 @@ if asset_src.exists():
 
 with open("./html/index.html", "w", encoding="utf-8") as f:
     f.write(html_content)
+
+write_theme_assets(Path("html"))
 
 generate_on_this_day(
     articles=articles,

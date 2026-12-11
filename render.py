@@ -5,6 +5,8 @@ from datetime import datetime
 from html import escape
 from urllib.parse import urlsplit
 from tqdm import tqdm
+
+from theme import THEME_HEAD_SNIPPET, THEME_SWITCHER_HTML, write_theme_assets
 from feedgen.feed import FeedGenerator
 import zoneinfo
 from bs4 import BeautifulSoup
@@ -415,9 +417,13 @@ article_template = """<!DOCTYPE html>
             background: #fff7ed;
         }
     </style>
+    ${"theme_head"}
 </head>
 <body style="max-width: 1000px; margin: 0 auto; padding: 0 1em 0 1em;" class="yue">
-    <p data-pagefind-ignore><a href="./">← 返回目录</a></p>
+    <div class="top-bar" data-pagefind-ignore>
+        <p class="top-bar-link"><a href="./">← 返回目录</a></p>
+        ${"theme_switcher"}
+    </div>
     <hr>
     <header>
         <img class="origin_image" src="${"image_url"}"/>
@@ -514,6 +520,8 @@ def fill_article_template(
     )
     return (
         template.replace('${"title"}', html_attr(title))
+        .replace('${"theme_head"}', THEME_HEAD_SNIPPET)
+        .replace('${"theme_switcher"}', THEME_SWITCHER_HTML)
         .replace('${"archive_url"}', html_attr(archive_url_value))
         .replace('${"source_url"}', html_attr(source_url_value))
         .replace('${"meta_description"}', html_attr(meta_description))
@@ -544,6 +552,7 @@ def fill_article_template(
 
 
 Path("html").mkdir(exist_ok=True)
+write_theme_assets(Path("html"))
 
 for file in tqdm(list(Path("article").glob("*.json"))):
     with open(file, "r", encoding="utf-8") as f:
@@ -728,9 +737,13 @@ answer_template = """<!DOCTYPE html>
             display: none;
         }
     </style>
+    ${"theme_head"}
 </head>
 <body style="max-width: 1000px; margin: 0 auto; padding: 0 1em 0 1em;" class="yue">
-    <p data-pagefind-ignore><a href="./">← 返回目录</a></p>
+    <div class="top-bar" data-pagefind-ignore>
+        <p class="top-bar-link"><a href="./">← 返回目录</a></p>
+        ${"theme_switcher"}
+    </div>
     <hr>
     <header>
         <h1><a href="${"source_url"}" target="_blank" rel="noopener noreferrer">${"title"}</a></h1>
@@ -891,6 +904,8 @@ def fill_answer_template(
     )
     return (
         template.replace('${"title"}', html_attr(title))
+        .replace('${"theme_head"}', THEME_HEAD_SNIPPET)
+        .replace('${"theme_switcher"}', THEME_SWITCHER_HTML)
         .replace('${"archive_url"}', html_attr(archive_url_value))
         .replace('${"source_url"}', html_attr(source_url_value))
         .replace('${"meta_description"}', html_attr(meta_description))

@@ -6,6 +6,8 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
+from theme import THEME_HEAD_SNIPPET, THEME_SWITCHER_HTML, write_theme_assets
+
 BASE_URL = "https://l-m-sherlock.github.io/ZhiHuArchive"
 CN_TZ = timezone(timedelta(hours=8))
 
@@ -408,10 +410,12 @@ def render_on_this_day_html(base_url: str = BASE_URL) -> str:
             color: var(--muted);
         }}
     </style>
+    {THEME_HEAD_SNIPPET}
 </head>
 <body data-pagefind-ignore="all">
-    <nav class="top-nav">
+    <nav class="top-nav top-bar">
         <a href="./index.html">&larr; 返回首页目录</a>
+        {THEME_SWITCHER_HTML}
     </nav>
 
     <h1>历史上的今天</h1>
@@ -877,6 +881,8 @@ def generate_on_this_day(
     html_content = render_on_this_day_html(base_url=base_url)
     with open(out_path / "on-this-day.html", "w", encoding="utf-8") as f:
         f.write(html_content)
+
+    write_theme_assets(out_path)
 
     return data
 
