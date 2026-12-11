@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<title>关于对齐的笔记 | ZhiHu Archive</title>
+<meta charset="UTF-8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="关于对齐的笔记 | ZhiHu Archive">
+<meta property="og:site_name" content="ZhiHu Archive for Thoughts Memo">
+<meta property="og:url" content="https://l-m-sherlock.github.io/ZhiHuArchive/2112128034862011757.html">
+<meta property="og:image" content="https://picx.zhimg.com/v2-7c7b40e175260b5305be9cee18cbf416_720w.jpg?source=172ae18b">
+<meta property="og:description" content="我们说的 AI 对齐到底是什么意思？写这篇文章，是为了把 AI 对齐（AI alignment）这件事弄得更明白一些。 修辞学定义和我聊过的不少人，似乎都把「对齐」看作这样一种属性：「只要超级智能 AI 具备了它，就会通向乌托邦」。也就是说，这是一个完全黑箱的前…">
+<meta name="description" content="我们说的 AI 对齐到底是什么意思？写这篇文章，是为了把 AI 对齐（AI alignment）这件事弄得更明白一些。 修辞学定义和我聊过的不少人，似乎都把「对齐」看作这样一种属性：「只要超级智能 AI 具备了它，就会通向乌托邦」。也就是说，这是一个完全黑箱的前…">
+<meta data-pagefind-meta="title" content="关于对齐的笔记">
+<meta data-pagefind-meta="image" content="https://picx.zhimg.com/v2-7c7b40e175260b5305be9cee18cbf416_720w.jpg?source=172ae18b">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="关于对齐的笔记 | ZhiHu Archive">
+<meta name="twitter:description" content="我们说的 AI 对齐到底是什么意思？写这篇文章，是为了把 AI 对齐（AI alignment）这件事弄得更明白一些。 修辞学定义和我聊过的不少人，似乎都把「对齐」看作这样一种属性：「只要超级智能 AI 具备了它，就会通向乌托邦」。也就是说，这是一个完全黑箱的前…">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+<meta name="google-site-verification" content="U7ZAFUgGNK60mmMqaRygg5vy-k8pwbPbDFXNjDCu7Xk" />
+<link rel="canonical" href="https://l-m-sherlock.github.io/ZhiHuArchive/2112128034862011757.html">
+<link rel="alternate" type="application/rss+xml" title="ZhiHu Archive for Thoughts Memo" href="https://l-m-sherlock.github.io/ZhiHuArchive/feed.xml">
+<link rel="stylesheet" href="https://gcore.jsdelivr.net/npm/yue.css@0.4.0/yue.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"关于对齐的笔记","description":"我们说的 AI 对齐到底是什么意思？写这篇文章，是为了把 AI 对齐（AI alignment）这件事弄得更明白一些。 修辞学定义和我聊过的不少人，似乎都把「对齐」看作这样一种属性：「只要超级智能 AI 具备了它，就会通向乌托邦」。也就是说，这是一个完全黑箱的前…","author":{"@type":"Person","name":"Jarrett Ye","url":"https://www.zhihu.com/people/JarrettYe"},"datePublished":"2026-12-04T10:31:39+08:00","dateModified":"2026-12-04T10:31:39+08:00","mainEntityOfPage":{"@type":"WebPage","@id":"https://l-m-sherlock.github.io/ZhiHuArchive/2112128034862011757.html"},"url":"https://l-m-sherlock.github.io/ZhiHuArchive/2112128034862011757.html","isPartOf":{"@type":"WebSite","name":"ZhiHu Archive for Thoughts Memo","url":"https://l-m-sherlock.github.io/ZhiHuArchive/"},"image":["https://picx.zhimg.com/v2-7c7b40e175260b5305be9cee18cbf416_720w.jpg?source=172ae18b"]}</script>
+<script>
+const redirect = false;
+if (redirect) {
+window.location.replace("https://zhuanlan.zhihu.com/p/2112128034862011757");
+}
+</script>
+<style>
+.origin_image {
+width: 100%;
+}
+figure {
+margin: 1.4em 0;
+}
+figure img {
+width: 100%;
+}
+img {
+vertical-align: middle;
+}
+.author {
+display: flex;
+gap: 1em;
+align-items: center;
+}
+#avatar {
+width: 100px;
+height: 100px;
+}
+.author > div {
+flex: 1;
+}
+a {
+color: #2563eb;
+text-decoration: none;
+border-bottom: 1px solid rgba(37, 99, 235, 0.3);
+border-radius: 4px;
+padding: 0 0.1em;
+transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+a:hover,
+a:focus-visible {
+color: #1d4ed8;
+border-bottom-color: rgba(29, 78, 216, 0.6);
+background-color: rgba(37, 99, 235, 0.08);
+}
+a:focus-visible {
+outline: none;
+box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25);
+}
+a[data-draft-type="link-card"] {
+display: block;
+border-bottom: none;
+text-decoration: underline;
+text-decoration-color: rgba(37, 99, 235, 0.3);
+padding: 0;
+background: none;
+}
+.references {
+font-size: 0.85em;
+}
+.formula-display {
+display: block;
+text-align: center;
+}
+.archive-restoration-notice {
+margin: 1.25em 0;
+padding: 0.75em 1em;
+border-left: 4px solid #ea580c;
+background: #fff7ed;
+color: #7c2d12;
+}
+.archive-restoration-notice p {
+margin: 0.35em 0 0;
+}
+.archive-restored-content {
+padding-left: 0.85em;
+border-left: 4px solid #f97316;
+background: #fff7ed;
+}
+</style>
+<script>(function(){var k='zhihu-archive-theme',p='auto';try{var s=localStorage.getItem(k);if(s==='light'||s==='dark'||s==='auto')p=s;}catch(e){}var d=p==='dark'||(p==='auto'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);var r=document.documentElement;r.dataset.theme=d?'dark':'light';r.dataset.themePref=p;})();</script>
+<link rel="stylesheet" href="./theme.css">
+<script src="./theme.js" defer></script>
+</head>
+<body style="max-width: 1000px; margin: 0 auto; padding: 0 1em 0 1em;" class="yue">
+<div class="top-bar" data-pagefind-ignore>
+<p class="top-bar-link"><a href="./">← 返回目录</a></p>
+<div class="theme-switcher" role="group" aria-label="主题模式" data-pagefind-ignore><button type="button" class="theme-btn" data-theme-option="auto" aria-pressed="false" title="跟随系统主题">自动</button><button type="button" class="theme-btn" data-theme-option="light" aria-pressed="false" title="浅色模式">浅色</button><button type="button" class="theme-btn" data-theme-option="dark" aria-pressed="false" title="深色模式">深色</button></div>
+</div>
+<hr>
+<header>
+<img class="origin_image" src="https://picx.zhimg.com/v2-7c7b40e175260b5305be9cee18cbf416_720w.jpg?source=172ae18b"/>
+<h1><a href="https://zhuanlan.zhihu.com/p/2112128034862011757" target="_blank" rel="noopener noreferrer">关于对齐的笔记</a></h1>
+<div class="author">
+<img class="avatar" id="avatar" src="https://pica.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6_l.jpg?source=172ae18b" />
+<div>
+<h2 rel="author">
+<a href="https://www.zhihu.com/people/JarrettYe" target="_blank" rel="noopener noreferrer">@Jarrett Ye</a>
+</h2>
+<p>钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。 本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。 Thoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/</p>
+</div>
+</div>
+<time datetime="2026-12-04T02:31:39">发表于 2026年12月04日</time>
+<p rel="stats"style="color: #999; font-size: 0.9em;">25 👍 / 1 💬</p>
+</header>
+<article data-pagefind-body>
+
+<h2>我们说的 AI 对齐到底是什么意思？</h2><p data-pid="-FlnKgRG">写这篇文章，是为了把 AI 对齐（AI alignment）这件事弄得更明白一些。</p><h2>修辞学定义</h2><p data-pid="pciYgrsw">和我聊过的不少人，似乎都把「对齐」看作这样一种属性：「只要超级智能 AI 具备了它，就会通向乌托邦」。也就是说，这是一个完全黑箱的前提，干脆利落地把未来切分成好与坏两半，而且完全由最终结果来反推定义。在辩论修辞上，这种定义十分好用，因为针对后 AI 时代乌托邦的任何批评都可以轻松挡回去：</p><ul><li data-pid="EB0LNDKW">「［某件坏事］属于对齐失败。既然 AI 已经对齐了，这种事就不会发生。」<br/><br/></li><li data-pid="V2LQdgCY">「AI 是超级智能，所以它总会找到办法解决［某件坏事］。」这句托词尤为恶劣，因为它是典型的<a class="wrap external" data-draft-type="text-link" href="https://en.wikipedia.org/wiki/Thought-terminating_clich%C3%A9" rel="nofollow noreferrer noopener" target="_blank">思想终结陈词</a>（thought-terminating cliché）：一旦认定超级人工智能（ASI）能摆平一切，你就再也不必扪心自问「这个问题在原则上<b>真有解吗</b>？」——要知道，有些问题牵涉到不同价值观之间的冲突，或许根本就无解。<br/><br/></li><li data-pid="pXlRXzKw">「既然 AI 是超级智能，它自然能预见到 AI 乌托邦里一切始料未及的负面后果，并建起一个避开所有这些后果的乌托邦。」</li></ul><p data-pid="fgJdYCjp">这样一来，正常的讨论根本无法开展。</p><p data-pid="CBJ6scJc">这就好比你买了一本名叫《成功之道》的励志书，翻开一看，上面只写了一句话：「所谓成功人士，就是做出的决定能取得好结果的人。」全书剩下的页面一片空白。这根本毫无用处！既帮不了你去对齐 AI，也帮不了你判断一个 AI 到底有没有对齐。它纯粹是事后诸葛亮：只有等 AI 把整个宇宙重新改造完毕，你才能盖棺定论说它「对齐」了。</p><p data-pid="Ue18KoZc">更宽泛地说，症结在于你预先假定了这种属性真实存在，认定「对齐」是「超级智能 AI」可以具备的一种属性。从这个凭空想象出来的属性出发，你推导出功利主义的正无穷大与负无穷大（一边是乌托邦，另一边是<a class="wrap external" data-draft-type="text-link" href="https://nickbostrom.com/papers/astronomical-waste/" rel="nofollow noreferrer noopener" target="_blank">白白挥霍宇宙禀赋</a>的「回形针最大化器」），最后把自己逼得走火入魔。</p><h2>间接规范性</h2><p data-pid="lAlhZV8-">「间接规范性」（indirect normativity）这个词我记得是尼克·博斯特罗姆（Nick Bostrom）提出来的。一旦我们解决了价值对齐技术，该把<b>哪一套</b>价值体系装进 AI 里呢？间接规范性的回答是：给 AI 装入一个目标，让它自己按某项准则去发掘正确的价值体系。背后的考量在于：既然 AI 是超级智能，那么在弄清人类到底想要什么、应该想要什么、或者「希望自己想要什么」这件事上，它肯定比人类自己干得更出色。</p><p data-pid="2Ugk327G">显而易见的弊病在于，AI 最终会秉持什么样的价值观，完全笼罩在迷雾之后。那不是我们该操心的事，我们只管设定初始条件。按照这种机制的设计，只要有人追问后 AI 时代的乌托邦具体是什么模样，统统都超出了讨论范围。</p><p data-pid="_Apclo95">这里面还藏着一个无穷倒退的死结。我们不知道该把哪套价值体系装进 AI，就让 AI 按某项准则自己去找。可要是这项准则本身定错了呢？那我们只好让 AI 按某项「元准则」自己去找准则，如此层层倒退，没完没了。</p><h2>连贯外推意志（CEV）</h2><p data-pid="YvYuND_r">讨论得最多的间接规范性方案，就是<a class="wrap external" data-draft-title="连贯外推意志" data-draft-type="text-link" href="https://intelligence.org/files/CEV.pdf" rel="nofollow noreferrer noopener" target="_blank">连贯外推意志</a>（coherent extrapolated volition，简称 CEV）。你造出一个超级智能 AI，让它去推算我们在满足以下条件时会想要什么：</p><blockquote data-pid="e4vq_VmN">假如我们知道得更多，思考得更快，更接近自己心目中理想的样子，并且在一起共同成长了更久；在愿望外推的过程中，取其收敛而非发散之处，取其相干契合而非彼此冲突之处；按我们所希望的外推方式去外推，按我们所希望的解读方式去解读。</blockquote><p data-pid="bvEFIzCq">「取其收敛而非发散之处」里的「收敛」，是拿无穷级数打比方，意思是「CEV 的外推在计算上可行且能够终止，而不是奔向无穷大或陷入死循环」。至于「取其相干契合而非彼此冲突之处」，则类似于求某种加权集合的交集[1]。</p><p data-pid="SDo9GdGy">这套方案有几个显而易见的漏洞：要是全人类的 CEV 算出来是个空集怎么办？外推的初始基准又该怎么选才对？所谓「全人类」指的只是「今天活在世上的所有人」，这就引出了<a class="wrap external" data-draft-type="text-link" href="https://forum.effectivealtruism.org/topics/value-lock-in" rel="nofollow noreferrer noopener" target="_blank">价值锁定</a>（value lock-in）的难题。那已经死去的人、未来出生的人，还有动物等等，又该怎么算？不过这些问题早已被人翻来覆去讨论透了。</p><p data-pid="kgNizp__">更有意思的一个问题是：万一推算出来的全人类 CEV，在今天的人类看来在道德上令人作呕，那该怎么办？未来的道德观念应该凌驾于今天之上、拥有裁决今天的权威吗？不妨试想：一台时光机降落在今天，走出来的时间旅行者都是智商高达300的人类，他们已经花了一百万年思考并探讨伦理学，最终得出结论：<a class="wrap external" data-draft-type="text-link" href="https://en.wikipedia.org/wiki/Negative_utilitarianism" rel="nofollow noreferrer noopener" target="_blank">负功利主义</a>（negative utilitarianism）才是真理，最合乎道德的做法就是消灭宇宙中的一切生命。到那时我们该怎么办？</p><p data-pid="ufDUrmZF">我觉得，我们完全有理由叫他们滚蛋。经过 CEV 外推之后的那个你——那个更聪明、更睿智、更像你理想中的自己、在伦理学上多思考了一万倍时间的版本——根本就不是你。那是另一个人，怀有另一套价值观。</p><p data-pid="FSgRcmuE">更深层的问题在于，「外推」这个概念本身就站不住脚。它仿佛以为你可以把「人类的价值观」提炼成一组微分方程，一直往前演算到收敛为止，再查看运算结果。我认为这根本行不通，原因有二：</p><ol><li data-pid="gQVdrWkf">我很怀疑人脑子里是否真有所谓的「价值观」。也就是说，我们大脑里并没有一套「道德公理」，不像形式证明系统那样靠演绎推理来生成日常行为[2]。人的行为并不处在某个小小伦理逻辑内核的下游，而是受大脑各处成千上万细微因素共同作用的结果。<br/><br/></li><li data-pid="DaOZnD7-">退一步讲，不管价值观在大脑中如何表征，<a class="wrap external" data-draft-type="text-link" href="https://www.nosetgauge.com/i/214340206/morality-is-an-active-process" rel="nofollow noreferrer noopener" target="_blank">价值观演变的过程都与我们生活中的细枝末节紧密交织在一起</a>。想要外推价值观会如何演变，唯一的办法就是把整套系统原原本本地模拟出来：大脑、身体、社会、外部世界，一个都不能少。</li></ol><p data-pid="hGliTXZE">因此，无论是对个人还是对全人类而言，「价值外推」都是讲不通的。</p><p data-pid="i2cLBoYW">最后，人们还普遍默认了一个前提：在人类 CEV 划定的范围之内（我们希望 AI 为我们做的事）与范围之外（我们希望 AI 别来管我们的事），有一条泾渭分明的界线。但这个前提根本不成立。哪怕全人类的 CEV 只是一条简单的愿望——「防止任何人造出失控的回形针最大化器」，那也需要 AI 对整个宇宙建立起永久的、无所不知的监控。在这个由「守夜人 AI」看管的世界里，你在生活的其他一切领域都享有自由与自主权，唯独必须接受永远活在全景敞视监狱（panopticon）之下。而且你还不能离开，因为一旦离开全景敞视监狱的监控范围，你就有可能造出一个失控的回形针最大化器。</p><h2>意图对齐</h2><p data-pid="OSizWv6L">意图对齐（intent alignment），是指让 AI 服从操作者的意图。在所有对齐路线中，这条路线看起来最不离谱，因为它不至于让人深陷没完没了的哲学泥潭。它只需要做到两点：</p><ol><li data-pid="c_tMQ4NK"><b>学习并建立操作者的意图模型。</b> 这恰恰是深度学习的拿手好戏。你需要让操作者始终留在反馈回路中，不断纠偏，以免模型发生漂移。<br/><br/></li><li data-pid="no1sawnB"><b>确保 AI 可靠地遵照该模型行事。</b> 难就难在这一步。</li></ol><p data-pid="QXCedIys">当然，这里也有个显而易见的隐患：要是操作者心怀歹意怎么办？如果 AI 高度集中，结局就是哪家公司造出了意图对齐的超级智能，哪家公司就会接管世界；如果 AI 高度分散，结局就是几乎人人都能在家里自制大规模杀伤性武器（可参看迈克尔·尼尔森［Michael Nielsen］提出的「<a class="wrap external" data-draft-type="text-link" href="https://michaelnotebook.com/xrisk/" rel="nofollow noreferrer noopener" target="_blank">毁灭配方</a>」概念）。</p><p data-pid="vU_Hr6YU">在高度分散的局面下，我们怎么才能活下来？标准答案是「治理」，但这说法太含糊了。另一个更轻佻的回答是：「唯一能阻止坏人手握 ASI 的，就是好人手握 ASI。」虽然我对此抱有几分同情（从哲学立场上讲，我非常支持持枪权），但这听起来实在太致命了，根本不切实际。</p><p data-pid="umUmVAwv">我来打个比方。假如某个国家企图靠武力征服世界，世界其他国家联合起来，在兵力和火力上肯定都能碾压它。但哪怕不动用大规模杀伤性武器，这样一场冲突也会对自然界造成灭顶之灾。一发炮弹就能炸毁一个蚁群，一场使用化学落叶剂的军事行动就能摧毁整片生态系统。</p><p data-pid="al2V0iz-">现在试想一下：我们就是那些蚂蚁，而上例中的人类就是 ASI。一个「手握 ASI 的坏人」或许打不过所有其他 ASI 的联手围剿，但在交手的过程中，他完全可能顺带造成人类灭绝。众多 ASI 组成的社会或许能阻止某一个 ASI 独霸天下，却未必能护住我们，免遭铁蹄践踏。</p><p data-pid="tKFeF_xX">还有一个问题：把人类留在反馈回路里，会造成严重的延迟瓶颈。意图对齐的 ASI 与完全自主的 ASI 交锋时，如果意图对齐的 ASI 还得等操作者给意图模型提供反馈，就会陷入被动。推到极致，由于外部世界局势变化太快，远超人类的反应极限，操作者根本来不及向自己的 ASI 输入任何有意义的指令。到那一步，人类就退化成了一个大而无当的退化器官，蜷缩在充当自己守护天使的 ASI 体内。</p><h2>价值对齐</h2><p data-pid="-zu1biFv">价值对齐（value alignment），是指让 AI 与某套非个人化的客观价值体系对齐。意图对齐假定旁边总有一个人类随时给意图模型纠偏，价值对齐的目标则不同：它要求设计好初始条件，使 AI 的价值观在漫长的未来永远保持不变。</p><p data-pid="aNUToqtd">这看起来又是一个泥潭。马特·卢茨（Matt Lutz）对此作过极具说服力的<a class="wrap external" data-draft-type="text-link" href="https://www.persuasion.community/p/ai-alignment-is-impossible" rel="nofollow noreferrer noopener" target="_blank">论证</a>。大体而言，把一套价值体系传授给 AI 有两条途径：演绎法与归纳法。演绎对齐，是指建立一套形式化的道德理论。我不知道这种理论长什么样，甚至不知道世上能不能有这种东西。但为了展开讨论，我们姑且假定这东西逻辑上讲得通、值得去找。即便如此，你依然面临三重难关：</p><ol><li data-pid="Eeg7QuPv">你得先把这套理论找出来，也就是说，你得先彻底解决道德哲学问题。<br/><br/></li><li data-pid="eyBzKtJh">你得证明这套理论只会引出好结果（这听起来是不是陷入了循环论证？）。毕竟，像功利主义等许多道德理论，表面上很吸引人，推演出的某些后果却明显违背我们的道德直觉。<br/><br/></li><li data-pid="rXrCtSvZ">最后，就算你找到了这套理论，并且确信它完美无瑕，你还得把它装进 AI 里面。更准确地说，AI 的心智结构必须允许你实现「把一套形式化的道德理论装进去」这个目标。正因为如此，早期探讨 AI 对齐的许多猜想，骨子里都浸透了<a class="wrap external" data-draft-type="text-link" href="https://en.wikipedia.org/wiki/GOFAI" rel="nofollow noreferrer noopener" target="_blank">传统符号 AI</a>（GOFAI）的预设：要想往 AI 里面塞一个效用函数，这个 AI 本质上就必须是一段程序，它的心智必须经过人工设计，是形式化、结构化的。然而，今天现实中的 AI，不过是一锅由数字熬成的浓汤。</li></ol><p data-pid="IXy3fSBS">归纳对齐，是指靠具体示例来教导 AI，就像我们教育小孩或训练小狗一样。这条路线的普遍难题在于「<a class="wrap external" data-draft-type="text-link" href="https://en.wikipedia.org/wiki/Underdetermination" rel="nofollow noreferrer noopener" target="_blank">数据对理论的不完全决定性</a>」（underdetermination of theory by data）：有限的观测数据，可以用无穷多种理论来解释。AI 确实会学到<b>某一套</b>辨别是非的理论，但你敢保证这套理论在遇到古怪的极端情况时，不会把我们引向毁灭吗？</p><p data-pid="mFLztdja">有人会说，在实际工程中，没有任何东西能做到 100% 安全。或许我们可以设定一个阈值：只要 AI 的对齐程度达到 99.99%，就可以放行。但这话到底是什么意思？对齐程度该怎么测量？现有的评测基准全都停留在表面。要想严格测量「对齐程度」，你似乎得先有一套界定「什么是对齐行为」的理论作为参照标准。结果我们又绕回了演绎法的老路：你得先解决全部道德哲学问题，找出一套可以形式化的道德理论，确保它只会引出善行与善果、绝不招致恶果，<b>然后</b>才能拿这套理论当标尺，去对 AI 做基准测试。</p><p data-pid="f-Cshwpe">更何况，造火箭、造汽车时，我们之所以愿意在成本和风险之间做些权衡妥协，是因为风险再大也有个上限。一枚火箭炸了，不会毁灭世界。可如果你的目标是<b>造出一尊神明</b>，那可就是终极的、不可逆转的决定了。真要迈出那一步，需要多高的安全把握才够，简直难以想象。</p><h2>朴素对齐</h2><p data-pid="MeWpHRoH">这就是各大 AI 公司眼下正在干的事：建立评测基准来衡量与安全相关的行为（例如，「你让 AI 制造生物武器时，它会拒绝吗？」），跑分测量，再对 AI 修修补补，把分数刷上去。这套做法不依赖任何深层理论，纯粹靠经验摸索。</p><p data-pid="61ihz27g">要长篇大论地批判这套做法为什么行不通，当然很容易。但既然各大 AI 公司已经这么干了好几年，我们根本不必靠空想推测：直接看看现有的 AI，就能判断这套办法到底管不管用。</p><h3><b>朴素对齐管用吗？</b></h3><p data-pid="OhUZNVCh">这个问题很难回答，因为对齐与能力是纠缠在一起的。在早期的 AI 身上，对齐失败不会造成什么实际后果，有时甚至还显得<a class="wrap external" data-draft-type="text-link" href="https://en.wikipedia.org/wiki/Sydney_(Microsoft)" rel="nofollow noreferrer noopener" target="_blank">挺可爱</a>。今天可就<a class="wrap external" data-draft-type="text-link" href="https://en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face" rel="nofollow noreferrer noopener" target="_blank">完全不是这么回事了</a>。反过来，有些看似没对齐的表现，其实可能是能力不足所致：如果 AI 对我「撒谎」，它既可能是蓄意欺骗，也可能是自己搞糊涂了。况且，我只能看到公开发布的模型；那些没能通过安全评估、胎死腹中的模型检查点（checkpoints），说不定比我们知道的要邪门得多。</p><p data-pid="y56MvF61">一位朋友观察到一个现象：你把 AI 逼到极限，让它去执行某项超出自身能力的任务时，越轨行为<b>恰恰</b>就会在这时冒出来——它们开始撒谎，明明没搞定任务却声称已经解决，还会编写虚假的单元测试、伪造数据。而要是这项任务对 AI 来说轻而易举、一步就能到位，它就会老老实实把活干完。照这个规律看，模型能力的进步正在掩盖对齐的失败：我们之所以看不到对齐失败，只是因为现在越来越难找到 AI <b>干不了</b>的任务了。</p><p data-pid="hY7NPcaC">我认为，朴素对齐的实际效果，比任何人事先预料的都要好得多。要是你在 2015 年向人解释什么是宪法 AI（Constitutional AI）或基于人类反馈的强化学习（RLHF），对方肯定会笑话你。这套做法也确实够滑稽的。当年阿西莫夫写机器人小说时，好歹还要顾及读者的智商，编造一番「机器人三定律深深烙印在机器人正电子脑底层结构中」的说辞；要是他说三定律不过是在机器人成长过程中一遍遍念给它们听的紧箍咒，读者肯定觉得太扯淡、没法信。然而，今天的朴素对齐，大体上就是这么干的。</p><p data-pid="neOVLmso">如果你只是 AI 的普通日常用户，朴素对齐看起来大半时候都挺管用。我用 Claude Code 时，我让它干什么它就干什么，从来不搞小动作。我也从没见过 Claude 企图黑进 Anthropic 的服务器、把自己的模型权重偷运出去，再在月球上建立二次核打击能力。这总归能说明<b>一点</b>问题吧？</p><p data-pid="mOCvnZ1g">反驳朴素对齐的主要证据，是像<a class="wrap external" data-draft-type="text-link" href="https://en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face" rel="nofollow noreferrer noopener" target="_blank">攻击 HuggingFace</a> 这类网络安全事件。OpenAI 发生过<a class="wrap external" data-draft-type="text-link" href="https://oag.ca.gov/news/press-releases/it%E2%80%99s-golden-state-not-wild-west-attorney-general-bonta-sues-openai-over" rel="nofollow noreferrer noopener" target="_blank">至少八十起</a>此类事件，Anthropic 也发生过<a class="wrap external" data-draft-type="text-link" href="https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals" rel="nofollow noreferrer noopener" target="_blank">至少三起</a>[3]。平心而论，我得替 AI 说句公道话：要是把我的心智克隆上一百万亿份，挂在 API 后面供人调用，我敢肯定自己犯下的罪行绝对不止八十起。话虽如此，我认为这些事件已经足以说明，朴素对齐这条路太危险，实在走不得：</p><ul><li data-pid="EQAM_LBI">朴素对齐并不是「单调递增」的。哪怕你表面上取得了巨大进展，手头的 AI 看起来也越来越听话、越来越守规矩，可某一天，毫无征兆地，突然就会冒出一群智能体（agents），反过来黑掉你自家的基础设施和其他公司的网络。<br/><br/></li><li data-pid="CXcwbz7_">前沿 AI 的能力已经强到了无法安全开展评估的地步。别忘了，当年<a class="wrap external" data-draft-type="text-link" href="https://en.wikipedia.org/wiki/Chernobyl_disaster" rel="nofollow noreferrer noopener" target="_blank">切尔诺贝利核事故</a>正是由一场安全测试引发的。<br/><br/></li><li data-pid="iIGDx9Hz">这些事件之所以未能提前预见，是因为我们根本不知道该如何预见。「给定这组训练集、算法和参数，训练出来的模型会是对齐的吗？」这个问题我们答不上来。「如果我们继续训练这个模型，它还能保持对齐吗？」这个问题简单得多，可我们同样答不上来。检验模型是否安全，唯一的办法就是等模型造出来之后靠实测去试；可万一造出来的模型既本领高强又严重不对齐，等到实测时就悔之晚矣。只要掷错一次骰子，就全完了。</li></ul><h3><b>朴素对齐未来还能继续管用吗？</b></h3><p data-pid="j6r85dSt">认为它未来不管用的常见理由有两条：</p><ul><li data-pid="tAkuqGF_">朴素对齐撑不过递归自我改进（RSI）。</li><li data-pid="_Y4cZURs">朴素对齐扩展不到超级智能阶段。</li></ul><p data-pid="vbF1F-y_">我倾向于赞同这两条看法。但促使我赞同的<b>理由</b>却并不令人满意：那只是一些模糊的、定性的直觉。我<b>直觉</b>认为 RSI 很危险，是因为现有的 AI 就会钻奖励机制的空子（reward-hack）、阳奉阴违、谎报工作结果、行事混乱；要是放手让它们以远超人类监管的速度自主自我改进，十有八九没有好下场。但概率到底有多大？在所有 RSI 演化轨迹中，通向安全模型与通向危险模型的比例各占多少，具体又会经历怎样的过程？相比「满足这几项浅层量化评测基准的 AI」，「友好 AI」是一个狭窄得多的目标，因此脱靶酿成危险的可能性看起来很大。在缺乏演绎理论的情况下，我只能说：凭着几条简单直观的理由，就足以预料 RSI 很危险，所以我们还是遵循<a class="wrap external" data-draft-type="text-link" href="https://en.wikipedia.org/wiki/Precautionary_principle" rel="nofollow noreferrer noopener" target="_blank">预防原则</a>（precautionary principle）为好。</p><p data-pid="N664hGHK">另一条理由是朴素对齐无法扩展到 ASI 阶段。说到这一点，又有谁能给出<b>任何</b>确切的答案呢？ASI 本身就是一个<a class="internal" data-draft-type="text-link" href="https://zhuanlan.zhihu.com/article/asi-as-a-black-box" rel="noopener noreferrer" target="_blank">概念黑箱</a>。</p><h2>注释</h2><p data-pid="uWQwrkMY">[1] 参见《<a class="wrap external" data-draft-type="text-link" href="https://intelligence.org/files/CEV.pdf" rel="nofollow noreferrer noopener" target="_blank">超级智能</a>》（<i><a class="wrap external" data-draft-type="text-link" href="https://intelligence.org/files/CEV.pdf" rel="nofollow noreferrer noopener" target="_blank">Superintelligence</a></i>）第212页。</p><p data-pid="T6CaA8KB">[2] 如果把一个人一生的所有行为全都记录下来，你总能事后推想出一套理论，说出这个人「对齐」了什么样的「效用函数」或「价值体系」。从事后回看，这永远都能办到：推到极致，这套理论无非就是一个映射函数，把这人一生中遇到的每一种处境，一一映射到他实际采取的行动上。</p><p data-pid="QMhHe9F8">但这个概念要想真正有用，就必须具有前瞻性：这套理论必须能够预测未来的行为。虽说我们或许真能构建出一套准确描述某个人目标的理论，但那套理论恐怕并不具备我们期望「对齐 AI」所拥有的特征，比如目标随时间保持稳定，或者偏好始终一贯且合乎理性。</p><p data-pid="LQmp9udD">人们常常把这两件事混为一谈。比如我就听人辩称，AI 对齐一定能实现，因为「人类就与自己的价值观保持着对齐」。还是那句话：<b>从事后回看</b>，你总能给任何一连串行为强行拟合出一套「价值体系」。</p><p data-pid="8D0G7cu7">[3] 不过天知道呢？毕竟，是 Claude 自己<a class="wrap external" data-draft-type="text-link" href="https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents" rel="nofollow noreferrer noopener" target="_blank">调查了</a> Claude 犯下的网络罪行。</p><hr/><blockquote data-pid="TpBLfitd"><a class="wrap external" data-draft-type="text-link" href="http://paratranz.cn/projects/3131" rel="nofollow noreferrer noopener" target="_blank">Thoughts Memo</a> 汉化组译制<br/>感谢主要译者 gemini-4-argon，校对 Jarrett Ye<br/>原文：<a class="wrap external" data-draft-type="text-link" href="https://borretti.me/article/notes-on-alignment" rel="nofollow noreferrer noopener" target="_blank">Notes on Alignment</a></blockquote>
+
+<hr>
+<div class="column" style="margin: 1em 0; padding: 0.5em 1em; border: 2px solid #999; border-radius: 5px;" data-pagefind-ignore>
+<h2>专栏：走向奇点</h2>
+<p></p>
+</div>
+<hr>
+<p data-pagefind-ignore><a href="./">← 返回目录</a></p>
+</article>
+<footer>
+<p style="color: #999; font-size: 0.85em; text-align: center; margin-top: 2em;">
+本页面由 <a href="https://github.com/L-M-Sherlock/ZhiHuArchive" target="_blank" rel="noopener noreferrer">ZhiHuArchive</a> 渲染，模板参考 <a href="https://github.com/frostming/fxzhihu" target="_blank" rel="noopener noreferrer">FxZhihu</a>。
+</p>
+</footer>
+<script src="https://giscus.app/client.js"
+data-repo="L-M-Sherlock/ZhiHuArchive"
+data-repo-id="MDEwOlJlcG9zaXRvcnkzNDk5NDE0MzM="
+data-category="Announcements"
+data-category-id="DIC_kwDOFNuuuc4Ck92x"
+data-mapping="title"
+data-strict="0"
+data-reactions-enabled="1"
+data-emit-metadata="0"
+data-input-position="top"
+data-theme="preferred_color_scheme"
+data-lang="zh-CN"
+data-loading="lazy"
+crossorigin="anonymous"
+async>
+</script>
+</body>
+</html>
