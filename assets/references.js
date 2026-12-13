@@ -1,11 +1,7 @@
 (() => {
     const stack = [];
     const noteLinks = new WeakMap();
-    const preview = document.createElement('aside');
-    preview.className = 'ref-preview';
-    preview.id = 'ref-preview';
-    preview.setAttribute('aria-label', '注释预览');
-    let active;
+    const previews = [];
     let restoringFocus = false;
     let timer;
 
@@ -16,36 +12,45 @@
         return node;
     }
 
-    function closePreview() {
+    // Cards are siblings so the parent card's scroll container cannot clip a child.
+    function closePreview(keep = 0) {
         clearTimeout(timer);
-        active?.removeAttribute('aria-describedby');
-        active = null;
-        preview.remove();
+        timer = null;
+        while (previews.length > keep) {
+            const {trigger, card} = previews.pop();
+            trigger.removeAttribute('aria-describedby');
+            card.remove();
+        }
     }
 
     function placePreview() {
-        if (!active) return;
-        const rect = active.getBoundingClientRect();
         const height = document.documentElement.clientHeight;
         const width = document.documentElement.clientWidth;
-        if (rect.bottom < 0 || rect.top > height) return closePreview();
-        const below = height - rect.bottom - 20;
-        const above = rect.top - 20;
-        const flip = below < 400 && above > below;
-        preview.style.maxHeight = Math.min(400, flip ? above : below) + 'px';
-        const top = flip ? rect.top - preview.offsetHeight - 8 : rect.bottom + 8;
-        const left = Math.max(12, Math.min(rect.left - 24, width - preview.offsetWidth - 12));
-        preview.style.top = top + 'px';
-        preview.style.left = left + 'px';
-        preview.style.setProperty('--tip', (rect.left + rect.width / 2 - left) + 'px');
-        preview.classList.toggle('above', flip);
+        for (const [depth, {trigger, card}] of previews.entries()) {
+            const rect = trigger.getBoundingClientRect();
+            const parent = previews[depth - 1]?.card.getBoundingClientRect();
+            if (rect.bottom < (parent?.top ?? 0) || rect.top > (parent?.bottom ?? height)) {
+                return closePreview(depth);
+            }
+            const below = height - rect.bottom - 20;
+            const above = rect.top - 20;
+            const flip = below < 400 && above > below;
+            card.style.maxHeight = Math.min(400, flip ? above : below) + 'px';
+            const top = flip ? rect.top - card.offsetHeight - 8 : rect.bottom + 8;
+            const left = Math.max(12, Math.min(rect.left - 24, width - card.offsetWidth - 12));
+            card.style.top = top + 'px';
+            card.style.left = left + 'px';
+            card.style.setProperty('--tip', (rect.left + rect.width / 2 - left) + 'px');
+            card.classList.toggle('above', flip);
+        }
     }
 
     function leave() {
         clearTimeout(timer);
         timer = setTimeout(() => {
-            if (!preview.matches(':hover, :focus-within') &&
-                !active?.matches(':hover')) closePreview();
+            const last = previews.findLastIndex(({trigger, card}) =>
+                card.matches(':hover, :focus-within') || trigger.matches(':hover'));
+            closePreview(last + 1);
         }, 180);
     }
 
@@ -129,14 +134,22 @@
 
     function show(trigger, link, note) {
         clearTimeout(timer);
-        if (active === trigger) return;
-        closePreview();
-        active = trigger;
-        trigger.setAttribute('aria-describedby', preview.id);
+        const depth = previews.findIndex(({card}) => card.contains(trigger)) + 1;
+        if (previews[depth]?.trigger === trigger) {
+            closePreview(depth + 1);
+            return;
+        }
+        closePreview(depth);
+        const card = element('aside', 'ref-preview');
+        card.id = depth ? 'ref-preview-' + depth : 'ref-preview';
+        card.setAttribute('aria-label', '注释预览');
+        card.addEventListener('pointerleave', leave);
+        trigger.setAttribute('aria-describedby', card.id);
         const box = content(link, note);
-        preview.replaceChildren(box);
-        preview.classList.toggle('rich', !!local(link));
-        document.body.append(preview);
+        card.append(box);
+        card.classList.toggle('rich', !!local(link));
+        previews.push({trigger, card});
+        document.body.append(card);
         placePreview();
         if (local(link)) readArticle(link, box);
     }
@@ -261,10 +274,9 @@
 
     function appendPane(id, link, trigger, note) {
         // Reuse a preview even if the request for its body is still in flight.
-        const existing = preview.querySelector('.ref-title');
-        const reuse = trigger && active === trigger &&
-            existing?.getAttribute('href') === link.getAttribute('href');
-        const box = reuse ? preview.firstElementChild : content(link, note);
+        const existing = trigger && previews.findLast(({card}) =>
+            card.querySelector('.ref-title')?.getAttribute('href') === link.getAttribute('href'));
+        const box = existing ? existing.card.firstElementChild : content(link, note);
         closePreview();
         const pane = element('aside', 'ref-pane');
         pane.setAttribute('aria-label', '站内阅读');
@@ -283,10 +295,11 @@
         pane.append(bar, box);
         stack.push({pane, trigger, id});
         track.append(pane);
-        if (!reuse) readArticle(link, box);
+        if (!existing) readArticle(link, box);
     }
 
     function openPane(trigger, link, note) {
+        if (trigger.closest('.ref-preview')) trigger = previews[0].trigger;
         const id = link.getAttribute('href').slice(2, -5);
         const parent = trigger.closest('.ref-pane');
         const index = stack.findIndex(item => item.pane === parent) + 1;
@@ -335,13 +348,13 @@
 
     function bindPreview(trigger, link, text) {
         trigger.addEventListener('pointerenter', event => {
-            if (event.pointerType === 'mouse' && !preview.contains(trigger)) {
+            if (event.pointerType === 'mouse') {
                 show(trigger, link, text);
             }
         });
         trigger.addEventListener('pointerleave', leave);
         trigger.addEventListener('focus', () => {
-            if (!restoringFocus && trigger.matches(':focus-visible') && !preview.contains(trigger)) {
+            if (!restoringFocus && trigger.matches(':focus-visible')) {
                 show(trigger, link, text);
             }
         });
@@ -376,13 +389,8 @@
                 if (local(link) && location.protocol === 'file:') return;
                 event.preventDefault();
                 event.stopPropagation();
-                const inside = preview.contains(trigger);
-                if (local(link) && (inside || !touch || event.detail === 0)) {
-                    openPane(inside ? active : trigger, link, text);
-                } else if (inside) {
-                    const anchor = active;
-                    closePreview();
-                    show(anchor, link, text);
+                if (local(link) && (!touch || event.detail === 0)) {
+                    openPane(trigger, link, text);
                 } else {
                     show(trigger, link, text);
                 }
@@ -394,29 +402,36 @@
     if (!root) return;
     bindNotes(root);
     restoreStack();
-    preview.addEventListener('pointerenter', () => clearTimeout(timer));
-    preview.addEventListener('pointerleave', leave);
     document.addEventListener('click', event => {
         const link = event.target.closest('a');
         if (!local(link) || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey ||
             location.protocol === 'file:' || link.closest('.ref-toolbar')) return;
         if (!link.closest('.ref-content, article[data-pagefind-body]')) return;
         event.preventDefault();
-        openPane(preview.contains(link) ? active : link, link);
+        openPane(link, link);
     });
     function dismissOutside(event) {
-        if (active && !active.contains(event.target) && !preview.contains(event.target)) closePreview();
+        const index = previews.findLastIndex(({trigger, card}) =>
+            trigger.contains(event.target) || card.contains(event.target));
+        closePreview(index + 1);
     }
+    // A card removed with Escape does not emit pointerleave.
+    document.addEventListener('pointermove', event => {
+        if (!timer && previews.length && event.pointerType === 'mouse' &&
+            !event.target.closest('.ref-preview, [aria-describedby]')) leave();
+    });
     document.addEventListener('pointerdown', dismissOutside);
     document.addEventListener('focusin', dismissOutside);
     document.addEventListener('keydown', event => {
+        const current = previews.at(-1);
         if (event.key === 'Escape') {
-            if (active) {
-                if (preview.contains(document.activeElement)) active.focus();
-                closePreview();
+            if (current) {
+                const depth = previews.length - 1;
+                if (current.card.contains(document.activeElement)) current.trigger.focus();
+                closePreview(depth);
             } else if (stack.length) closePane();
-        } else if (event.key === 'Tab' && active && event.target === active && !event.shiftKey) {
-            const first = preview.querySelector('a');
+        } else if (event.key === 'Tab' && event.target === current?.trigger && !event.shiftKey) {
+            const first = current.card.querySelector('a');
             if (first) {
                 event.preventDefault();
                 first.focus({preventScroll: true});
@@ -424,7 +439,7 @@
         }
     });
     window.addEventListener('resize', placePreview);
-    document.addEventListener('scroll', event => {
-        if (active && !preview.contains(event.target)) placePreview();
+    document.addEventListener('scroll', () => {
+        if (previews.length) placePreview();
     }, true);
 })();
