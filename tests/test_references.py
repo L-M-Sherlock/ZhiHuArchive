@@ -49,6 +49,41 @@ class TestReferences(unittest.TestCase):
                 self.assertNotIn("data-excerpt", rss)
                 self.assertIn(url, rss)
 
+    def test_backlinks_include_context_and_deduplicate_sources(self):
+        self.refs.preview("10")
+        self.refs.index_page(
+            "11",
+            {
+                "question": {"title": "一个问题"},
+                "author": {"name": "甲"},
+                "voteup_count": 1,
+                "created_time": 1,
+            },
+            '<p>论证 &amp; 数据<sup data-numero="1" data-url="https://zhuanlan.zhihu.com/p/10">[1]</sup>。</p>'
+            '<p><a href="./10.html">重复链接</a><a href="./11.html">自引</a></p>',
+        )
+        self.refs.index_page(
+            "12",
+            {
+                "title": "一篇文章",
+                "author": {"name": "乙"},
+                "voteup_count": 0,
+                "created": 2,
+            },
+            '<p>另一段<a href="https://link.zhihu.com/?target=https%3A%2F%2Fzhuanlan.zhihu.com%2Fp%2F10">上下文</a></p>'
+            '<p><a href="https://example.org/p/11">外部地址</a></p>',
+        )
+        block = BeautifulSoup(self.refs.backlinks("10"), "html.parser")
+        self.assertIsNotNone(block.select_one("aside[data-pagefind-ignore]"))
+        self.assertEqual(
+            [a["href"] for a in block.select("a")], ["./12.html", "./11.html"]
+        )
+        self.assertEqual(
+            [a.get_text() for a in block.select("a span")],
+            ["另一段上下文", "论证 & 数据。"],
+        )
+        self.assertEqual(self.refs.backlinks("11"), "")
+
     def test_plain_notes_external_links_and_repeated_numbers(self):
         note = '<sup data-numero="2" data-text="&lt;img&gt;">[2]</sup>'
         content = (

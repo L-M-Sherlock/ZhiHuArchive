@@ -34,6 +34,21 @@ class TestReadingStack(unittest.TestCase):
         )
         self.page.route("**/*", serve)
 
+    def test_backlinks_open_citing_page(self):
+        page = self.page
+        page.goto("http://archive.test/627555200.html#backlinks")
+        block = page.locator("#backlinks")
+        expect(block.locator("a:visible")).to_have_count(6)
+        block.locator("summary").click()
+        expect(block.locator("details a").first).to_be_visible()
+        link = block.locator("a").first
+        title = link.locator("strong").inner_text()
+        link.hover()
+        expect(page.locator("#ref-preview .ref-title")).to_have_text(title)
+        link.click()
+        expect(page.locator(".ref-pane .ref-title")).to_have_text(title)
+        expect(page.locator(".ref-pane article")).to_be_visible()
+
     def test_full_note_precedes_target_article(self):
         page = self.page
         page.goto("http://archive.test/2113333881961239035.html#note-5")

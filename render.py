@@ -7,7 +7,7 @@ from html import escape
 from urllib.parse import urlsplit
 from tqdm import tqdm
 
-from references import References
+from references import References, archive_id
 from theme import THEME_HEAD_SNIPPET, THEME_SWITCHER_HTML, write_theme_assets
 from feedgen.feed import FeedGenerator
 import zoneinfo
@@ -26,8 +26,8 @@ with open("restorations.json", "r", encoding="utf-8") as f:
 with open("question_locks.json", "r", encoding="utf-8") as f:
     locked_questions = set(json.load(f))
 
-article_ids = [file.stem for file in Path("./article").glob("*.json")]
-answer_ids = [file.stem for file in Path("./answer").glob("*.json")]
+article_ids = {file.stem for file in Path("./article").glob("*.json")}
+answer_ids = {file.stem for file in Path("./answer").glob("*.json")}
 
 fg = FeedGenerator()
 fg.id(f"{BASE_URL}/feed.xml")
@@ -74,7 +74,7 @@ def replace_url(url: str) -> str:
     author_url = normalize_author_url(url)
     if author_url in AUTHOR_PROFILE_URLS.values():
         return author_url
-    _id = url.split("/")[-1]
+    _id = archive_id(url)
     if _id in article_ids or _id in answer_ids:
         return f"./{_id}.html"
     return url
@@ -431,6 +431,7 @@ article_template = """<!DOCTYPE html>
     <article data-pagefind-body>
         ${"archive_notice"}
         ${"content"}
+        ${"backlinks"}
         ${"reference"}
         <hr>
         <div class="column" style="margin: 1em 0; padding: 0.5em 1em; border: 2px solid #999; border-radius: 5px;" data-pagefind-ignore>
@@ -527,6 +528,7 @@ def fill_article_template(
         .replace('${"comment_count"}', str(data["comment_count"]))
         .replace('${"archive_notice"}', archival_restoration_notice(restoration))
         .replace('${"content"}', data["content"])
+        .replace('${"backlinks"}', "" if is_rss else references.backlinks(file.stem))
         .replace('${"reference"}', references.section(data["content"], is_rss))
         .replace(
             '${"column_title"}',
@@ -544,6 +546,16 @@ Path("html").mkdir(exist_ok=True)
 write_theme_assets(Path("html"))
 for asset in ("references.css", "references.js"):
     shutil.copyfile(Path("assets") / asset, Path("html") / asset)
+
+# Build the reverse link index before rendering either kind of page.
+for folder, prefix in (("article", "p"), ("answer", "answer")):
+    for path in tqdm(sorted(Path(folder).glob("*.json")), desc=f"Indexing {folder}"):
+        record = json.loads(path.read_text(encoding="utf-8"))
+        if "error" not in record:
+            restored = restorations_data.get(f"/{prefix}/{path.stem}")
+            references.index_page(
+                path.stem, record, apply_archival_restoration(record["content"], restored)
+            )
 
 for file in tqdm(list(Path("article").glob("*.json"))):
     with open(file, "r", encoding="utf-8") as f:
@@ -755,6 +767,7 @@ answer_template = """<!DOCTYPE html>
         ${"question"}
         ${"archive_notice"}
         ${"content"}
+        ${"backlinks"}
         ${"reference"}
         <hr>
         <p data-pagefind-ignore><a href="./">← 返回目录</a></p>
@@ -915,6 +928,7 @@ def fill_answer_template(
         .replace('${"question"}', question_block)
         .replace('${"archive_notice"}', archival_restoration_notice(restoration))
         .replace('${"content"}', data["content"])
+        .replace('${"backlinks"}', "" if is_rss else references.backlinks(file.stem))
         .replace('${"reference"}', references.section(data["content"], is_rss))
         .replace("    ", "")
     )

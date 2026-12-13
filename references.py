@@ -5,7 +5,7 @@ import math
 import re
 from html import escape
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import parse_qs, urlsplit
 
 from bs4 import BeautifulSoup
 
@@ -14,10 +14,41 @@ def plain_text(html: str) -> str:
     return BeautifulSoup(html, "html.parser").get_text(" ", strip=True)
 
 
+def archive_id(url: str) -> str | None:
+    """Resolve direct, redirected and already rewritten links to an archive ID."""
+    parsed = urlsplit(url)
+    if parsed.hostname == "link.zhihu.com":
+        parsed = urlsplit(parse_qs(parsed.query).get("target", [""])[0])
+    if parsed.hostname in ("zhuanlan.zhihu.com", "www.zhihu.com"):
+        match = re.fullmatch(r"/(?:p|question/\d+/answer|answer)/(\d+)/?", parsed.path)
+    elif parsed.hostname == "l-m-sherlock.github.io":
+        match = re.fullmatch(r"/ZhiHuArchive/(\d+)\.html", parsed.path)
+    elif not parsed.netloc and not parsed.scheme:
+        match = re.fullmatch(r"(?:\./)?(\d+)\.html", parsed.path)
+    else:
+        return None
+    return match[1] if match else None
+
+
+def citation_context(node) -> str:
+    block = node.find_parent(["p", "li", "blockquote", "figcaption", "td", "h2", "h3"])
+    if not block:
+        return ""
+    text = " ".join(block.get_text().split())
+    label = " ".join(node.get_text().split())
+    position = max(0, text.find(label))
+    start = max(0, min(position - 45, len(text) - 110))
+    end = start + 110
+    excerpt = re.sub(r"\[\d+\]", "", text[start:end]).strip()
+    return ("…" if start else "") + excerpt + ("…" if end < len(text) else "")
+
+
 class References:
     def __init__(self, root: Path):
         self.root = root
         self.previews = {}
+        self.incoming = {}
+        self.created = {}
 
     def preview(self, stem: str) -> dict:
         if stem not in self.previews:
@@ -34,7 +65,20 @@ class References:
         if "error" in data:
             return {}
 
-        body = BeautifulSoup(data["content"], "html.parser")
+        return self.index_page(stem, data, data["content"])
+
+    def index_page(self, stem: str, data: dict, content: str) -> dict:
+        body = BeautifulSoup(content, "html.parser")
+        self.created[stem] = data.get("created") or data.get("created_time") or 0
+        for node in body.select("a[href], sup[data-numero][data-url]"):
+            url = node.get("href") if node.name == "a" else node["data-url"]
+            target = archive_id(url)
+            if not target or target == stem:
+                continue
+            sources = self.incoming.setdefault(target, {})
+            if stem not in sources or not sources[stem]:
+                sources[stem] = citation_context(node)
+
         for note in body.select("sup[data-numero]"):
             note.decompose()
         text = body.get_text(" ", strip=True)
@@ -43,13 +87,46 @@ class References:
         excerpt = " ".join(excerpt.split())
         if len(excerpt) > 180:
             excerpt = excerpt[:179].rstrip("，。；、 ") + "…"
-        return {
+        self.previews[stem] = {
             "title": plain_text(data.get("title") or data["question"]["title"]),
             "author": data["author"]["name"],
             "votes": data["voteup_count"],
             "minutes": max(1, math.ceil(chars / 500)),
             "excerpt": excerpt,
         }
+
+        return self.previews[stem]
+
+    def backlinks(self, stem: str) -> str:
+        sources = self.incoming.get(stem)
+        if not sources:
+            return ""
+        cards = []
+        for source in sorted(
+            sources, key=lambda key: (self.created[key], key), reverse=True
+        ):
+            info = self.previews[source]
+            title = info["title"]
+            context = sources[source]
+            if not context or context == self.previews[stem]["title"]:
+                context = info["excerpt"][:110]
+            cards.append(
+                f'<a class="backlink" href="./{source}.html" data-title="{escape(title)}"'
+                f' data-author="{escape(info["author"])}" data-votes="{info["votes"]}"'
+                f' data-minutes="{info["minutes"]}" data-excerpt="{escape(context)}">'
+                f"<strong>{escape(title)}</strong><span>{escape(context)}</span></a>"
+            )
+        more = ""
+        if len(cards) > 6:
+            more = (
+                f"<details><summary>其余 {len(cards) - 6} 篇</summary>"
+                f'<div class="backlink-grid">{"".join(cards[6:])}</div></details>'
+            )
+        return (
+            '<aside class="backlinks" id="backlinks" data-pagefind-ignore>'
+            f"<h2>引用本文的内容 <span>{len(cards)}</span></h2>"
+            f'<div class="backlink-grid">{"".join(cards[:6])}</div>{more}</aside>'
+        )
 
     def link(self, url: str, is_rss: bool) -> str:
         if not url:
@@ -59,17 +136,11 @@ class References:
             return ""
         attrs = ""
         label = url
-        match = None
-        if parsed.hostname in ("zhuanlan.zhihu.com", "www.zhihu.com"):
-            match = re.fullmatch(
-                r"/(?:p|question/\d+/answer|answer)/(\d+)/?", parsed.path
-            )
-        elif parsed.hostname == "l-m-sherlock.github.io":
-            match = re.fullmatch(r"/ZhiHuArchive/(\d+)\.html", parsed.path)
-        if match and not is_rss:
-            preview = self.preview(match[1])
+        target = archive_id(url)
+        if target and not is_rss:
+            preview = self.preview(target)
             if preview:
-                url = f"./{match[1]}.html"
+                url = f"./{target}.html"
                 label = "站内阅读 ↗"
                 attrs = "".join(
                     f' data-{key}="{escape(str(value))}"'
