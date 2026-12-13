@@ -103,10 +103,21 @@
     color: var(--accent, #2059ac);
 }
 .ref-note {
-    color: var(--muted, #627186);
-    border-left: 2px solid var(--line, #dbe2ef);
-    padding-left: 10px;
-    margin-bottom: 1em;
+    white-space: pre-line;
+    padding-bottom: 14px;
+    margin-bottom: 14px;
+    border-bottom: 1px solid var(--line, #dbe2ef);
+}
+.ref-note::before {
+    content: "注释";
+    display: inline-block;
+    margin-right: 0.6em;
+    padding: 0 0.45em;
+    border-radius: 4px;
+    font-size: 0.86em;
+    font-weight: 600;
+    color: var(--accent, #2059ac);
+    background: rgba(70, 134, 222, 0.12);
 }
 .yue .ref-content article :is(p, ul, ol, blockquote) {
     font: inherit;

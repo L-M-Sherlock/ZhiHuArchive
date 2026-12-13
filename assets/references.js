@@ -106,6 +106,9 @@
     function content(link, note = '') {
         const box = element('div', 'ref-content');
         const info = link?.dataset;
+        if (note && info?.title && !info.title.includes(note)) {
+            box.append(element('div', 'ref-note', note));
+        }
         if (info?.author) {
             const meta = metadata(info);
             const read = element('a', 'ref-read', '站内阅读 ↗');
@@ -117,9 +120,6 @@
             const title = element('a', 'ref-title', info.title || note || link.textContent);
             title.href = link.getAttribute('href');
             box.append(title);
-            if (note && info.title && !info.title.includes(note)) {
-                box.append(element('div', 'ref-note', note));
-            }
             box.append(element('div', 'ref-excerpt', info.excerpt || '正在载入正文…'));
         } else {
             box.append(document.createTextNode(note || link.hostname));
@@ -362,7 +362,9 @@
 
     function bindNotes(article) {
         for (const link of article.querySelectorAll('a[href]')) {
-            if (local(link)) bindPreview(link, link, '');
+            if (!local(link)) continue;
+            const note = link.closest('[id^="ref-"]') ? link.previousSibling?.textContent : '';
+            bindPreview(link, link, note?.replace(/^\d+\.\s*/, '').trim());
         }
         for (const note of article.querySelectorAll('sup[data-numero]')) {
             if (note.closest('.question-detail-body')) continue;

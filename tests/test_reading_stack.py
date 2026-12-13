@@ -34,11 +34,23 @@ class TestReadingStack(unittest.TestCase):
         )
         self.page.route("**/*", serve)
 
+    def test_full_note_precedes_target_article(self):
+        page = self.page
+        page.goto("http://archive.test/2113333881961239035.html#note-5")
+        page.locator("#note-5").hover()
+        note = page.locator('sup[data-numero="5"]').first.get_attribute("data-text")
+        expect(page.locator("#ref-preview article")).to_be_visible()
+        expect(page.locator("#ref-preview .ref-note:first-child")).to_have_text(note)
+        expect(page.locator("#ref-preview .ref-title")).to_have_text(
+            "我们应如何评判研究？"
+        )
+
     def test_nested_preview_preserves_parent_scroll(self):
         page = self.page
         page.goto("http://archive.test/627555200.html#note-5")
         page.locator("#note-5").hover()
         outer = page.locator("#ref-preview")
+        expect(outer.locator(".ref-note")).to_have_count(0)
         marker = outer.locator('sup[data-numero="1"] .ref-trigger')
         marker.hover()
         scroll = outer.locator(".ref-content").evaluate("el => el.scrollTop")
