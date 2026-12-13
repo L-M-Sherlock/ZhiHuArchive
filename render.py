@@ -1,11 +1,13 @@
 import json
 import re
+import shutil
 from pathlib import Path
 from datetime import datetime
 from html import escape
 from urllib.parse import urlsplit
 from tqdm import tqdm
 
+from references import References
 from theme import THEME_HEAD_SNIPPET, THEME_SWITCHER_HTML, write_theme_assets
 from feedgen.feed import FeedGenerator
 import zoneinfo
@@ -288,29 +290,14 @@ def normalize_author_url(url: str) -> str:
     return url
 
 
-def extract_reference(html: str) -> str:
-    # Parse HTML with BeautifulSoup
-    soup = BeautifulSoup(html, "html.parser")
-    references = {}
+references = References(Path("."))
 
-    # Find all sup elements and collect references
-    for sup in soup.find_all("sup"):
-        text = sup.get("data-text")
-        url = sup.get("data-url")
-        numero = sup.get("data-numero")
 
-        if text and url and numero:
-            references[numero] = {"text": text, "url": replace_url(url)}
-
-    # Generate reference list if any references were found
-    if references:
-        reference_list = [
-            f'{index}. {ref["text"]} <a href="{ref["url"]}" target="_blank" rel="noopener noreferrer">{ref["url"]}</a>'
-            for index, ref in sorted(references.items(), key=lambda item: int(item[0]))
-        ]
-        return f'<hr><section data-pagefind-ignore><h2>参考</h2>{"<br>".join(reference_list)}</section>'
-
-    return ""
+READING_HEAD = (
+    THEME_HEAD_SNIPPET
+    + '<link rel="stylesheet" href="./references.css">'
+    + '<script src="./references.js" defer></script>'
+)
 
 
 # Create HTML template
@@ -420,6 +407,7 @@ article_template = """<!DOCTYPE html>
     ${"theme_head"}
 </head>
 <body style="max-width: 1000px; margin: 0 auto; padding: 0 1em 0 1em;" class="yue">
+<div class="ref-track"><div class="ref-source">
     <div class="top-bar" data-pagefind-ignore>
         <p class="top-bar-link"><a href="./">← 返回目录</a></p>
         ${"theme_switcher"}
@@ -473,6 +461,7 @@ article_template = """<!DOCTYPE html>
             crossorigin="anonymous"
             async>
     </script>
+</div></div>
 </body>
 </html>"""
 
@@ -520,7 +509,7 @@ def fill_article_template(
     )
     return (
         template.replace('${"title"}', html_attr(title))
-        .replace('${"theme_head"}', THEME_HEAD_SNIPPET)
+        .replace('${"theme_head"}', READING_HEAD)
         .replace('${"theme_switcher"}', THEME_SWITCHER_HTML)
         .replace('${"archive_url"}', html_attr(archive_url_value))
         .replace('${"source_url"}', html_attr(source_url_value))
@@ -538,7 +527,7 @@ def fill_article_template(
         .replace('${"comment_count"}', str(data["comment_count"]))
         .replace('${"archive_notice"}', archival_restoration_notice(restoration))
         .replace('${"content"}', data["content"])
-        .replace('${"reference"}', extract_reference(data["content"]))
+        .replace('${"reference"}', references.section(data["content"], is_rss))
         .replace(
             '${"column_title"}',
             html_attr(data.get("column", {}).get("title", "无")),
@@ -553,6 +542,8 @@ def fill_article_template(
 
 Path("html").mkdir(exist_ok=True)
 write_theme_assets(Path("html"))
+for asset in ("references.css", "references.js"):
+    shutil.copyfile(Path("assets") / asset, Path("html") / asset)
 
 for file in tqdm(list(Path("article").glob("*.json"))):
     with open(file, "r", encoding="utf-8") as f:
@@ -740,6 +731,7 @@ answer_template = """<!DOCTYPE html>
     ${"theme_head"}
 </head>
 <body style="max-width: 1000px; margin: 0 auto; padding: 0 1em 0 1em;" class="yue">
+<div class="ref-track"><div class="ref-source">
     <div class="top-bar" data-pagefind-ignore>
         <p class="top-bar-link"><a href="./">← 返回目录</a></p>
         ${"theme_switcher"}
@@ -835,6 +827,7 @@ answer_template = """<!DOCTYPE html>
             syncState();
         })();
     </script>
+</div></div>
 </body>
 </html>"""
 
@@ -904,7 +897,7 @@ def fill_answer_template(
     )
     return (
         template.replace('${"title"}', html_attr(title))
-        .replace('${"theme_head"}', THEME_HEAD_SNIPPET)
+        .replace('${"theme_head"}', READING_HEAD)
         .replace('${"theme_switcher"}', THEME_SWITCHER_HTML)
         .replace('${"archive_url"}', html_attr(archive_url_value))
         .replace('${"source_url"}', html_attr(source_url_value))
@@ -922,7 +915,7 @@ def fill_answer_template(
         .replace('${"question"}', question_block)
         .replace('${"archive_notice"}', archival_restoration_notice(restoration))
         .replace('${"content"}', data["content"])
-        .replace('${"reference"}', extract_reference(data["content"]))
+        .replace('${"reference"}', references.section(data["content"], is_rss))
         .replace("    ", "")
     )
 

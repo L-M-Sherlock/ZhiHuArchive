@@ -1,0 +1,220 @@
+.yue .ref-trigger {
+    scroll-margin-top: 36vh;
+    appearance: none;
+    margin: 0;
+    border: 0;
+    padding: 0 0.12em;
+    background: transparent;
+    color: var(--accent, #2059ac);
+    font: inherit;
+    line-height: 1.2;
+    cursor: pointer;
+}
+.yue .ref-trigger:is(:hover, :focus-visible, [aria-describedby]),
+.yue article a[aria-current] {
+    background: rgba(70, 134, 222, 0.16);
+}
+.ref-preview, .ref-pane {
+    box-sizing: border-box;
+    background: var(--surface, #fff);
+    color: var(--text, #333);
+    font: 16px/1.75 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    overflow-wrap: anywhere;
+    text-align: left;
+}
+.ref-preview {
+    position: fixed;
+    z-index: 110;
+    border: 1px solid var(--line, #e0e1e5);
+    border-radius: 10px;
+    width: max-content;
+    max-width: min(500px, 100vw - 24px);
+    box-shadow: 0 6px 40px rgb(20 30 50 / 13%), 0 1px 8px rgb(20 30 50 / 5%);
+    font-size: 14px;
+}
+.ref-preview.rich {
+    width: 500px;
+}
+.ref-preview::before {
+    content: "";
+    position: absolute;
+    top: -7px;
+    left: clamp(14px, var(--tip) - 7px, 100% - 26px);
+    width: 12px;
+    height: 12px;
+    border: inherit;
+    border-right: none;
+    border-bottom: none;
+    background: inherit;
+    transform: rotate(45deg);
+}
+.ref-preview.above::before {
+    top: auto;
+    bottom: -7px;
+    transform: rotate(225deg);
+}
+.ref-content {
+    box-sizing: border-box;
+    padding: 26px 32px 60px;
+}
+.ref-preview .ref-content {
+    padding: 14px 18px;
+    max-height: inherit;
+    overflow: auto;
+    overscroll-behavior: contain;
+}
+.ref-preview.rich .ref-content {
+    padding: 20px 24px;
+}
+.ref-meta, .ref-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    font-size: 14px;
+}
+.ref-meta {
+    margin-bottom: 8px;
+    color: var(--accent, #2059ac);
+    font: 0.9em/1.5 ui-monospace, monospace;
+}
+.ref-meta span:first-child {
+    margin-right: auto;
+}
+.ref-meta span:nth-child(2), .ref-read {
+    white-space: nowrap;
+}
+.yue .ref-content .ref-title {
+    display: block;
+    padding: 0;
+    margin: 0 0 0.55em;
+    border: 0;
+    color: inherit;
+    font: bold 1.55em/1.35 -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+}
+.yue .ref-content a.ref-title:hover {
+    color: var(--accent, #2059ac);
+    background: transparent;
+}
+.yue .ref-content a:not(.ref-title), .yue .ref-toolbar a {
+    color: var(--accent, #2059ac);
+}
+.ref-note {
+    color: var(--muted, #627186);
+    border-left: 2px solid var(--line, #dbe2ef);
+    padding-left: 10px;
+    margin-bottom: 1em;
+}
+.yue .ref-content article :is(p, ul, ol, blockquote) {
+    font: inherit;
+    margin: 0 0 0.85em;
+}
+.yue .ref-content article :is(h1, h2, h3, h4) {
+    margin: 1em 0 0.35em;
+    font-size: 1.18em;
+}
+.yue .ref-content article > :first-child {
+    margin-top: 0;
+}
+.ref-content img {
+    max-width: 100%;
+    height: auto;
+}
+.ref-track, .ref-source {
+    display: contents;
+}
+html.reading-stack {
+    overflow: hidden;
+}
+.reading-stack .ref-track {
+    display: flex;
+    position: fixed;
+    inset: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    background: var(--soft, #f9fafb);
+}
+.reading-stack :is(.ref-pane, .ref-source) {
+    display: block;
+    position: sticky;
+    left: var(--inset);
+    min-width: 0;
+    flex: 0 0 var(--page-width);
+    box-sizing: border-box;
+    overflow: auto;
+    overscroll-behavior-y: contain;
+    background: var(--surface, #fff);
+    overflow-wrap: anywhere;
+    border-right: 1px solid var(--line, #e5e7eb);
+    box-shadow: -6px 0 14px rgb(15 23 42 / 5%);
+}
+.reading-stack .ref-source {
+    padding: 0 32px;
+    font-size: 16px;
+}
+.reading-stack .ref-source img {
+    max-width: 100%;
+}
+.ref-spine {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    padding: 26px 0;
+    border: 0;
+    border-right: 1px solid var(--line, #e5e7eb);
+    writing-mode: vertical-rl;
+    text-align: start;
+    font: 600 16px/1.4 -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+    letter-spacing: 0.06em;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    color: var(--text, #364152);
+    background: var(--surface, white);
+    cursor: pointer;
+    z-index: 90;
+}
+.ref-spine.right {
+    border-left: 1px solid var(--line, #e5e7eb);
+    box-shadow: -5px 0 14px rgb(15 23 42 / 9%);
+}
+.ref-spine:is(:hover, :focus-visible) {
+    color: var(--accent, #2059ac);
+    background: var(--soft, #eff6ff);
+}
+.ref-toolbar {
+    top: 0;
+    position: sticky;
+    padding: 10px 30px;
+    z-index: 1;
+    background: var(--surface, #fff);
+    border-bottom: 1px solid var(--line, #e5e7eb);
+}
+.ref-toolbar button {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--accent, #2059ac);
+    font: inherit;
+    cursor: pointer;
+}
+.ref-toolbar button:hover {
+    text-decoration: underline;
+}
+@media (max-width: 760px) {
+    .reading-stack .ref-track {
+        scroll-snap-type: x mandatory;
+    }
+    .reading-stack :is(.ref-pane, .ref-source) {
+        left: auto;
+        scroll-snap-align: start;
+    }
+    .ref-content, .ref-toolbar, .reading-stack .ref-source {
+        padding-inline: 18px;
+    }
+    .ref-preview.rich .ref-content {
+        padding: 16px;
+    }
+}
