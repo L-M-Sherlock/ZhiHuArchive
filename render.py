@@ -1,13 +1,12 @@
 import json
 import re
-import shutil
 from pathlib import Path
 from datetime import datetime
 from html import escape
 from urllib.parse import urlsplit
 from tqdm import tqdm
 
-from references import References, archive_id
+from references import References, archive_id, write_reference_assets
 from theme import THEME_HEAD_SNIPPET, THEME_SWITCHER_HTML, write_theme_assets
 from feedgen.feed import FeedGenerator
 import zoneinfo
@@ -293,11 +292,7 @@ def normalize_author_url(url: str) -> str:
 references = References(Path("."))
 
 
-READING_HEAD = (
-    THEME_HEAD_SNIPPET
-    + '<link rel="stylesheet" href="./references.css">'
-    + '<script src="./references.js" defer></script>'
-)
+READING_HEAD = THEME_HEAD_SNIPPET + write_reference_assets(Path("html"))
 
 
 # Create HTML template
@@ -544,8 +539,6 @@ def fill_article_template(
 
 Path("html").mkdir(exist_ok=True)
 write_theme_assets(Path("html"))
-for asset in ("references.css", "references.js"):
-    shutil.copyfile(Path("assets") / asset, Path("html") / asset)
 
 # Build the reverse link index before rendering either kind of page.
 for folder, prefix in (("article", "p"), ("answer", "answer")):

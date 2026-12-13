@@ -34,6 +34,54 @@ class TestReadingStack(unittest.TestCase):
         )
         self.page.route("**/*", serve)
 
+    @unittest.skipUnless(Path("html/index.html").exists(), "Run summary.py first")
+    def test_index_preview_after_switching_and_sorting(self):
+        page = self.page
+        page.goto("http://archive.test/index.html")
+        for selector in ("#articles-list", "#answers-list"):
+            if selector == "#answers-list":
+                page.locator(".tab-button").last.click()
+                page.locator('[data-sort-by="created"]').click()
+            link = page.locator(selector + " .item a").first
+            link.hover()
+            card = page.locator("#ref-preview")
+            expect(card.locator("article")).to_be_visible()
+            expect(card.locator(".ref-read")).to_have_attribute(
+                "href", link.get_attribute("href")
+            )
+            expect(card.locator(".ref-meta")).to_contain_text("分钟")
+            expect(link).to_have_attribute("target", "_blank")
+            page.keyboard.press("Escape")
+            expect(card).to_have_count(0)
+
+    def test_backlinks_with_stale_unversioned_styles(self):
+        page = self.page
+        page.route(
+            "**/references.css",
+            lambda route: route.fulfill(body="", content_type="text/css"),
+        )
+        page.goto("http://archive.test/304193622.html#backlinks")
+        grid = page.locator("#backlinks .backlink-grid").first
+        expect(grid).to_have_css("display", "grid")
+        expect(grid.locator(".backlink").first).to_have_css("display", "block")
+        self.assertEqual(
+            len(
+                grid.evaluate(
+                    "el => getComputedStyle(el).gridTemplateColumns.split(' ')"
+                )
+            ),
+            2,
+        )
+        page.set_viewport_size({"width": 390, "height": 820})
+        self.assertEqual(
+            len(
+                grid.evaluate(
+                    "el => getComputedStyle(el).gridTemplateColumns.split(' ')"
+                )
+            ),
+            1,
+        )
+
     def test_backlinks_open_citing_page(self):
         page = self.page
         page.goto("http://archive.test/627555200.html#backlinks")

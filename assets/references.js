@@ -1,4 +1,5 @@
 (() => {
+    const root = document.querySelector('article[data-pagefind-body]');
     const stack = [];
     const noteLinks = new WeakMap();
     const previews = [];
@@ -37,10 +38,11 @@
             const flip = below < 400 && above > below;
             card.style.maxHeight = Math.min(400, flip ? above : below) + 'px';
             const top = flip ? rect.top - card.offsetHeight - 8 : rect.bottom + 8;
-            const left = Math.max(12, Math.min(rect.left - 24, width - card.offsetWidth - 12));
+            const anchorX = rect.left + rect.width / 2;
+            const left = Math.max(12, Math.min(anchorX - 44, width - card.offsetWidth - 12));
             card.style.top = top + 'px';
             card.style.left = left + 'px';
-            card.style.setProperty('--tip', (rect.left + rect.width / 2 - left) + 'px');
+            card.style.setProperty('--tip', (anchorX - left) + 'px');
             card.classList.toggle('above', flip);
         }
     }
@@ -82,6 +84,17 @@
             while (article.lastElementChild?.matches('hr')) article.lastElementChild.remove();
             const title = container.querySelector('.ref-title');
             title.textContent = page.querySelector('header h1')?.textContent || title.textContent;
+            if (!container.querySelector('.ref-meta')) {
+                const author = page.querySelector('header [rel="author"]')?.textContent.trim().replace(/^@/, '');
+                const votes = page.querySelector('header [rel="stats"]')?.textContent.match(/\d+/)?.[0];
+                if (author && votes) {
+                    const length = Array.from(article.childNodes)
+                        .filter(node => !node.matches?.('[data-pagefind-ignore]'))
+                        .reduce((sum, node) => sum + node.textContent.replace(/\s/g, '').length, 0);
+                    const minutes = Math.max(1, Math.ceil(length / 500));
+                    title.before(metadata({author, votes, minutes}, container.closest('.ref-preview') && link));
+                }
+            }
             container.querySelector('.ref-excerpt').replaceWith(article);
             if (container.closest('.ref-pane')) markChain();
             placePreview();
@@ -96,10 +109,15 @@
         }
     }
 
-    function metadata(info) {
+    function metadata(info, link) {
         const meta = element('div', 'ref-meta');
         meta.append(element('span', '', info.author),
             element('span', '', `▲ ${info.votes} · ${info.minutes} 分钟`));
+        if (link) {
+            const read = element('a', 'ref-read', '站内阅读 ↗');
+            read.href = link.getAttribute('href');
+            meta.append(read);
+        }
         return meta;
     }
 
@@ -110,11 +128,7 @@
             box.append(element('div', 'ref-note', note));
         }
         if (info?.author) {
-            const meta = metadata(info);
-            const read = element('a', 'ref-read', '站内阅读 ↗');
-            read.href = link.getAttribute('href');
-            meta.append(read);
-            box.append(meta);
+            box.append(metadata(info, link));
         }
         if (local(link)) {
             const title = element('a', 'ref-title', info.title || note || link.textContent);
@@ -141,6 +155,7 @@
         }
         closePreview(depth);
         const card = element('aside', 'ref-preview');
+        if (!root) card.classList.add('yue');
         card.id = depth ? 'ref-preview-' + depth : 'ref-preview';
         card.setAttribute('aria-label', '注释预览');
         card.addEventListener('pointerleave', leave);
@@ -155,7 +170,7 @@
     }
 
     const track = document.querySelector('.ref-track');
-    const source = track.querySelector('.ref-source');
+    const source = track?.querySelector('.ref-source');
     const mobile = matchMedia('(max-width: 760px)');
     const spines = [];
     let pageWidth, spineWidth;
@@ -337,14 +352,14 @@
         markChain();
     }
 
-    track.addEventListener('scroll', () => {
+    track?.addEventListener('scroll', () => {
         closePreview();
         updateSpines();
     });
     window.addEventListener('resize', () => {
         if (stack.length) layout();
     });
-    window.addEventListener('popstate', restoreStack);
+    if (root) window.addEventListener('popstate', restoreStack);
 
     function bindPreview(trigger, link, text) {
         trigger.addEventListener('pointerenter', event => {
@@ -388,10 +403,10 @@
             trigger.addEventListener('pointerdown', event => touch = event.pointerType === 'touch');
             trigger.addEventListener('click', event => {
                 if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-                if (local(link) && location.protocol === 'file:') return;
+                if (local(link) && (location.protocol === 'file:' || (!root && !touch))) return;
                 event.preventDefault();
                 event.stopPropagation();
-                if (local(link) && (!touch || event.detail === 0)) {
+                if (root && local(link) && (!touch || event.detail === 0)) {
                     openPane(trigger, link, text);
                 } else {
                     show(trigger, link, text);
@@ -400,15 +415,59 @@
         }
     }
 
-    const root = document.querySelector('article[data-pagefind-body]');
-    if (!root) return;
-    bindNotes(root);
-    restoreStack();
+    function bindIndex() {
+        // Delegate to cover sorted rows and search results inserted after page load.
+        const selector = '.item-list .item > a, .search-result-title > a';
+        let pending;
+        let touchLink;
+        document.addEventListener('pointerover', event => {
+            const link = event.target.closest(selector);
+            if (!local(link) || event.pointerType !== 'mouse' || link.contains(event.relatedTarget)) return;
+            clearTimeout(pending);
+            pending = setTimeout(() => {
+                if (link.matches(':hover')) show(link, link);
+            }, 160);
+        });
+        document.addEventListener('pointerout', event => {
+            const link = event.target.closest(selector);
+            if (!link || link.contains(event.relatedTarget)) return;
+            clearTimeout(pending);
+            leave();
+        });
+        document.addEventListener('focusin', event => {
+            const link = event.target.closest(selector);
+            if (local(link) && link.matches(':focus-visible')) show(link, link);
+        });
+        document.addEventListener('pointerdown', event => {
+            clearTimeout(pending);
+            touchLink = event.pointerType === 'touch' && event.target.closest(selector);
+        });
+        document.addEventListener('click', event => {
+            const link = event.target.closest(selector);
+            if (link && link === touchLink && local(link) && previews[0]?.trigger !== link) {
+                event.preventDefault();
+                show(link, link);
+            }
+            touchLink = null;
+        });
+    }
+
+    if (root) {
+        bindNotes(root);
+        restoreStack();
+    } else if (location.protocol !== 'file:') {
+        bindIndex();
+    }
     document.addEventListener('click', event => {
         const link = event.target.closest('a');
         if (!local(link) || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey ||
             location.protocol === 'file:' || link.closest('.ref-toolbar')) return;
         if (!link.closest('.ref-content, article[data-pagefind-body]')) return;
+        if (!root) {
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            return;
+        }
         event.preventDefault();
         openPane(link, link);
     });

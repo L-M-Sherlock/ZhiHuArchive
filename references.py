@@ -1,5 +1,6 @@
 """Build inline citation previews from the archive."""
 
+import hashlib
 import json
 import math
 import re
@@ -8,6 +9,21 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
 from bs4 import BeautifulSoup
+
+
+def write_reference_assets(output_dir: Path) -> str:
+    """Give each asset a new URL when its contents change."""
+    output_dir.mkdir(parents=True, exist_ok=True)
+    urls = {}
+    for suffix in ("css", "js"):
+        name = f"references.{suffix}"
+        data = (Path(__file__).parent / "assets" / name).read_bytes()
+        (output_dir / name).write_bytes(data)
+        urls[suffix] = f"./{name}?v={hashlib.sha256(data).hexdigest()[:12]}"
+    return (
+        f'<link rel="stylesheet" href="{urls["css"]}">'
+        f'<script src="{urls["js"]}" defer></script>'
+    )
 
 
 def plain_text(html: str) -> str:
@@ -114,7 +130,7 @@ class References:
                 f'<a class="backlink" href="./{source}.html" data-title="{escape(title)}"'
                 f' data-author="{escape(info["author"])}" data-votes="{info["votes"]}"'
                 f' data-minutes="{info["minutes"]}" data-excerpt="{escape(context)}">'
-                f"<strong>{escape(title)}</strong><span>{escape(context)}</span></a>"
+                f"<div><strong>{escape(title)}</strong></div><span>{escape(context)}</span></a>"
             )
         more = ""
         if len(cards) > 6:

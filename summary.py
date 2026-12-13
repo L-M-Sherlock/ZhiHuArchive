@@ -7,6 +7,7 @@ from datetime import datetime, timezone
 from bs4 import BeautifulSoup
 
 from on_this_day import generate_on_this_day
+from references import write_reference_assets
 from theme import THEME_HEAD_SNIPPET, THEME_SWITCHER_HTML, write_theme_assets
 
 BASE_URL = "https://l-m-sherlock.github.io/ZhiHuArchive"
@@ -720,6 +721,7 @@ html_content = (
     </script>
 """
     + f"""    {THEME_HEAD_SNIPPET}
+    {write_reference_assets(Path("html"))}
 </head>
 <body data-pagefind-ignore="all">
     <div class="index-header">

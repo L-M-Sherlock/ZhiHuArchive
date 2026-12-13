@@ -304,3 +304,20 @@ html.reading-stack {
         gap: 16px;
     }
 }
+
+/* The index uses its own typography outside the reading cards. */
+.ref-preview.yue :is(figure, blockquote) {
+    margin: 1em 0;
+}
+.ref-preview.yue blockquote {
+    border-left: 3px solid var(--line, #dbe2ef);
+    padding-left: 1em;
+}
+.ref-preview.yue pre {
+    white-space: pre-wrap;
+}
+.ref-preview.yue figcaption {
+    color: var(--muted, #657184);
+    font-size: 0.9em;
+    text-align: center;
+}
