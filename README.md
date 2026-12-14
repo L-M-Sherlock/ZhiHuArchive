@@ -12,6 +12,14 @@
 
 将本次新增或更新的备份、路径清单和状态文件（包括有变化的 `question_locks.json`）一同提交并推送到 `main`。GitHub Actions 会生成并发布带有最新标记的网站。
 
+# 站内搜索
+
+首页支持搜索标题、摘录和正文，回答还会匹配问题描述。连续文字按原文匹配，空格分隔的关键词必须同时出现。用英文双引号可以搜索含空格的完整短语，如 `"spaced repetition"`。
+
+`summary.py` 生成首页和 `html/search/` 下的索引分片。浏览器按查询加载分片，再按需读取匹配页面的文本。旧版的 `search-index.json` 保留供兼容使用。部署时应同时更新首页和分片，以免文档位置不一致。
+
+本地依次运行 `uv run python render.py` 和 `uv run python summary.py` 后，可用 `uv run python -m http.server 8764 --bind 127.0.0.1 --directory html` 预览。有 Chrome 的环境可运行 `uv run --with playwright python -m unittest discover -s tests` 验证搜索、下载量和阅读交互。
+
 # 致谢
 
 本项目参考了 [fxzhihu](https://github.com/frostming/fxzhihu) 的数据抓取思路和页面渲染模板，非常感谢开发者的辛勤付出。
