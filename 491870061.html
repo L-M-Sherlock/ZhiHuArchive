@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<title>迁移学习 | ZhiHu Archive</title>
+<meta charset="UTF-8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="迁移学习 | ZhiHu Archive">
+<meta property="og:site_name" content="ZhiHu Archive for Thoughts Memo">
+<meta property="og:url" content="https://l-m-sherlock.github.io/ZhiHuArchive/491870061.html">
+<meta property="og:image" content="https://picx.zhimg.com/v2-fe94d4935c38629e67c8d0a50e2210a8_720w.jpg?source=172ae18b">
+<meta property="og:description" content="另见 合意困难，来自 Bjork [1]关于一个活跃的兴趣领域，见： 提取练习和迁移学习 [2]。参考文献Reder, L., &amp; Klatzky, R. L. (1994). Transfer: Training for performance. In D. Druckman &amp; R. A. Bjork (Ed...">
+<meta name="description" content="另见 合意困难，来自 Bjork [1]关于一个活跃的兴趣领域，见： 提取练习和迁移学习 [2]。参考文献Reder, L., &amp; Klatzky, R. L. (1994). Transfer: Training for performance. In D. Druckman &amp; R. A. Bjork (Ed...">
+<meta data-pagefind-meta="title" content="迁移学习">
+<meta data-pagefind-meta="image" content="https://picx.zhimg.com/v2-fe94d4935c38629e67c8d0a50e2210a8_720w.jpg?source=172ae18b">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="迁移学习 | ZhiHu Archive">
+<meta name="twitter:description" content="另见 合意困难，来自 Bjork [1]关于一个活跃的兴趣领域，见： 提取练习和迁移学习 [2]。参考文献Reder, L., &amp; Klatzky, R. L. (1994). Transfer: Training for performance. In D. Druckman &amp; R. A. Bjork (Ed...">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+<meta name="google-site-verification" content="U7ZAFUgGNK60mmMqaRygg5vy-k8pwbPbDFXNjDCu7Xk" />
+<link rel="canonical" href="https://l-m-sherlock.github.io/ZhiHuArchive/491870061.html">
+<link rel="alternate" type="application/rss+xml" title="ZhiHu Archive for Thoughts Memo" href="https://l-m-sherlock.github.io/ZhiHuArchive/feed.xml">
+<link rel="stylesheet" href="https://gcore.jsdelivr.net/npm/yue.css@0.4.0/yue.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"迁移学习","description":"另见 合意困难，来自 Bjork [1]关于一个活跃的兴趣领域，见： 提取练习和迁移学习 [2]。参考文献Reder, L., & Klatzky, R. L. (1994). Transfer: Training for performance. In D. Druckman & R. A. Bjork (Ed...","author":{"@type":"Person","name":"Thoughts Memo","url":"https://www.zhihu.com/people/L.M.Sherlock"},"datePublished":"2022-04-02T09:24:22+08:00","dateModified":"2025-08-13T09:26:42+08:00","mainEntityOfPage":{"@type":"WebPage","@id":"https://l-m-sherlock.github.io/ZhiHuArchive/491870061.html"},"url":"https://l-m-sherlock.github.io/ZhiHuArchive/491870061.html","isPartOf":{"@type":"WebSite","name":"ZhiHu Archive for Thoughts Memo","url":"https://l-m-sherlock.github.io/ZhiHuArchive/"},"image":["https://picx.zhimg.com/v2-fe94d4935c38629e67c8d0a50e2210a8_720w.jpg?source=172ae18b"]}</script>
+<script>
+const redirect = false;
+if (redirect) {
+window.location.replace("https://zhuanlan.zhihu.com/p/491870061");
+}
+</script>
+<style>
+.origin_image {
+width: 100%;
+}
+figure {
+margin: 1.4em 0;
+}
+figure img {
+width: 100%;
+}
+img {
+vertical-align: middle;
+}
+.author {
+display: flex;
+gap: 1em;
+align-items: center;
+}
+#avatar {
+width: 100px;
+height: 100px;
+}
+.author > div {
+flex: 1;
+}
+a {
+color: #2563eb;
+text-decoration: none;
+border-bottom: 1px solid rgba(37, 99, 235, 0.3);
+border-radius: 4px;
+padding: 0 0.1em;
+transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+a:hover,
+a:focus-visible {
+color: #1d4ed8;
+border-bottom-color: rgba(29, 78, 216, 0.6);
+background-color: rgba(37, 99, 235, 0.08);
+}
+a:focus-visible {
+outline: none;
+box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25);
+}
+a[data-draft-type="link-card"] {
+display: block;
+border-bottom: none;
+text-decoration: underline;
+text-decoration-color: rgba(37, 99, 235, 0.3);
+padding: 0;
+background: none;
+}
+.references {
+font-size: 0.85em;
+}
+.formula-display {
+display: block;
+text-align: center;
+}
+.archive-restoration-notice {
+margin: 1.25em 0;
+padding: 0.75em 1em;
+border-left: 4px solid #ea580c;
+background: #fff7ed;
+color: #7c2d12;
+}
+.archive-restoration-notice p {
+margin: 0.35em 0 0;
+}
+.archive-restored-content {
+padding-left: 0.85em;
+border-left: 4px solid #f97316;
+background: #fff7ed;
+}
+</style>
+<script>(function(){var k='zhihu-archive-theme',p='auto';try{var s=localStorage.getItem(k);if(s==='light'||s==='dark'||s==='auto')p=s;}catch(e){}var d=p==='dark'||(p==='auto'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);var r=document.documentElement;r.dataset.theme=d?'dark':'light';r.dataset.themePref=p;})();</script>
+<link rel="stylesheet" href="./theme.css">
+<script src="./theme.js" defer></script><link rel="stylesheet" href="./references.css?v=63aec40cd002"><script src="./references.js?v=99618d829422" defer></script>
+</head>
+<body style="max-width: 1000px; margin: 0 auto; padding: 0 1em 0 1em;" class="yue">
+<div class="ref-track"><div class="ref-source">
+<div class="top-bar" data-pagefind-ignore>
+<p class="top-bar-link"><a href="./">← 返回目录</a></p>
+<div class="theme-switcher" role="group" aria-label="主题模式" data-pagefind-ignore><button type="button" class="theme-btn" data-theme-option="auto" aria-pressed="false" title="跟随系统主题">自动</button><button type="button" class="theme-btn" data-theme-option="light" aria-pressed="false" title="浅色模式">浅色</button><button type="button" class="theme-btn" data-theme-option="dark" aria-pressed="false" title="深色模式">深色</button></div>
+</div>
+<hr>
+<header>
+<img class="origin_image" src="https://picx.zhimg.com/v2-fe94d4935c38629e67c8d0a50e2210a8_720w.jpg?source=172ae18b"/>
+<h1><a href="https://zhuanlan.zhihu.com/p/491870061" target="_blank" rel="noopener noreferrer">迁移学习</a></h1>
+<div class="author">
+<img class="avatar" id="avatar" src="https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=172ae18b" />
+<div>
+<h2 rel="author">
+<a href="https://www.zhihu.com/people/L.M.Sherlock" target="_blank" rel="noopener noreferrer">@Thoughts Memo</a>
+</h2>
+<p>学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本</p>
+</div>
+</div>
+<time datetime="2022-04-02T01:24:22">发表于 2022年04月02日</time>
+<p rel="stats"style="color: #999; font-size: 0.9em;">10 👍 / 4 💬</p>
+</header>
+<article data-pagefind-body>
+
+<p data-pid="YTMbpcrL">另见<a class="wrap external" href="https://notes.andymatuschak.org/z49u8mtc9wZoY7siV7nz4V3PG2oMkNBn7AgUk" rel="nofollow noreferrer noopener" target="_blank">合意困难，来自 Bjork</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="1" data-text="Bjork ：「上帝啊，这个困难正合我意」——  合意困难" data-url="https://zhuanlan.zhihu.com/p/490699755">[1]</sup></p><p data-pid="hkPlm6s3">关于一个活跃的兴趣领域，见：<a class="wrap external" href="https://notes.andymatuschak.org/z2a8QGPfUmdLCVokLaegNzmaU6ehC58CUtYi" rel="nofollow noreferrer noopener" target="_blank">提取练习和迁移学习</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="2" data-text="提取练习和迁移学习" data-url="https://zhuanlan.zhihu.com/p/536670074">[2]</sup>。</p><hr/><h2>参考文献</h2><ul><li data-pid="HV7D89Ab">Reder, L., &amp; Klatzky, R. L. (1994). Transfer: Training for performance. In D. Druckman &amp; R. A. Bjork (Eds.), Learning, Remembering, Believing: Enhancing Human Performance (pp. 25–56). National Academies Press. <a class="external" href="https://doi.org/10.17226/2303" rel="nofollow noreferrer noopener" target="_blank"><span class="invisible">https://</span><span class="visible">doi.org/10.17226/2303</span><span class="invisible"></span></a></li></ul><h3>准备读：</h3><ul><li data-pid="wQ7ioJu-"> Barnett, S. M., &amp; Ceci, S. J. (2002). When and where do we apply what we learn? A taxonomy for far transfer. Psychological Bulletin, 128(4), 612–637. <a class="external" href="https://doi.org/10.1037/0033-2909.128.4.612" rel="nofollow noreferrer noopener" target="_blank"><span class="invisible">https://</span><span class="visible">doi.org/10.1037/0033-29</span><span class="invisible">09.128.4.612</span><span class="ellipsis"></span></a><br/> </li><li data-pid="D1wSSKun"> Gick, M. L., &amp; Holyoak, K. J. (1987). The Cognitive Basis of Knowledge Transfer. In Transfer of Learning (pp. 9–46). Elsevier. <a class="external" href="https://doi.org/10.1016/B978-0-12-188950-0.50008-4" rel="nofollow noreferrer noopener" target="_blank"><span class="invisible">https://</span><span class="visible">doi.org/10.1016/B978-0-</span><span class="invisible">12-188950-0.50008-4</span><span class="ellipsis"></span></a><br/> </li></ul><h2>链接至本文（已汉化）</h2><ul><li data-pid="uXIxPdK1"><a class="internal" href="./412876669.html" rel="noopener noreferrer" target="_blank">助记媒介可以通过简单的应用卡片帮助读者应用他们所学的知识</a></li><li data-pid="I5Xsq_Bi"><a class="internal" href="./490699755.html" rel="noopener noreferrer" target="_blank">Bjork：合意困难</a></li><li data-pid="3My9bOl_"><a class="internal" href="./536670074.html" rel="noopener noreferrer" target="_blank">提取练习和迁移学习</a></li><li data-pid="szZp5tkG"><a class="internal" href="./573838070.html" rel="noopener noreferrer" target="_blank">迁移恰当加工</a></li><li data-pid="ThAibAz5"><a class="internal" href="./677786105.html" rel="noopener noreferrer" target="_blank">人们经常难以回忆起文本的细节，原因在于他们起初就根本没有加工文本</a></li><li data-pid="-oYbtbYa"><a class="internal" href="./678612702.html" rel="noopener noreferrer" target="_blank">阅读理解问题可以发现文本基础的漏洞</a></li><li data-pid="SeFJ6SIJ"><a class="internal" href="./697335410.html" rel="noopener noreferrer" target="_blank">认知学徒制</a></li><li data-pid="1-dIqI26"><a class="internal" href="./1916570545358627430.html" rel="noopener noreferrer" target="_blank">认知负荷理论</a></li><li data-pid="w5woj8uT"><a class="internal" href="./1936721806074545452.html" rel="noopener noreferrer" target="_blank">Anderson, J. R., Reder, L. M., &amp; Simon, H. A. (1996)：《情境学习与教育》</a></li><li data-pid="PhHDP4vR"><a class="internal" href="./1938891290516390556.html" rel="noopener noreferrer" target="_blank">锚定教学法</a></li></ul><h2>声明</h2><p data-pid="EXe-X8pe">此内容发布由 Andy Matuschak 许可。未经允许，不得转载或修改。保留所有权利。</p><p class="ztext-empty-paragraph"><br/></p><blockquote data-pid="qeViQcKW"><a class="wrap external" href="https://paratranz.cn/projects/3131" rel="nofollow noreferrer noopener" target="_blank">Thoughts Memo</a>汉化组译制<br/>题图：あだしま by 2015chaosgroup<br/>原文：<a class="wrap external" href="https://notes.andymatuschak.org/z2hEyCHQpB6UV8z4mYvto7FJud4zWVqZqfxJZ" rel="nofollow noreferrer noopener" target="_blank">Transfer learning (andymatuschak.org)</a></blockquote>
+<aside class="backlinks" id="backlinks" data-pagefind-ignore><h2>引用本文的内容 <span>11</span></h2><div class="backlink-grid"><a class="backlink" href="./1938891290516390556.html" data-title="锚定教学法" data-author="Jarrett Ye" data-votes="7" data-minutes="3" data-excerpt="…教学法」是 John Bransford 同他的 Vanderbilt 认知与技术小组于 20 世纪 90 年代推行的教学设计理念。它在哲学上深受情境学习和建构主义影响；在实践中主要关注迁移学习的问题。"><div><strong>锚定教学法</strong></div><span>…教学法」是 John Bransford 同他的 Vanderbilt 认知与技术小组于 20 世纪 90 年代推行的教学设计理念。它在哲学上深受情境学习和建构主义影响；在实践中主要关注迁移学习的问题。</span></a><a class="backlink" href="./1936721806074545452.html" data-title="Anderson, J. R., Reder, L. M., &amp; Simon, H. A. (1996)：《情境学习与教育》" data-author="Jarrett Ye" data-votes="8" data-minutes="3" data-excerpt="…认知主义的实证基础。诚然，知识有其情境性，但并非完全如此——受多种因素调节的迁移学习确实存在。抽象学习实际上可能比具体的学习更有效，尤其是当学习者需要将知识常规性地泛化到新情境中时。并且，教学可以从隔离和脱离…"><div><strong>Anderson, J. R., Reder, L. M., &amp; Simon, H. A. (1996)：《情境学习与教育》</strong></div><span>…认知主义的实证基础。诚然，知识有其情境性，但并非完全如此——受多种因素调节的迁移学习确实存在。抽象学习实际上可能比具体的学习更有效，尤其是当学习者需要将知识常规性地泛化到新情境中时。并且，教学可以从隔离和脱离…</span></a><a class="backlink" href="./1916570545358627430.html" data-title="认知负荷理论" data-author="Jarrett Ye" data-votes="51" data-minutes="6" data-excerpt="…认知负荷的教学干预实例。 答：（假设外部认知负荷较低）增加变异性，这应能带来更好的迁移学习；参见 Paas, F. G., &amp; Van Merriënboer, J. J. (1994). Variability…"><div><strong>认知负荷理论</strong></div><span>…认知负荷的教学干预实例。 答：（假设外部认知负荷较低）增加变异性，这应能带来更好的迁移学习；参见 Paas, F. G., &amp; Van Merriënboer, J. J. (1994). Variability…</span></a><a class="backlink" href="./697335410.html" data-title="认知学徒制" data-author="Jarrett Ye" data-votes="26" data-minutes="4" data-excerpt="…ohn Seely Brown 和 Susan Newman 提出的。他们受到情境学习的启发，提议将学徒制的技巧应用到认知领域（如数学、阅读、写作），来解决迁移学习的问题，并帮助学生掌握实际操作中的隐性知识。"><div><strong>认知学徒制</strong></div><span>…ohn Seely Brown 和 Susan Newman 提出的。他们受到情境学习的启发，提议将学徒制的技巧应用到认知领域（如数学、阅读、写作），来解决迁移学习的问题，并帮助学生掌握实际操作中的隐性知识。</span></a><a class="backlink" href="./678612702.html" data-title="阅读理解问题可以发现文本基础的漏洞" data-author="Jarrett Ye" data-votes="11" data-minutes="2" data-excerpt="…见构建-整合模型）中的漏洞，尽管我对此没有太多直接体验。对我而言，通过需要推理（即迁移学习）的复杂任务来发现这些漏洞更为常见。当我无法完成这些任务，而我的文本基础又看起来很扎实时，要确定情境模型的具体崩溃点似乎颇有…"><div><strong>阅读理解问题可以发现文本基础的漏洞</strong></div><span>…见构建-整合模型）中的漏洞，尽管我对此没有太多直接体验。对我而言，通过需要推理（即迁移学习）的复杂任务来发现这些漏洞更为常见。当我无法完成这些任务，而我的文本基础又看起来很扎实时，要确定情境模型的具体崩溃点似乎颇有…</span></a><a class="backlink" href="./677786105.html" data-title="人们经常难以回忆起文本的细节，原因在于他们起初就根本没有加工文本" data-author="Jarrett Ye" data-votes="39" data-minutes="4" data-excerpt="当然，分开来说，人们通常难以记忆细节，原因在于他们未能理解那些细节——他们不清楚文字的真正含义，这就大大增加了记忆的难度，尤其是当回忆任务需要哪怕是最轻微的迁移学习。"><div><strong>人们经常难以回忆起文本的细节，原因在于他们起初就根本没有加工文本</strong></div><span>当然，分开来说，人们通常难以记忆细节，原因在于他们未能理解那些细节——他们不清楚文字的真正含义，这就大大增加了记忆的难度，尤其是当回忆任务需要哪怕是最轻微的迁移学习。</span></a></div><details><summary>其余 5 篇</summary><div class="backlink-grid"><a class="backlink" href="./573838070.html" data-title="迁移恰当加工" data-author="Jarrett Ye" data-votes="11" data-minutes="2" data-excerpt="…谁在乎呢？考试不是最重要的，真正的能力才是最重要的。那么，如果我们在真实设定下查看迁移学习的结果，我们是否能发现在提取练习中加入异质的模式有更好的结果？这些更好的结果是否抵得上多项选择的经验/作者成本？例如：…"><div><strong>迁移恰当加工</strong></div><span>…谁在乎呢？考试不是最重要的，真正的能力才是最重要的。那么，如果我们在真实设定下查看迁移学习的结果，我们是否能发现在提取练习中加入异质的模式有更好的结果？这些更好的结果是否抵得上多项选择的经验/作者成本？例如：…</span></a><a class="backlink" href="./536670074.html" data-title="提取练习和迁移学习" data-author="Jarrett Ye" data-votes="17" data-minutes="9" data-excerpt="…是你回答这些具体问题的能力，毕竟你早就见过它们了，而更重要的是这种练习使你对该主题的可用理解产生了怎样的影响。你实际上能用它做什么？如果我问你一个涉及你所练习的知识的开放式问题，你能不能调动这些知识——即迁移学习。"><div><strong>提取练习和迁移学习</strong></div><span>…是你回答这些具体问题的能力，毕竟你早就见过它们了，而更重要的是这种练习使你对该主题的可用理解产生了怎样的影响。你实际上能用它做什么？如果我问你一个涉及你所练习的知识的开放式问题，你能不能调动这些知识——即迁移学习。</span></a><a class="backlink" href="./2495703499.html" data-title="手动设置复习间隔，把很多记忆复习到了七天，发现随着时间的进行，记忆提取速度越来越慢，该如何解决？" data-author="Thoughts Memo" data-votes="17" data-minutes="2" data-excerpt="…免「合意困难」，因为他们认为自己的记忆/理解比实际情况要强。Bjork 认为，「培训经常是非最佳的，因为在实际工作中，学习者会遇到很多变体情况，很多延迟，很多不确定性，而训练无法考虑到这些挑战。」（参见迁移学习）。"><div><strong>手动设置复习间隔，把很多记忆复习到了七天，发现随着时间的进行，记忆提取速度越来越慢，该如何解决？</strong></div><span>…免「合意困难」，因为他们认为自己的记忆/理解比实际情况要强。Bjork 认为，「培训经常是非最佳的，因为在实际工作中，学习者会遇到很多变体情况，很多延迟，很多不确定性，而训练无法考虑到这些挑战。」（参见迁移学习）。</span></a><a class="backlink" href="./490699755.html" data-title="Bjork ：「上帝啊，这个困难正合我意」——  合意困难" data-author="Thoughts Memo" data-votes="30" data-minutes="5" data-excerpt="…免「合意困难」，因为他们认为自己的记忆/理解比实际情况要强。Bjork 认为，「培训经常是非最佳的，因为在实际工作中，学习者会遇到很多变体情况，很多延迟，很多不确定性，而训练无法考虑到这些挑战。」（参见迁移学习）。"><div><strong>Bjork ：「上帝啊，这个困难正合我意」——  合意困难</strong></div><span>…免「合意困难」，因为他们认为自己的记忆/理解比实际情况要强。Bjork 认为，「培训经常是非最佳的，因为在实际工作中，学习者会遇到很多变体情况，很多延迟，很多不确定性，而训练无法考虑到这些挑战。」（参见迁移学习）。</span></a><a class="backlink" href="./412876669.html" data-title="助记媒介可以通过简单的应用卡帮助读者应用他们所学的知识" data-author="Thoughts Memo" data-votes="12" data-minutes="3" data-excerpt="…于鹦鹉学舌地记住熟悉问题的答案。他们有这样的直觉，即真正的理解比这更加灵活，应该可以应用于新的情况 (即迁移学习)。许多读者说他知道，如果他们能将理解应用起来，他们才真正理解某项知识，无论是实践应用还是社会上应用。"><div><strong>助记媒介可以通过简单的应用卡帮助读者应用他们所学的知识</strong></div><span>…于鹦鹉学舌地记住熟悉问题的答案。他们有这样的直觉，即真正的理解比这更加灵活，应该可以应用于新的情况 (即迁移学习)。许多读者说他知道，如果他们能将理解应用起来，他们才真正理解某项知识，无论是实践应用还是社会上应用。</span></a></div></details></aside>
+<hr><section data-pagefind-ignore><h2>参考</h2><span id="ref-1">1. Bjork ：「上帝啊，这个困难正合我意」——  合意困难 <a href="./490699755.html" target="_blank" rel="noopener noreferrer" data-title="Bjork ：「上帝啊，这个困难正合我意」——  合意困难" data-author="Thoughts Memo" data-votes="30" data-minutes="5" data-excerpt="培训中如果刻意引入困难，效果往往更加显著。 下列实验是 Robert A. Bjork (1994 年) 所举的例子，来说明合意困难提升长期表现： 将性质不同的任务混合在一起，而不是按任务类型给任务分组 改变任务的参数 改变学习课程的环境背景 创造「环境干扰」，提高所…">站内阅读 ↗</a></span><br><span id="ref-2">2. 提取练习和迁移学习 <a href="./536670074.html" target="_blank" rel="noopener noreferrer" data-title="提取练习和迁移学习" data-author="Jarrett Ye" data-votes="17" data-minutes="9" data-excerpt="最简单的 测试效应 [1]实例发生在学生对着他们之后会被测试的（即相同的）卡片进行测试的时候。所以：假设你记住了关于一个主题的一千张卡片，我们真正关心的不仅仅是你回答这些具体问题的能力，毕竟你早就见过它们了，而更重要的是这种练习使你对该主题的可…">站内阅读 ↗</a></span></section>
+<hr>
+<div class="column" style="margin: 1em 0; padding: 0.5em 1em; border: 2px solid #999; border-radius: 5px;" data-pagefind-ignore>
+<h2>专栏：认知基石 &amp; 教育培训</h2>
+<p></p>
+</div>
+<hr>
+<p data-pagefind-ignore><a href="./">← 返回目录</a></p>
+</article>
+<footer>
+<p style="color: #999; font-size: 0.85em; text-align: center; margin-top: 2em;">
+本页面由 <a href="https://github.com/L-M-Sherlock/ZhiHuArchive" target="_blank" rel="noopener noreferrer">ZhiHuArchive</a> 渲染，模板参考 <a href="https://github.com/frostming/fxzhihu" target="_blank" rel="noopener noreferrer">FxZhihu</a>。
+</p>
+</footer>
+<script src="https://giscus.app/client.js"
+data-repo="L-M-Sherlock/ZhiHuArchive"
+data-repo-id="MDEwOlJlcG9zaXRvcnkzNDk5NDE0MzM="
+data-category="Announcements"
+data-category-id="DIC_kwDOFNuuuc4Ck92x"
+data-mapping="title"
+data-strict="0"
+data-reactions-enabled="1"
+data-emit-metadata="0"
+data-input-position="top"
+data-theme="preferred_color_scheme"
+data-lang="zh-CN"
+data-loading="lazy"
+crossorigin="anonymous"
+async>
+</script>
+</div></div>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<title>问题估值网络 | ZhiHu Archive</title>
+<meta charset="UTF-8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="问题估值网络 | ZhiHu Archive">
+<meta property="og:site_name" content="ZhiHu Archive for Thoughts Memo">
+<meta property="og:url" content="https://l-m-sherlock.github.io/ZhiHuArchive/619231929.html">
+<meta property="og:image" content="https://pica.zhimg.com/v2-8599678a6925d8c458de33e63baa78b5_720w.jpg?source=172ae18b">
+<meta property="og:description" content="问题估值网络 是任何能够估计待解决问题价值的神经子系统。那些奖励最多的问题最有可能被优先解决（在没有外部评估干扰的情况下）。问题估值网络基于与 知识估值网络 [1][2]相同的原则，可最佳地可视化为 决策树 。在教育中，重要的是要记住，估值的结果要符合 …">
+<meta name="description" content="问题估值网络 是任何能够估计待解决问题价值的神经子系统。那些奖励最多的问题最有可能被优先解决（在没有外部评估干扰的情况下）。问题估值网络基于与 知识估值网络 [1][2]相同的原则，可最佳地可视化为 决策树 。在教育中，重要的是要记住，估值的结果要符合 …">
+<meta data-pagefind-meta="title" content="问题估值网络">
+<meta data-pagefind-meta="image" content="https://pica.zhimg.com/v2-8599678a6925d8c458de33e63baa78b5_720w.jpg?source=172ae18b">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="问题估值网络 | ZhiHu Archive">
+<meta name="twitter:description" content="问题估值网络 是任何能够估计待解决问题价值的神经子系统。那些奖励最多的问题最有可能被优先解决（在没有外部评估干扰的情况下）。问题估值网络基于与 知识估值网络 [1][2]相同的原则，可最佳地可视化为 决策树 。在教育中，重要的是要记住，估值的结果要符合 …">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+<meta name="google-site-verification" content="U7ZAFUgGNK60mmMqaRygg5vy-k8pwbPbDFXNjDCu7Xk" />
+<link rel="canonical" href="https://l-m-sherlock.github.io/ZhiHuArchive/619231929.html">
+<link rel="alternate" type="application/rss+xml" title="ZhiHu Archive for Thoughts Memo" href="https://l-m-sherlock.github.io/ZhiHuArchive/feed.xml">
+<link rel="stylesheet" href="https://gcore.jsdelivr.net/npm/yue.css@0.4.0/yue.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"问题估值网络","description":"问题估值网络 是任何能够估计待解决问题价值的神经子系统。那些奖励最多的问题最有可能被优先解决（在没有外部评估干扰的情况下）。问题估值网络基于与 知识估值网络 [1][2]相同的原则，可最佳地可视化为 决策树 。在教育中，重要的是要记住，估值的结果要符合 …","author":{"@type":"Person","name":"Thoughts Memo","url":"https://www.zhihu.com/people/L.M.Sherlock"},"datePublished":"2023-04-04T11:57:25+08:00","dateModified":"2026-10-27T17:59:02+08:00","mainEntityOfPage":{"@type":"WebPage","@id":"https://l-m-sherlock.github.io/ZhiHuArchive/619231929.html"},"url":"https://l-m-sherlock.github.io/ZhiHuArchive/619231929.html","isPartOf":{"@type":"WebSite","name":"ZhiHu Archive for Thoughts Memo","url":"https://l-m-sherlock.github.io/ZhiHuArchive/"},"image":["https://pica.zhimg.com/v2-8599678a6925d8c458de33e63baa78b5_720w.jpg?source=172ae18b"]}</script>
+<script>
+const redirect = false;
+if (redirect) {
+window.location.replace("https://zhuanlan.zhihu.com/p/619231929");
+}
+</script>
+<style>
+.origin_image {
+width: 100%;
+}
+figure {
+margin: 1.4em 0;
+}
+figure img {
+width: 100%;
+}
+img {
+vertical-align: middle;
+}
+.author {
+display: flex;
+gap: 1em;
+align-items: center;
+}
+#avatar {
+width: 100px;
+height: 100px;
+}
+.author > div {
+flex: 1;
+}
+a {
+color: #2563eb;
+text-decoration: none;
+border-bottom: 1px solid rgba(37, 99, 235, 0.3);
+border-radius: 4px;
+padding: 0 0.1em;
+transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+a:hover,
+a:focus-visible {
+color: #1d4ed8;
+border-bottom-color: rgba(29, 78, 216, 0.6);
+background-color: rgba(37, 99, 235, 0.08);
+}
+a:focus-visible {
+outline: none;
+box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25);
+}
+a[data-draft-type="link-card"] {
+display: block;
+border-bottom: none;
+text-decoration: underline;
+text-decoration-color: rgba(37, 99, 235, 0.3);
+padding: 0;
+background: none;
+}
+.references {
+font-size: 0.85em;
+}
+.formula-display {
+display: block;
+text-align: center;
+}
+.archive-restoration-notice {
+margin: 1.25em 0;
+padding: 0.75em 1em;
+border-left: 4px solid #ea580c;
+background: #fff7ed;
+color: #7c2d12;
+}
+.archive-restoration-notice p {
+margin: 0.35em 0 0;
+}
+.archive-restored-content {
+padding-left: 0.85em;
+border-left: 4px solid #f97316;
+background: #fff7ed;
+}
+</style>
+<script>(function(){var k='zhihu-archive-theme',p='auto';try{var s=localStorage.getItem(k);if(s==='light'||s==='dark'||s==='auto')p=s;}catch(e){}var d=p==='dark'||(p==='auto'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);var r=document.documentElement;r.dataset.theme=d?'dark':'light';r.dataset.themePref=p;})();</script>
+<link rel="stylesheet" href="./theme.css">
+<script src="./theme.js" defer></script><link rel="stylesheet" href="./references.css?v=63aec40cd002"><script src="./references.js?v=99618d829422" defer></script>
+</head>
+<body style="max-width: 1000px; margin: 0 auto; padding: 0 1em 0 1em;" class="yue">
+<div class="ref-track"><div class="ref-source">
+<div class="top-bar" data-pagefind-ignore>
+<p class="top-bar-link"><a href="./">← 返回目录</a></p>
+<div class="theme-switcher" role="group" aria-label="主题模式" data-pagefind-ignore><button type="button" class="theme-btn" data-theme-option="auto" aria-pressed="false" title="跟随系统主题">自动</button><button type="button" class="theme-btn" data-theme-option="light" aria-pressed="false" title="浅色模式">浅色</button><button type="button" class="theme-btn" data-theme-option="dark" aria-pressed="false" title="深色模式">深色</button></div>
+</div>
+<hr>
+<header>
+<img class="origin_image" src="https://pica.zhimg.com/v2-8599678a6925d8c458de33e63baa78b5_720w.jpg?source=172ae18b"/>
+<h1><a href="https://zhuanlan.zhihu.com/p/619231929" target="_blank" rel="noopener noreferrer">问题估值网络</a></h1>
+<div class="author">
+<img class="avatar" id="avatar" src="https://pic1.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=172ae18b" />
+<div>
+<h2 rel="author">
+<a href="https://www.zhihu.com/people/L.M.Sherlock" target="_blank" rel="noopener noreferrer">@Thoughts Memo</a>
+</h2>
+<p>学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本</p>
+</div>
+</div>
+<time datetime="2023-04-04T03:57:25">发表于 2023年04月04日</time>
+<p rel="stats"style="color: #999; font-size: 0.9em;">36 👍 / 0 💬</p>
+</header>
+<article data-pagefind-body>
+
+<p data-pid="S41_BA1L"><b>问题估值网络</b>是任何能够估计待解决问题价值的神经子系统。那些奖励最多的问题最有可能被优先解决（在没有外部评估干扰的情况下）。问题估值网络基于与<a class="wrap external" href="https://supermemo.guru/wiki/Knowledge_valuation_network" rel="nofollow noreferrer noopener" target="_blank">知识估值网络</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="1" data-text="学习的乐趣" data-url="https://zhuanlan.zhihu.com/p/602150910">[1]</sup><sup data-draft-node="inline" data-draft-type="reference" data-numero="2" data-text="知识估值网络" data-url="https://zhuanlan.zhihu.com/p/617467538">[2]</sup>相同的原则，可最佳地可视化为<a class="wrap external" href="https://en.wikipedia.org/wiki/Decision_tree" rel="nofollow noreferrer noopener" target="_blank">决策树</a>。</p><p data-pid="f3LjnD0h">在教育中，重要的是要记住，估值的结果要符合<a class="wrap external" href="https://en.wikipedia.org/wiki/Goldilocks_principle" rel="nofollow noreferrer noopener" target="_blank">金发姑娘原则</a>*。教师对这一概念理解不深，导致经常违反<a class="wrap external" href="https://supermemo.guru/wiki/Fundamental_law_of_learning" rel="nofollow noreferrer noopener" target="_blank">学习的基本规律</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="3" data-text="学习的基本规律" data-url="https://zhuanlan.zhihu.com/p/273225977">[3]</sup>。如果你的老师认为「孩子们总是在寻找简单的方法」，她就更有可能采用<a class="wrap external" href="https://supermemo.guru/wiki/Coercion_in_learning" rel="nofollow noreferrer noopener" target="_blank">强迫学习</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="4" data-text="学习中的强迫" data-url="https://zhuanlan.zhihu.com/p/351872034">[4]</sup>。强迫往往导致学习处在<a class="wrap external" href="https://supermemo.guru/wiki/Push_zone" rel="nofollow noreferrer noopener" target="_blank">退步区</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="5" data-text="最佳推动区" data-url="https://zhuanlan.zhihu.com/p/67694020">[5]</sup>。</p><blockquote data-pid="ArbxJxrp">*译注：Goldilocks principle，源自《金发姑娘与三只熊》，金发姑娘发现了三只熊的房子，每只熊都有自己喜欢的食物和床。在挨个尝试过三只熊的食物和床后，金发姑娘发现有一个要么太大/太热，一个要么太小/太凉，只有一个是「刚刚好」。所以 goldilocks principle 意指「恰到好处」。</blockquote><p data-pid="IaIpw-oY">详见：<a class="wrap external" href="https://supermemo.guru/wiki/How_to_solve_any_problem%3F" rel="nofollow noreferrer noopener" target="_blank">如何解决任何问题？</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="6" data-text="如何解决任何问题？" data-url="https://zhuanlan.zhihu.com/p/351779186">[6]</sup></p><figure data-size="normal"><img class="origin_image zh-lightbox-thumb" data-original="https://picx.zhimg.com/v2-568ba39d4f6ee52d6ccee9abc6fc25e5_r.jpg" data-original-token="v2-568ba39d4f6ee52d6ccee9abc6fc25e5" data-rawheight="575" data-rawwidth="800" data-size="normal" src="https://picx.zhimg.com/v2-568ba39d4f6ee52d6ccee9abc6fc25e5_1440w.jpg" width="800"/><figcaption>问题解决中的期望奖励</figcaption></figure><p data-pid="4Tvl_O2c">图：<b>问题估值中的金发姑娘效应</b>：较难的问题奖励较多，但不太可能被解决。因此，人们会追求最佳难度。预期回报会根据执行成本计算。擅长解决问题的人善于发现能使奖励最大化的问题。游戏太简单的话，儿童很快就会厌烦。他们也会放弃那些超出他们水平的游戏。因此，儿童自然而然地追求能提供最大回报的游戏，而这些游戏基本上都是<a class="wrap external" href="https://en.wikipedia.org/wiki/Goldilocks_principle" rel="nofollow noreferrer noopener" target="_blank">难度适中</a>的。同样的机制也适用于儿童、成人或解决问题的动物。</p><hr/><blockquote data-pid="-LeME0vi"><a class="wrap external" href="http://paratranz.cn/projects/3131" rel="nofollow noreferrer noopener" target="_blank">Thoughts Memo</a> 汉化组译制<br/>感谢主要译者 Jarrett Ye、校对 leee_<br/>原文：<a class="wrap external" href="https://supermemo.guru/wiki/Problem_valuation_network" rel="nofollow noreferrer noopener" target="_blank">Problem valuation network - supermemo.guru</a><br/>本<a class="wrap external" href="https://supermemo.guru/wiki/Glossary" rel="nofollow noreferrer noopener" target="_blank">术语表</a>条目用于解释《<a class="wrap external" href="https://supermemo.guru/wiki/Problem_of_Schooling" rel="nofollow noreferrer noopener" target="_blank">我永远不会送我的孩子去学校</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="7" data-text="学校教育的问题" data-url="https://zhuanlan.zhihu.com/p/611469462">[7]</sup>》（2017）作者：<a class="wrap external" href="https://supermemo.guru/wiki/Piotr_Wozniak" rel="nofollow noreferrer noopener" target="_blank">彼得·沃兹尼亚克</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="8" data-text="彼得 · 沃兹尼亚克" data-url="https://zhuanlan.zhihu.com/p/303204832">[8]</sup></blockquote>
+<aside class="backlinks" id="backlinks" data-pagefind-ignore><h2>引用本文的内容 <span>24</span></h2><div class="backlink-grid"><a class="backlink" href="./2097024948749579232.html" data-title="如果中小学教材如果全罗列知识，就叫「填鸭式教育」，如果加入探究式学习，就叫「防自学教材」，怎么办？" data-author="Thoughts Memo" data-votes="292" data-minutes="9" data-excerpt="…载吗？不会。因为人类大脑自带一套在进化过程中不断优化的「学习内驱力」与「问题估值网络」。当一个自由探索的学习者遇到问题时，他会自动在恰当的语义距离（Semantic Distance）上寻找信息，就像拼…"><div><strong>如果中小学教材如果全罗列知识，就叫「填鸭式教育」，如果加入探究式学习，就叫「防自学教材」，怎么办？</strong></div><span>…载吗？不会。因为人类大脑自带一套在进化过程中不断优化的「学习内驱力」与「问题估值网络」。当一个自由探索的学习者遇到问题时，他会自动在恰当的语义距离（Semantic Distance）上寻找信息，就像拼…</span></a><a class="backlink" href="./1968439846369489451.html" data-title="「现在不吃上学的苦，以后就会吃生活的苦」，这种教育方式还适合当下吗？" data-author="Thoughts Memo" data-votes="208" data-minutes="32" data-excerpt="…育意义，但最主要的是，它们占用了最优学习的时间和资源。一个自由的孩子通过自己的问题估值网络去探索和碰触边界，使利益最大化，痛苦最小化，反观受到规则束缚的孩子，就没有这种优化的机会。再者，严格的管教对家长自己也是个…"><div><strong>「现在不吃上学的苦，以后就会吃生活的苦」，这种教育方式还适合当下吗？</strong></div><span>…育意义，但最主要的是，它们占用了最优学习的时间和资源。一个自由的孩子通过自己的问题估值网络去探索和碰触边界，使利益最大化，痛苦最小化，反观受到规则束缚的孩子，就没有这种优化的机会。再者，严格的管教对家长自己也是个…</span></a><a class="backlink" href="./24563762373.html" data-title="中学生的休学自由要用一把安眠药才能换得，优绩主义下我们该如何拒绝「休学耻感」？" data-author="Thoughts Memo" data-votes="525" data-minutes="9" data-excerpt="…够根据知识的价值、连贯性、适用性等来区分不同的知识片段。推而广之，问题评价网络也受到影响。这就熄灭了激情，并导致一种无目标的状态，在这种状态下，个人体验到对生活的整体不满。当局把家务事强加给民众时，这些…"><div><strong>中学生的休学自由要用一把安眠药才能换得，优绩主义下我们该如何拒绝「休学耻感」？</strong></div><span>…够根据知识的价值、连贯性、适用性等来区分不同的知识片段。推而广之，问题评价网络也受到影响。这就熄灭了激情，并导致一种无目标的状态，在这种状态下，个人体验到对生活的整体不满。当局把家务事强加给民众时，这些…</span></a><a class="backlink" href="./716414565.html" data-title="弥天大谎：孩子喜欢学校" data-author="Thoughts Memo" data-votes="80" data-minutes="15" data-excerpt="…为这个表格本身就存在严重误导。研究显而易见的事情是一个不良的学习习惯，尤其是在还有无数人类问题亟待解决的情况下。这违背了问题估值网络的原则，该网络指导我们确定哪些问题值得研究。正如上文所述，问题本身就具有误导性。"><div><strong>弥天大谎：孩子喜欢学校</strong></div><span>…为这个表格本身就存在严重误导。研究显而易见的事情是一个不良的学习习惯，尤其是在还有无数人类问题亟待解决的情况下。这违背了问题估值网络的原则，该网络指导我们确定哪些问题值得研究。正如上文所述，问题本身就具有误导性。</span></a><a class="backlink" href="./713133139.html" data-title="认知负荷理论" data-author="Thoughts Memo" data-votes="105" data-minutes="3" data-excerpt="在解决问题的过程中，认知负荷过低或过高都会导致表现下降。这就解释了为什么学生会自然而然地被问题估值网络引导到一个最适宜的区域（这一概念可以与知识估值网络进行对比）。"><div><strong>认知负荷理论</strong></div><span>在解决问题的过程中，认知负荷过低或过高都会导致表现下降。这就解释了为什么学生会自然而然地被问题估值网络引导到一个最适宜的区域（这一概念可以与知识估值网络进行对比）。</span></a><a class="backlink" href="./708235908.html" data-title="《糟糕的学习理论：“少教不教”》，作者 Kirschner, Clark 和 Sweller" data-author="Thoughts Memo" data-votes="47" data-minutes="10" data-excerpt="我们知道，孩子们对简单的任务很快失去兴趣，面对难题则往往退缩。他们在使用问题估值网络。然而："><div><strong>《糟糕的学习理论：“少教不教”》，作者 Kirschner, Clark 和 Sweller</strong></div><span>我们知道，孩子们对简单的任务很快失去兴趣，面对难题则往往退缩。他们在使用问题估值网络。然而：</span></a></div><details><summary>其余 18 篇</summary><div class="backlink-grid"><a class="backlink" href="./3494743741.html" data-title="如何判断一个知识是否对自己有价值？" data-author="Thoughts Memo" data-votes="62" data-minutes="13" data-excerpt="知识估值网络是确定单个知识价值的记忆连接网络。如果将学习视为一种任务，那么估值网络将确定感知上的任务价值（参见：问题估值网络）。"><div><strong>如何判断一个知识是否对自己有价值？</strong></div><span>知识估值网络是确定单个知识价值的记忆连接网络。如果将学习视为一种任务，那么估值网络将确定感知上的任务价值（参见：问题估值网络）。</span></a><a class="backlink" href="./3348016029.html" data-title="听说延迟或者拖延也是自我保护的一种方式，如何理解这种状态?" data-author="Thoughts Memo" data-votes="196" data-minutes="7" data-excerpt="…：磨难就是荣耀？）。我们都有天然的神经机制来产生活动报酬的估计值（参见：问题估值网络）。如果我们遵循自然的估值本能，就永远不存在「后果」的问题。避免上学痛苦的最好办法就是跑在前面，把每个人都甩在后面。这只有在…"><div><strong>听说延迟或者拖延也是自我保护的一种方式，如何理解这种状态?</strong></div><span>…：磨难就是荣耀？）。我们都有天然的神经机制来产生活动报酬的估计值（参见：问题估值网络）。如果我们遵循自然的估值本能，就永远不存在「后果」的问题。避免上学痛苦的最好办法就是跑在前面，把每个人都甩在后面。这只有在…</span></a><a class="backlink" href="./664386329.html" data-title="习得性乐观" data-author="Thoughts Memo" data-votes="69" data-minutes="2" data-excerpt="…。当压力过量时，例如在强制学校教育中，可能会引发慢性压力，还会干扰问题估值网络中的威胁评估。任何形式的强制抗压训练可能产生相反的效果。一个天生倾向于习得性乐观的头脑，可能就会转向习得性无助…"><div><strong>习得性乐观</strong></div><span>…。当压力过量时，例如在强制学校教育中，可能会引发慢性压力，还会干扰问题估值网络中的威胁评估。任何形式的强制抗压训练可能产生相反的效果。一个天生倾向于习得性乐观的头脑，可能就会转向习得性无助…</span></a><a class="backlink" href="./3269096575.html" data-title="如何克服严重的拖延症？" data-author="Thoughts Memo" data-votes="290" data-minutes="7" data-excerpt="…：磨难就是荣耀？）。我们都有天然的神经机制来产生活动报酬的估计值（参见：问题估值网络）。如果我们遵循自然的估值本能，就永远不存在「后果」的问题。避免上学痛苦的最好办法就是跑在前面，把每个人都甩在后面。这只有在…"><div><strong>如何克服严重的拖延症？</strong></div><span>…：磨难就是荣耀？）。我们都有天然的神经机制来产生活动报酬的估计值（参见：问题估值网络）。如果我们遵循自然的估值本能，就永远不存在「后果」的问题。避免上学痛苦的最好办法就是跑在前面，把每个人都甩在后面。这只有在…</span></a><a class="backlink" href="./662753699.html" data-title="优化成长过程中的行为空间" data-author="Thoughts Memo" data-votes="35" data-minutes="32" data-excerpt="…育意义，但最主要的是，它们占用了最优学习的时间和资源。一个自由的孩子通过自己的问题估值网络去探索和碰触边界，使利益最大化，痛苦最小化，反观受到规则束缚的孩子，就没有这种优化的机会。再者，严格的管教对家长自己也是个…"><div><strong>优化成长过程中的行为空间</strong></div><span>…育意义，但最主要的是，它们占用了最优学习的时间和资源。一个自由的孩子通过自己的问题估值网络去探索和碰触边界，使利益最大化，痛苦最小化，反观受到规则束缚的孩子，就没有这种优化的机会。再者，严格的管教对家长自己也是个…</span></a><a class="backlink" href="./655457394.html" data-title="学习熵" data-author="Thoughts Memo" data-votes="49" data-minutes="2" data-excerpt="问题估值网络：估值如何影响问题解决"><div><strong>学习熵</strong></div><span>问题估值网络：估值如何影响问题解决</span></a><a class="backlink" href="./627858764.html" data-title="SuperMemo Guru 推销伪科学" data-author="Thoughts Memo" data-votes="30" data-minutes="6" data-excerpt="…决策略有了深刻的领悟。虽然学校会训练你掌握现成的算法，但真正的问题解决者会使用问题估值网络、创造力和探索算法来寻找以前无人解决的问题的解决方案。我是否应该放弃分享一个重要的思想，只因为它是由一个观察所产生…"><div><strong>SuperMemo Guru 推销伪科学</strong></div><span>…决策略有了深刻的领悟。虽然学校会训练你掌握现成的算法，但真正的问题解决者会使用问题估值网络、创造力和探索算法来寻找以前无人解决的问题的解决方案。我是否应该放弃分享一个重要的思想，只因为它是由一个观察所产生…</span></a><a class="backlink" href="./613124196.html" data-title="良性压力的机制" data-author="Thoughts Memo" data-votes="86" data-minutes="5" data-excerpt="与探索相关的算法涉及问题估值网络，而压力是记忆的封印剂。"><div><strong>良性压力的机制</strong></div><span>与探索相关的算法涉及问题估值网络，而压力是记忆的封印剂。</span></a><a class="backlink" href="./2981394885.html" data-title="拖延症的本质是什么？为什么不由自主的想拖延，怎样避免？" data-author="Thoughts Memo" data-votes="252" data-minutes="7" data-excerpt="…：磨难就是荣耀？）。我们都有天然的神经机制来产生活动报酬的估计值（参见：问题估值网络）。如果我们遵循自然的估值本能，就永远不存在「后果」的问题。避免上学痛苦的最好办法就是跑在前面，把每个人都甩在后面。这只有在…"><div><strong>拖延症的本质是什么？为什么不由自主的想拖延，怎样避免？</strong></div><span>…：磨难就是荣耀？）。我们都有天然的神经机制来产生活动报酬的估计值（参见：问题估值网络）。如果我们遵循自然的估值本能，就永远不存在「后果」的问题。避免上学痛苦的最好办法就是跑在前面，把每个人都甩在后面。这只有在…</span></a><a class="backlink" href="./617467538.html" data-title="知识估值网络" data-author="Thoughts Memo" data-votes="49" data-minutes="13" data-excerpt="知识估值网络是确定单个知识价值的记忆连接网络。如果将学习视为一种任务，那么估值网络将确定感知上的任务价值（参见：问题估值网络）。"><div><strong>知识估值网络</strong></div><span>知识估值网络是确定单个知识价值的记忆连接网络。如果将学习视为一种任务，那么估值网络将确定感知上的任务价值（参见：问题估值网络）。</span></a><a class="backlink" href="./602150910.html" data-title="学习的乐趣" data-author="Thoughts Memo" data-votes="1155" data-minutes="80" data-excerpt="知识估值网络是确定单个知识价值的记忆连接网络。如果将学习视为一种任务，那么估值网络将确定感知上的任务价值（参见：问题估值网络）。"><div><strong>学习的乐趣</strong></div><span>知识估值网络是确定单个知识价值的记忆连接网络。如果将学习视为一种任务，那么估值网络将确定感知上的任务价值（参见：问题估值网络）。</span></a><a class="backlink" href="./559705516.html" data-title="学校让人沾染上的 100+ 恶习" data-author="Thoughts Memo" data-votes="8746" data-minutes="121" data-excerpt="…着学生不再能够根据知识的价值、连贯性、适用性等来区分不同的知识片段。推而广之，问题评价网络也受到影响。这就熄灭了激情，并导致一种无目标的状态，在这种状态下，个人体验到对生活的整体不满。当局把家务事强加给民众时，…"><div><strong>学校让人沾染上的 100+ 恶习</strong></div><span>…着学生不再能够根据知识的价值、连贯性、适用性等来区分不同的知识片段。推而广之，问题评价网络也受到影响。这就熄灭了激情，并导致一种无目标的状态，在这种状态下，个人体验到对生活的整体不满。当局把家务事强加给民众时，…</span></a><a class="backlink" href="./514347163.html" data-title="反抗" data-author="Thoughts Memo" data-votes="35" data-minutes="5" data-excerpt="…概念网络规模较小，且尚未固化，抽象推理能力较弱。所以儿童的知识或问题评估，对于成人来说往往很别扭。在成人看来不可能的事情，在孩子看来可能很有可能。若要找到高价值问题的答案，最好的办法是任由年轻人去…"><div><strong>反抗</strong></div><span>…概念网络规模较小，且尚未固化，抽象推理能力较弱。所以儿童的知识或问题评估，对于成人来说往往很别扭。在成人看来不可能的事情，在孩子看来可能很有可能。若要找到高价值问题的答案，最好的办法是任由年轻人去…</span></a><a class="backlink" href="./475366689.html" data-title="天才清单" data-author="Thoughts Memo" data-votes="1052" data-minutes="16" data-excerpt="…间冒出一个可用的想法。这只是选择合适的问题来匹配你的技能。最伟大的科学家和发明家都善于发现可解决的问题。如果你可以解决这个问题，那么以聪明的方式去解决它就会产生一个令人满意的结果。请看：如何解决任何问题？"><div><strong>天才清单</strong></div><span>…间冒出一个可用的想法。这只是选择合适的问题来匹配你的技能。最伟大的科学家和发明家都善于发现可解决的问题。如果你可以解决这个问题，那么以聪明的方式去解决它就会产生一个令人满意的结果。请看：如何解决任何问题？</span></a><a class="backlink" href="./386372396.html" data-title="让陈旧的学校系统继续存活的谬误" data-author="Thoughts Memo" data-votes="73" data-minutes="11" data-excerpt="…不愉快。简单的材料会引起厌烦。孩子们寻找匹配度高的挑战。如果有足够的自由，电视上的科学节目往往会变得很吸引人。即使是最好的物理学老师也可能发现很难完成 Phet Simulations。详见：问题评估网络"><div><strong>让陈旧的学校系统继续存活的谬误</strong></div><span>…不愉快。简单的材料会引起厌烦。孩子们寻找匹配度高的挑战。如果有足够的自由，电视上的科学节目往往会变得很吸引人。即使是最好的物理学老师也可能发现很难完成 Phet Simulations。详见：问题评估网络</span></a><a class="backlink" href="./359603059.html" data-title="自律的危害" data-author="Thoughts Memo" data-votes="274" data-minutes="11" data-excerpt="…题的过程中，我们不寻求最难的问题。我们寻找的是最大回报的金发区（见：问题估值网络）。这就是为什么学校没有教授解决问题的技能。问题估值是个人的，不能从上面强加。那些宣扬自律、目标、障碍、努力、永不放弃、自我…"><div><strong>自律的危害</strong></div><span>…题的过程中，我们不寻求最难的问题。我们寻找的是最大回报的金发区（见：问题估值网络）。这就是为什么学校没有教授解决问题的技能。问题估值是个人的，不能从上面强加。那些宣扬自律、目标、障碍、努力、永不放弃、自我…</span></a><a class="backlink" href="./350725699.html" data-title="理性拖延" data-author="Thoughts Memo" data-votes="63" data-minutes="7" data-excerpt="…：磨难就是荣耀？）。我们都有天然的神经机制来产生活动报酬的估计值（参见：问题估值网络）。如果我们遵循自然的估值本能，就永远不存在「后果」的问题。避免上学痛苦的最好办法就是跑在前面，把每个人都甩在后面。这只有…"><div><strong>理性拖延</strong></div><span>…：磨难就是荣耀？）。我们都有天然的神经机制来产生活动报酬的估计值（参见：问题估值网络）。如果我们遵循自然的估值本能，就永远不存在「后果」的问题。避免上学痛苦的最好办法就是跑在前面，把每个人都甩在后面。这只有…</span></a><a class="backlink" href="./73367196.html" data-title="22 术语表" data-author="Thoughts Memo" data-votes="20" data-minutes="4" data-excerpt="问题评估网络——任何能够评估问题解决过程中预期奖励的神经子系统。"><div><strong>22 术语表</strong></div><span>问题评估网络——任何能够评估问题解决过程中预期奖励的神经子系统。</span></a></div></details></aside>
+<hr><section data-pagefind-ignore><h2>参考</h2><span id="ref-1">1. 学习的乐趣 <a href="./602150910.html" target="_blank" rel="noopener noreferrer" data-title="学习的乐趣" data-author="Thoughts Memo" data-votes="1155" data-minutes="80" data-excerpt="0 译者前言叶哥提议我写一个译者按。想了想，我决定写写我最初为什么被这篇文章吸引。 有人说，学习中的痛苦是无法避免的。我也不能否认。因为在从小到大受教育的过程中，我也曾被各种大大小小的作业、考试、论文深深折磨过。但是，内心深处，我还是一直怀…">站内阅读 ↗</a></span><br><span id="ref-2">2. 知识估值网络 <a href="./617467538.html" target="_blank" rel="noopener noreferrer" data-title="知识估值网络" data-author="Thoughts Memo" data-votes="49" data-minutes="13" data-excerpt="知识估值 大脑处理所有粒度的知识碎片时，都会立即评估它们的相关性、 连贯性 [1]和价值。我们立即知道信息是否可理解，是否 有用 [2]。如果信息 不一致 [1]、 不连贯 或不相关，我们通常也会立即察觉。不同寻常、令人惊讶的知识有很高的价值，但是，从大脑的角度来…">站内阅读 ↗</a></span><br><span id="ref-3">3. 学习的基本规律 <a href="./273225977.html" target="_blank" rel="noopener noreferrer" data-title="学习的基本规律" data-author="Thoughts Memo" data-votes="137" data-minutes="4" data-excerpt="大多数人都知道，学习可以是快乐的。然而，很少有人意识到这一事实对 教育的未来 [1]有多么重要。只有神经科学中源源不断的珍贵发现，才能帮助我们看到 快乐在学习中 [2][3]的根本重要性。奖赏过程从 知觉 层面开始，经过联想学习，到 创造力 [4]，再到 解决问题 [5…">站内阅读 ↗</a></span><br><span id="ref-4">4. 学习中的强迫 <a href="./351872034.html" target="_blank" rel="noopener noreferrer" data-title="学习中的强迫" data-author="Thoughts Memo" data-votes="57" data-minutes="3" data-excerpt="学习中的强迫 是指使用诸如贿赂或威胁等手段让孩子们违背他们的意愿、违背他们的 激情和兴趣 [1]去学习。强迫是一种无效的策略，因为 它不可能从外部有效地激励孩子 [2]。由于强迫违背了 学习的基本规律 [3]，学习结果往往与孩子的真正潜能相比较差。学习效率低可…">站内阅读 ↗</a></span><br><span id="ref-5">5. 最佳推动区 <a href="./67694020.html" target="_blank" rel="noopener noreferrer" data-title="11 最佳推动区" data-author="Thoughts Memo" data-votes="62" data-minutes="16" data-excerpt="11.1 定义 最佳推动区 是指一个能促使孩子比在没有外部影响下发展得更好的最小外部压力区间。例如，与其他孩子的竞争可能会激励孩子更加努力。当然，外部压力也可能导致发展倒退。有时，即便压力水平远超必要值，孩子也能取得进步，但那已非最优状态。「推动…">站内阅读 ↗</a></span><br><span id="ref-6">6. 如何解决任何问题？ <a href="./351779186.html" target="_blank" rel="noopener noreferrer" data-title="如何解决任何问题？" data-author="Thoughts Memo" data-votes="130" data-minutes="38" data-excerpt="问题解决 也许你之所以阅读这篇文章，是因为你在某些时候怀疑过自己的解题能力。写这篇文字是为了帮助你消除这种怀疑。然而，如果你是一个多产的问题解决者，我仍然希望能够启发你，例如，心智计算模型，或者自然创造力周期的细节（包括睡眠的计算作用）。当…">站内阅读 ↗</a></span><br><span id="ref-7">7. 学校教育的问题 <a href="./611469462.html" target="_blank" rel="noopener noreferrer" data-title="学校教育的问题" data-author="Thoughts Memo" data-votes="447" data-minutes="8" data-excerpt="译者序大家好，我是 @Thoughts Memo 汉化组[1]的公仆叶峻峣。我第一次翻译 Woz 的文章，还是 18 年年底，从那时我独自一人，基于机翻文本进行润色，到如今建立汉化组，和志同道合的朋友们一起翻译，没想到已经过去四年多了。这四年我在翻译 Woz 文章的心态…">站内阅读 ↗</a></span><br><span id="ref-8">8. 彼得 · 沃兹尼亚克 <a href="./303204832.html" target="_blank" rel="noopener noreferrer" data-title="彼得 · 沃兹尼亚克" data-author="Thoughts Memo" data-votes="70" data-minutes="8" data-excerpt="原文： Piotr Wozniak - supermemo.guru 联系方式电子邮件地址：woz2020@supermemo.org (见：道歉) 如果你看到 我的文字 有错误，请告诉我。目前的研究兴趣 长期记忆的双组分模型 [1]的分子和神经相关性 在学习和 遗忘 [2]的过程中建立记忆的 稳定性 [3]和 可提取性 [4…">站内阅读 ↗</a></span></section>
+<hr>
+<div class="column" style="margin: 1em 0; padding: 0.5em 1em; border: 2px solid #999; border-radius: 5px;" data-pagefind-ignore>
+<h2>专栏：认知基石 &amp; 教育培训</h2>
+<p></p>
+</div>
+<hr>
+<p data-pagefind-ignore><a href="./">← 返回目录</a></p>
+</article>
+<footer>
+<p style="color: #999; font-size: 0.85em; text-align: center; margin-top: 2em;">
+本页面由 <a href="https://github.com/L-M-Sherlock/ZhiHuArchive" target="_blank" rel="noopener noreferrer">ZhiHuArchive</a> 渲染，模板参考 <a href="https://github.com/frostming/fxzhihu" target="_blank" rel="noopener noreferrer">FxZhihu</a>。
+</p>
+</footer>
+<script src="https://giscus.app/client.js"
+data-repo="L-M-Sherlock/ZhiHuArchive"
+data-repo-id="MDEwOlJlcG9zaXRvcnkzNDk5NDE0MzM="
+data-category="Announcements"
+data-category-id="DIC_kwDOFNuuuc4Ck92x"
+data-mapping="title"
+data-strict="0"
+data-reactions-enabled="1"
+data-emit-metadata="0"
+data-input-position="top"
+data-theme="preferred_color_scheme"
+data-lang="zh-CN"
+data-loading="lazy"
+crossorigin="anonymous"
+async>
+</script>
+</div></div>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<title>我的个人助记媒介实现 | ZhiHu Archive</title>
+<meta charset="UTF-8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="我的个人助记媒介实现 | ZhiHu Archive">
+<meta property="og:site_name" content="ZhiHu Archive for Thoughts Memo">
+<meta property="og:url" content="https://l-m-sherlock.github.io/ZhiHuArchive/589049043.html">
+<meta property="og:image" content="">
+<meta property="og:description" content="我在自己的 笔记写作系统 [1]中实现了 助记媒介可以扩展到个人笔记 [2]的想法。这套系统的原理是，不断扫描一组 Markdown 文件，寻找其中所嵌入的卡片（卡片语法见下）。之后这些卡片便属于我的活跃卡片集合。我还实现了一个组件，将这些提取出来的卡片同步到 …">
+<meta name="description" content="我在自己的 笔记写作系统 [1]中实现了 助记媒介可以扩展到个人笔记 [2]的想法。这套系统的原理是，不断扫描一组 Markdown 文件，寻找其中所嵌入的卡片（卡片语法见下）。之后这些卡片便属于我的活跃卡片集合。我还实现了一个组件，将这些提取出来的卡片同步到 …">
+<meta data-pagefind-meta="title" content="我的个人助记媒介实现">
+<meta data-pagefind-meta="image" content="">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="我的个人助记媒介实现 | ZhiHu Archive">
+<meta name="twitter:description" content="我在自己的 笔记写作系统 [1]中实现了 助记媒介可以扩展到个人笔记 [2]的想法。这套系统的原理是，不断扫描一组 Markdown 文件，寻找其中所嵌入的卡片（卡片语法见下）。之后这些卡片便属于我的活跃卡片集合。我还实现了一个组件，将这些提取出来的卡片同步到 …">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+<meta name="google-site-verification" content="U7ZAFUgGNK60mmMqaRygg5vy-k8pwbPbDFXNjDCu7Xk" />
+<link rel="canonical" href="https://l-m-sherlock.github.io/ZhiHuArchive/589049043.html">
+<link rel="alternate" type="application/rss+xml" title="ZhiHu Archive for Thoughts Memo" href="https://l-m-sherlock.github.io/ZhiHuArchive/feed.xml">
+<link rel="stylesheet" href="https://gcore.jsdelivr.net/npm/yue.css@0.4.0/yue.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"我的个人助记媒介实现","description":"我在自己的 笔记写作系统 [1]中实现了 助记媒介可以扩展到个人笔记 [2]的想法。这套系统的原理是，不断扫描一组 Markdown 文件，寻找其中所嵌入的卡片（卡片语法见下）。之后这些卡片便属于我的活跃卡片集合。我还实现了一个组件，将这些提取出来的卡片同步到 …","author":{"@type":"Person","name":"Jarrett Ye","url":"https://www.zhihu.com/people/JarrettYe"},"datePublished":"2022-12-04T12:14:28+08:00","dateModified":"2024-09-12T14:45:05+08:00","mainEntityOfPage":{"@type":"WebPage","@id":"https://l-m-sherlock.github.io/ZhiHuArchive/589049043.html"},"url":"https://l-m-sherlock.github.io/ZhiHuArchive/589049043.html","isPartOf":{"@type":"WebSite","name":"ZhiHu Archive for Thoughts Memo","url":"https://l-m-sherlock.github.io/ZhiHuArchive/"}}</script>
+<script>
+const redirect = false;
+if (redirect) {
+window.location.replace("https://zhuanlan.zhihu.com/p/589049043");
+}
+</script>
+<style>
+.origin_image {
+width: 100%;
+}
+figure {
+margin: 1.4em 0;
+}
+figure img {
+width: 100%;
+}
+img {
+vertical-align: middle;
+}
+.author {
+display: flex;
+gap: 1em;
+align-items: center;
+}
+#avatar {
+width: 100px;
+height: 100px;
+}
+.author > div {
+flex: 1;
+}
+a {
+color: #2563eb;
+text-decoration: none;
+border-bottom: 1px solid rgba(37, 99, 235, 0.3);
+border-radius: 4px;
+padding: 0 0.1em;
+transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+a:hover,
+a:focus-visible {
+color: #1d4ed8;
+border-bottom-color: rgba(29, 78, 216, 0.6);
+background-color: rgba(37, 99, 235, 0.08);
+}
+a:focus-visible {
+outline: none;
+box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25);
+}
+a[data-draft-type="link-card"] {
+display: block;
+border-bottom: none;
+text-decoration: underline;
+text-decoration-color: rgba(37, 99, 235, 0.3);
+padding: 0;
+background: none;
+}
+.references {
+font-size: 0.85em;
+}
+.formula-display {
+display: block;
+text-align: center;
+}
+.archive-restoration-notice {
+margin: 1.25em 0;
+padding: 0.75em 1em;
+border-left: 4px solid #ea580c;
+background: #fff7ed;
+color: #7c2d12;
+}
+.archive-restoration-notice p {
+margin: 0.35em 0 0;
+}
+.archive-restored-content {
+padding-left: 0.85em;
+border-left: 4px solid #f97316;
+background: #fff7ed;
+}
+</style>
+<script>(function(){var k='zhihu-archive-theme',p='auto';try{var s=localStorage.getItem(k);if(s==='light'||s==='dark'||s==='auto')p=s;}catch(e){}var d=p==='dark'||(p==='auto'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);var r=document.documentElement;r.dataset.theme=d?'dark':'light';r.dataset.themePref=p;})();</script>
+<link rel="stylesheet" href="./theme.css">
+<script src="./theme.js" defer></script><link rel="stylesheet" href="./references.css?v=63aec40cd002"><script src="./references.js?v=99618d829422" defer></script>
+</head>
+<body style="max-width: 1000px; margin: 0 auto; padding: 0 1em 0 1em;" class="yue">
+<div class="ref-track"><div class="ref-source">
+<div class="top-bar" data-pagefind-ignore>
+<p class="top-bar-link"><a href="./">← 返回目录</a></p>
+<div class="theme-switcher" role="group" aria-label="主题模式" data-pagefind-ignore><button type="button" class="theme-btn" data-theme-option="auto" aria-pressed="false" title="跟随系统主题">自动</button><button type="button" class="theme-btn" data-theme-option="light" aria-pressed="false" title="浅色模式">浅色</button><button type="button" class="theme-btn" data-theme-option="dark" aria-pressed="false" title="深色模式">深色</button></div>
+</div>
+<hr>
+<header>
+<img class="origin_image" src=""/>
+<h1><a href="https://zhuanlan.zhihu.com/p/589049043" target="_blank" rel="noopener noreferrer">我的个人助记媒介实现</a></h1>
+<div class="author">
+<img class="avatar" id="avatar" src="https://picx.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6_l.jpg?source=172ae18b" />
+<div>
+<h2 rel="author">
+<a href="https://www.zhihu.com/people/JarrettYe" target="_blank" rel="noopener noreferrer">@Jarrett Ye</a>
+</h2>
+<p>钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。</p>
+</div>
+</div>
+<time datetime="2022-12-04T04:14:28">发表于 2022年12月04日</time>
+<p rel="stats"style="color: #999; font-size: 0.9em;">5 👍 / 0 💬</p>
+</header>
+<article data-pagefind-body>
+
+<p data-pid="30XUe5PR">我在自己的<a class="wrap external" href="https://notes.andymatuschak.org/z8XrKGDz49o6XxEx7tzGewzrXQnw6jSgv3Yyf" rel="nofollow noreferrer noopener" target="_blank">笔记写作系统</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="1" data-text="§笔记写作系统" data-url="https://zhuanlan.zhihu.com/p/533129885">[1]</sup>中实现了<a class="wrap external" href="https://notes.andymatuschak.org/z5ARNXtS5VxteskEW91S1yYTgAcLABNXsZuJE" rel="nofollow noreferrer noopener" target="_blank">助记媒介可以扩展到个人笔记</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="2" data-text="助记媒介可以扩展到个人笔记上" data-url="https://zhuanlan.zhihu.com/p/487321909">[2]</sup>的想法。</p><p data-pid="V3Tqn38Y">这套系统的原理是，不断扫描一组 Markdown 文件，寻找其中所嵌入的卡片（卡片语法见下）。之后这些卡片便属于我的活跃卡片集合。我还实现了一个组件，将这些提取出来的卡片同步到 Anki 中。</p><p data-pid="DInjBir1">一些包含这一特性的样例笔记：</p><ul><li data-pid="D9YanZKp"><a class="wrap external" href="https://notes.andymatuschak.org/z8iJEzmLdBMoWYtQHkDohDgeWz6UBGm74qEiW" rel="nofollow noreferrer noopener" target="_blank">人类作为信息处理机时的“信道容量”</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="3" data-text="人类作为信息处理机时的“信道容量”" data-url="https://zhuanlan.zhihu.com/p/461578699">[3]</sup><br/> </li><li data-pid="JmVNtCvH"><a class="wrap external" href="https://notes.andymatuschak.org/z6ZFtY8UGPaF9uofckBB7HwK62pssJAUg8C91" rel="nofollow noreferrer noopener" target="_blank">人类的信道容量随着每个组块的比特量的增加而增加</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="4" data-text="人类的信道容量随着每个组块的比特量的增加而增加" data-url="https://zhuanlan.zhihu.com/p/462011439">[4]</sup><br/> </li></ul><p data-pid="NRbAl6II">系统的实现请见 <a class="external" href="https://github.com/andymatuschak/computer-supported-thinking" rel="nofollow noreferrer noopener" target="_blank"><span class="invisible">https://</span><span class="visible">github.com/andymatuscha</span><span class="invisible">k/computer-supported-thinking</span><span class="ellipsis"></span></a>。</p><p data-pid="SZI4X3FJ">对于正在进行的未处理的想法，见<a class="wrap external" href="https://notes.andymatuschak.org/Log" rel="nofollow noreferrer noopener" target="_blank">个人助记媒介</a></p><h2>语法</h2><h3>创建典型的双面 SRS 卡片</h3><blockquote data-pid="CobVGNAz"> 问：一个量子比特的向量空间有多少维？<br/> 答：两维。</blockquote><p data-pid="Q3aYNI17">问题和答案之间的空行是可选的。问题和答案目前不能跨越多个段落：包括「问：」或「答：」的段落被提取为问题或答案。</p><h3>创建挖空卡片</h3><p data-pid="ynw0VKgI">在散文笔记的上下文中，我发现挖空往往更自然。这段话对应一张挖空卡片，其中有三个空：</p><blockquote data-pid="ukT_XtMu"> 一旦激活，服务工作者{执行一次性的启动计算}，然后过渡到{空闲}状态。从这个状态开始，它将处理{获取或消息事件}，直到最终终止。</blockquote><p data-pid="Wfrzz8xg">挖空卡片会利用填空所在的整段文本。例如，这个两面的卡片相当于从前面的例子中提取的一张卡片：</p><blockquote data-pid="GIOvfF9X"> 问：一旦激活，服务工作者<b>???</b>，然后过渡到空闲状态。从这个状态开始，它将处理获取或消息事件，直到最终终止。<br/> 答：一旦激活，服务工作者<b>执行一次性的启动计算</b>，然后过渡到空闲状态。从这个状态开始，它将处理获取或消息事件，直到最终终止。</blockquote><h3>幂等性和唯一标识</h3><p data-pid="obJkmEX9">这个系统的目的是实现幂等性。也就是说：你可以不断地修改你的笔记文件，它也会相应地跟踪变化。当你改变你的笔记时，系统会保持你所有嵌入卡片的 SRS 状态，除了你直接编辑过的卡片。</p><p data-pid="7IM_n10K">更确切地说，嵌入的卡片有<b>唯一标识</b>。你可以修改卡片周围的笔记，甚至把卡片移到一条新的笔记中，而你的复习历史将被保留下来。但是如果你修改了一张卡片的文本，它将被视为一张新卡片，而你的复习历史将不会从旧卡片中迁移过来。这是因为这个系统是基于简易的纯文本文件，它没有足够的语义结构来明确说明一个给定的修改是代表一张新卡片还是一张旧卡片的修改。要解决这个问题，需要引入启发式方法或额外的标识。</p><p data-pid="oqfo-85L">双面卡片的标识是由其问题和答案文本的哈希值得出的。挖空卡片的标识是由其包含段落的哈希值得出的。</p><p data-pid="BuuHZ-aA">虽然如果你在笔记文件之间移动卡片，系统会很高兴地跟踪它们，但如果相同的卡片出现在多个笔记文件中，其行为就无法定义。</p><h2>链接至本文（已汉化）</h2><ul><li data-pid="P0ATmrg7"><a class="internal" href="./481230325.html" rel="noopener noreferrer" target="_blank">助记媒介应该允许读者对他们收集的卡片进行控制</a></li><li data-pid="dA7TEbhi"><a class="internal" href="./487321909.html" rel="noopener noreferrer" target="_blank">助记媒介可以扩展到个人笔记上</a></li><li data-pid="ck2YV3H2"><a class="internal" href="./623969708.html" rel="noopener noreferrer" target="_blank">用散文格式编写的关于源材料的卡片缺乏上下文</a></li><li data-pid="vVJeV5v0"><a class="internal" href="./719498421.html" rel="noopener noreferrer" target="_blank">为阅读网页内容时在行内撰写间隔重复卡片而设计界面</a></li></ul><h2>声明</h2><p data-pid="a1kSLiu9">此内容发布由 Andy Matuschak 许可。未经允许，不得转载或修改。保留所有权利。</p><p class="ztext-empty-paragraph"><br/></p><blockquote data-pid="sQRkHLJj"><a class="wrap external" href="http://paratranz.cn/projects/3131" rel="nofollow noreferrer noopener" target="_blank">Thoughts Memo</a> 汉化组译制<br/>原文：<a class="wrap external" href="https://notes.andymatuschak.org/z4mAF1uBV96r72e4NjLcDaujEyTPGiUQJEj8C" rel="nofollow noreferrer noopener" target="_blank">My implementation of a personal mnemonic medium (andymatuschak.org)</a></blockquote>
+<aside class="backlinks" id="backlinks" data-pagefind-ignore><h2>引用本文的内容 <span>10</span></h2><div class="backlink-grid"><a class="backlink" href="./719498421.html" data-title="为阅读网页内容时在行内撰写间隔重复卡片而设计界面" data-author="Jarrett Ye" data-votes="11" data-minutes="4" data-excerpt="我使用 Hypothes.is 来编写内置卡片（它使用的格式与我的个人助记媒介实现中所述的格式相同）"><div><strong>为阅读网页内容时在行内撰写间隔重复卡片而设计界面</strong></div><span>我使用 Hypothes.is 来编写内置卡片（它使用的格式与我的个人助记媒介实现中所述的格式相同）</span></a><a class="backlink" href="./715577675.html" data-title="把任意网页转化成助记媒介" data-author="Jarrett Ye" data-votes="13" data-minutes="4" data-excerpt="这时候，如果假定我们能注入脚本，作者便可以像我的个人助记媒介实现里一样添加问题，之后在运行时由脚本解析提取。"><div><strong>把任意网页转化成助记媒介</strong></div><span>这时候，如果假定我们能注入脚本，作者便可以像我的个人助记媒介实现里一样添加问题，之后在运行时由脚本解析提取。</span></a><a class="backlink" href="./646140943.html" data-title="更加灵活的助记媒介架构" data-author="Thoughts Memo" data-votes="43" data-minutes="14" data-excerpt="在过去的两年里，我一直在用文本编辑器在纯文本文件中写卡片，这种同时阅读和编辑多张卡片的灵活性让我深深着迷。 我想把这种流畅性带到嵌入式阅读环境中，但比起我那种自由格式的文本文件，我更希望它的结构更为有序。那些…"><div><strong>更加灵活的助记媒介架构</strong></div><span>在过去的两年里，我一直在用文本编辑器在纯文本文件中写卡片，这种同时阅读和编辑多张卡片的灵活性让我深深着迷。 我想把这种流畅性带到嵌入式阅读环境中，但比起我那种自由格式的文本文件，我更希望它的结构更为有序。那些…</span></a><a class="backlink" href="./623969708.html" data-title="用散文格式编写的关于源材料的卡片缺乏上下文" data-author="Jarrett Ye" data-votes="5" data-minutes="2" data-excerpt="在我的个人助记媒介实现中，我注意到，使用散文格式编写的卡片可以避免一些 SRS 创作界面所特有的短视。但是，有个常见的情况，当我为正在阅读的书籍撰写许多卡片时，这些散文卡片仍然因脱离了它们的源上下文而受到影响。"><div><strong>用散文格式编写的关于源材料的卡片缺乏上下文</strong></div><span>在我的个人助记媒介实现中，我注意到，使用散文格式编写的卡片可以避免一些 SRS 创作界面所特有的短视。但是，有个常见的情况，当我为正在阅读的书籍撰写许多卡片时，这些散文卡片仍然因脱离了它们的源上下文而受到影响。</span></a><a class="backlink" href="./615872471.html" data-title="填空卡可用于创建典型的 N 面卡片" data-author="Jarrett Ye" data-votes="6" data-minutes="1" data-excerpt="我正在本人的实践中利用这种观察，见我的个人助记媒介实现； Log：个人助记媒介 。例子如下图："><div><strong>填空卡可用于创建典型的 N 面卡片</strong></div><span>我正在本人的实践中利用这种观察，见我的个人助记媒介实现； Log：个人助记媒介 。例子如下图：</span></a><a class="backlink" href="./2814083738.html" data-title="有没有什么方法能够提高工作记忆容量的？常见的一些联想、定桩等方法似乎没有办法从根本上提高工作记忆容量。" data-author="Thoughts Memo" data-votes="102" data-minutes="9" data-excerpt="从人脑硬件层面来说，没有办法。人脑的工作记忆数量大概就是 7 +- 2 个组块，而每个组块的也就几个 bits（但这个可以通过提高刺激的维度来增加）。 但从软件上，我们有提高工作记忆容量的方法，那就是对组块进行重新编码，"><div><strong>有没有什么方法能够提高工作记忆容量的？常见的一些联想、定桩等方法似乎没有办法从根本上提高工作记忆容量。</strong></div><span>从人脑硬件层面来说，没有办法。人脑的工作记忆数量大概就是 7 +- 2 个组块，而每个组块的也就几个 bits（但这个可以通过提高刺激的维度来增加）。 但从软件上，我们有提高工作记忆容量的方法，那就是对组块进行重新编码，</span></a></div><details><summary>其余 4 篇</summary><div class="backlink-grid"><a class="backlink" href="./487321909.html" data-title="助记媒介可以扩展到个人笔记上" data-author="Thoughts Memo" data-votes="17" data-minutes="3" data-excerpt="使用 间隔重复记忆系统 [1]的过程中，你会写笔记来记录你所学习、观察和思考的内容。不幸的是， 现有的间隔重复系统不鼓励常青笔记的创作 [2]。记忆系统对于记住所写内容并持续琢磨很有帮助，但对于基于想法进一步思考并无太大"><div><strong>助记媒介可以扩展到个人笔记上</strong></div><span>使用 间隔重复记忆系统 [1]的过程中，你会写笔记来记录你所学习、观察和思考的内容。不幸的是， 现有的间隔重复系统不鼓励常青笔记的创作 [2]。记忆系统对于记住所写内容并持续琢磨很有帮助，但对于基于想法进一步思考并无太大</span></a><a class="backlink" href="./481230325.html" data-title="助记媒介应该允许读者对他们收集的卡片进行控制" data-author="Thoughts Memo" data-votes="9" data-minutes="5" data-excerpt="我们可以通过充实我的个人记忆媒介的实现，开始尝试媒介与读者的其他知识工作之间的流动互动。这个方向与本说明的其他部分所谈的内容确实不太一样。我不清楚作者提供的卡片与这种笔记的互动情况。因此，也许这仅仅是转移视线..…"><div><strong>助记媒介应该允许读者对他们收集的卡片进行控制</strong></div><span>我们可以通过充实我的个人记忆媒介的实现，开始尝试媒介与读者的其他知识工作之间的流动互动。这个方向与本说明的其他部分所谈的内容确实不太一样。我不清楚作者提供的卡片与这种笔记的互动情况。因此，也许这仅仅是转移视线..…</span></a><a class="backlink" href="./462011439.html" data-title="人类的信道容量随着每个组块的比特量的增加而增加" data-author="Thoughts Memo" data-votes="11" data-minutes="3" data-excerpt="如果把人类作为信息处理器，那在 人作为信息处理器时的信道容量 [1]的问题上，一个常见的变通方法，是进行一系列更小的观察，而不是做单个、复杂、绝对的判断。这仅在你头脑 hold 得住如此一序列的东西时有效，所以它受限于你"><div><strong>人类的信道容量随着每个组块的比特量的增加而增加</strong></div><span>如果把人类作为信息处理器，那在 人作为信息处理器时的信道容量 [1]的问题上，一个常见的变通方法，是进行一系列更小的观察，而不是做单个、复杂、绝对的判断。这仅在你头脑 hold 得住如此一序列的东西时有效，所以它受限于你</span></a><a class="backlink" href="./461578699.html" data-title="人类作为信息处理机时的“信道容量”" data-author="Thoughts Memo" data-votes="16" data-minutes="3" data-excerpt="要探究一个人信息处理能力的极限，一个方式是询问他能从观察到的刺激中，重现出多少信息。在这个框架下，我们可以利用信息论提供的工具，将观察者作为一个通讯信道来建模。 zhèi 个示意图 (Pollack, 1953, p. "><div><strong>人类作为信息处理机时的“信道容量”</strong></div><span>要探究一个人信息处理能力的极限，一个方式是询问他能从观察到的刺激中，重现出多少信息。在这个框架下，我们可以利用信息论提供的工具，将观察者作为一个通讯信道来建模。 zhèi 个示意图 (Pollack, 1953, p. </span></a></div></details></aside>
+<hr><section data-pagefind-ignore><h2>参考</h2><span id="ref-1">1. §笔记写作系统 <a href="./533129885.html" target="_blank" rel="noopener noreferrer" data-title="§ 笔记写作系统" data-author="Jarrett Ye" data-votes="29" data-minutes="2" data-excerpt="原则： 常青笔记写作是知识工作的基本单位 [1] 「更好地记笔记」这个描述太过流于表面；核心在于「更好地思考」 [2] 知识工作应能聚沙成塔 [3] 笔记写作实践通常是无效的 [4] 笔记写作的反馈不足 [5] 阅读与写笔记 写你所读，以求内化 [6] 常青笔记有助于积累阅读…">站内阅读 ↗</a></span><br><span id="ref-2">2. 助记媒介可以扩展到个人笔记上 <a href="./487321909.html" target="_blank" rel="noopener noreferrer" data-title="助记媒介可以扩展到个人笔记上" data-author="Thoughts Memo" data-votes="17" data-minutes="3" data-excerpt="使用 间隔重复记忆系统 [1]的过程中，你会写笔记来记录你所学习、观察和思考的内容。不幸的是， 现有的间隔重复系统不鼓励常青笔记的创作 [2]。记忆系统对于记住所写内容并持续琢磨很有帮助，但对于基于想法进一步思考并无太大功效。 常青笔记 [3]系统有助于逐步…">站内阅读 ↗</a></span><br><span id="ref-3">3. 人类作为信息处理机时的“信道容量” <a href="./461578699.html" target="_blank" rel="noopener noreferrer" data-title="人类作为信息处理机时的“信道容量”" data-author="Thoughts Memo" data-votes="16" data-minutes="3" data-excerpt="要探究一个人信息处理能力的极限，一个方式是询问他能从观察到的刺激中，重现出多少信息。在这个框架下，我们可以利用信息论提供的工具，将观察者作为一个通讯信道来建模。 zhèi 个示意图 (Pollack, 1953, p. 422) 描绘了这个模型： 理想的信道可以重现你…">站内阅读 ↗</a></span><br><span id="ref-4">4. 人类的信道容量随着每个组块的比特量的增加而增加 <a href="./462011439.html" target="_blank" rel="noopener noreferrer" data-title="人类的信道容量随着每个组块的比特量的增加而增加" data-author="Thoughts Memo" data-votes="11" data-minutes="3" data-excerpt="如果把人类作为信息处理器，那在 人作为信息处理器时的信道容量 [1]的问题上，一个常见的变通方法，是进行一系列更小的观察，而不是做单个、复杂、绝对的判断。这仅在你头脑 hold 得住如此一序列的东西时有效，所以它受限于你的 工作记忆的容量界限 ，好消息是， …">站内阅读 ↗</a></span></section>
+<hr>
+<div class="column" style="margin: 1em 0; padding: 0.5em 1em; border: 2px solid #999; border-radius: 5px;" data-pagefind-ignore>
+<h2>专栏：助记媒介 &amp; 思想工具</h2>
+<p></p>
+</div>
+<hr>
+<p data-pagefind-ignore><a href="./">← 返回目录</a></p>
+</article>
+<footer>
+<p style="color: #999; font-size: 0.85em; text-align: center; margin-top: 2em;">
+本页面由 <a href="https://github.com/L-M-Sherlock/ZhiHuArchive" target="_blank" rel="noopener noreferrer">ZhiHuArchive</a> 渲染，模板参考 <a href="https://github.com/frostming/fxzhihu" target="_blank" rel="noopener noreferrer">FxZhihu</a>。
+</p>
+</footer>
+<script src="https://giscus.app/client.js"
+data-repo="L-M-Sherlock/ZhiHuArchive"
+data-repo-id="MDEwOlJlcG9zaXRvcnkzNDk5NDE0MzM="
+data-category="Announcements"
+data-category-id="DIC_kwDOFNuuuc4Ck92x"
+data-mapping="title"
+data-strict="0"
+data-reactions-enabled="1"
+data-emit-metadata="0"
+data-input-position="top"
+data-theme="preferred_color_scheme"
+data-lang="zh-CN"
+data-loading="lazy"
+crossorigin="anonymous"
+async>
+</script>
+</div></div>
+</body>
+</html>
