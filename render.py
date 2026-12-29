@@ -176,6 +176,23 @@ def apply_archival_restoration(content: str, restoration: dict | None) -> str:
 
     soup = BeautifulSoup(content, "html.parser")
     for operation in restoration.get("operations", []):
+        if operation.get("inline_before"):
+            marker = operation["inline_before"]
+            matches = soup.find_all(string=lambda text: text and marker in text)
+            if len(matches) != 1 or matches[0].count(marker) != 1:
+                raise ValueError(f"Expected one inline restoration anchor: {marker}")
+            node = matches[0]
+            before, suffix = node.split(marker, 1)
+            original = operation["text"]
+            if before.endswith(original):
+                before = before.removesuffix(original)
+            span = soup.new_tag(
+                "span", attrs={"data-archive-restored": "true", "class": "archive-restored-content"}
+            )
+            span.string = original
+            node.replace_with(before, span, marker + suffix)
+            continue
+
         after_text = clean_text(operation.get("after_text", ""))
         anchor = next(
             (
