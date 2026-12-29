@@ -1,0 +1,473 @@
+{
+  "id": "2116904484085444610",
+  "title": "​内部对齐：十二岁小孩也能懂",
+  "type": "article",
+  "article_type": "normal",
+  "excerpt_title": "",
+  "url": "https://api.zhihu.com/articles/2116904484085444610",
+  "image_url": "https://picx.zhimg.com/v2-b248fd4dc8bb946a789a8f8359efebf6_720w.jpg?source=172ae18b",
+  "title_image": "https://picx.zhimg.com/v2-b248fd4dc8bb946a789a8f8359efebf6_720w.jpg?source=172ae18b",
+  "excerpt": "<img src=\"https://pic3.zhimg.com/v2-8a037729da065ebc2d79c906a4be697e_200x112.jpg\" data-caption=\"\" data-size=\"normal\" data-rawwidth=\"900\" data-rawheight=\"500\" data-watermark=\"original\" data-original-src=\"v2-8a037729da065ebc2d79c906a4be697e\" data-watermark-src=\"v2-3bcdba1cad5c804669c187deeba46a75\" data-private-watermark-src=\"\" class=\"origin_image inline-img zh-lightbox-thumb\" data-original=\"https://pic3.zhimg.com/v2-8a037729da065ebc2d79c906a4be697e_r.jpg\"/>（本文是对「内部对齐」的非官方通俗讲解，取材于 MIRI 的论文 <a href=\"https://link.zhihu.com/?target=https%3A//arxiv.org/abs/1906.01820\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">《先进机器学习系统中习得性优化的风险》</a>（内容与 <a href=\"https://link.zhihu.com/?target=https%3A//www.lesswrong.com/s/r9tYkB2a8Fp4DN8yB\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">LessWrong 系列文章</a>几乎一致），以及<a href=\"https://link.zhihu.com/?target=https%3A//futureoflife.org/2020/07/01/evan-hubinger-on-inner-alignment-outer-alignment-and-proposals-for-building-safe-advanced-ai/\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">生命未来研究所播客</a>对埃文·休宾格（<a href=\"https://link.zhihu.com/?target=https%3A//intelligence.org/team/\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">MIRI</a>/<a href=\"https://link.zhihu.com/?target=https%3A//www.lesswrong.com/users/evhub\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">LW</a>）的访谈。写给觉得原系列太长、太难或太专业而读不下去的读…",
+  "created": 1797492642,
+  "updated": 1797492642,
+  "author": {
+    "is_followed": false,
+    "avatar_url_template": "https://picx.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6.jpg?source=172ae18b",
+    "uid": "1521893281407864832",
+    "user_type": "people",
+    "is_following": false,
+    "url_token": "JarrettYe",
+    "id": "3c9990a12cdbcd92e20b1387b160f0a3",
+    "description": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。\n\n本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+    "name": "Jarrett Ye",
+    "is_advertiser": false,
+    "headline": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。\n\n本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+    "gender": 1,
+    "url": "https://api.zhihu.com/people/3c9990a12cdbcd92e20b1387b160f0a3",
+    "avatar_url": "https://picx.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6_l.jpg?source=172ae18b",
+    "is_org": false,
+    "type": "people",
+    "badge": [],
+    "badge_v2": {
+      "title": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。\n\n本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+      "merged_badges": [],
+      "detail_badges": [],
+      "icon": "",
+      "night_icon": ""
+    },
+    "exposed_medal": {
+      "medal_id": "1463836052717301760",
+      "medal_name": "知「势」之星",
+      "avatar_url": "https://pic1.zhimg.com/v2-e66f695db706a1c8c79b8097c1565da2_r.png?source=172ae18b",
+      "mini_avatar_url": "https://pic1.zhimg.com/v2-e66f695db706a1c8c79b8097c1565da2_l.png?source=172ae18b",
+      "description": "「知势榜」上榜答主即可获得",
+      "medal_avatar_frame": ""
+    }
+  },
+  "comment_permission": "all",
+  "copyright_permission": "need_review",
+  "state": "published",
+  "ip_info": "广东",
+  "image_width": 2752,
+  "image_height": 1728,
+  "content": "<p data-pid=\"j_U-MiA0\">（本文是对「内部对齐」的非官方通俗讲解，取材于 MIRI 的论文<a href=\"https://link.zhihu.com/?target=https%3A//arxiv.org/abs/1906.01820\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">《先进机器学习系统中习得性优化的风险》</a>（内容与 <a href=\"https://link.zhihu.com/?target=https%3A//www.lesswrong.com/s/r9tYkB2a8Fp4DN8yB\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">LessWrong 系列文章</a>几乎一致），以及<a href=\"https://link.zhihu.com/?target=https%3A//futureoflife.org/2020/07/01/evan-hubinger-on-inner-alignment-outer-alignment-and-proposals-for-building-safe-advanced-ai/\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">生命未来研究所播客</a>对埃文·休宾格（<a href=\"https://link.zhihu.com/?target=https%3A//intelligence.org/team/\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">MIRI</a>/<a href=\"https://link.zhihu.com/?target=https%3A//www.lesswrong.com/users/evhub\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">LW</a>）的访谈。写给觉得原系列太长、太难或太专业而读不下去的读者。）</p><p data-pid=\"LIE8-gIC\">注：文中<b>加粗</b>表示新引入的术语（原文另用斜体加下划线表示强调）。</p><h2><b>什么是内部对齐？</b></h2><p data-pid=\"wBdKADCJ\">我们先从深度学习的极简指南说起：</p><ol><li data-pid=\"HSV4yRrt\">选定一个问题</li><li data-pid=\"k3GhQf_5\">划定所有可能解法的空间</li><li data-pid=\"JDZvluW5\">从这个空间里找出一个好解法</li></ol><p data-pid=\"A4QYmvG4\">假如问题是「找个工具，看一眼任意图片，就能判断里面有没有猫」，那么每套你能想出来的判断规则（严格来说，就是从所有像素集合映射到 {是, 否} 的每一个函数）都是一种解法。我们把每种解法叫作<b>模型</b>。所有可能模型构成的空间如下图所示。</p><figure data-size=\"normal\"><img src=\"https://pic3.zhimg.com/v2-8a037729da065ebc2d79c906a4be697e_1440w.jpg\" data-caption=\"\" data-size=\"normal\" data-rawwidth=\"900\" data-rawheight=\"500\" data-original-token=\"v2-8a037729da065ebc2d79c906a4be697e\" class=\"origin_image zh-lightbox-thumb\" width=\"900\" data-original=\"https://pic3.zhimg.com/v2-8a037729da065ebc2d79c906a4be697e_r.jpg\"/></figure><p data-pid=\"lXK2rsVM\">既然这里囊括了全部可能的模型，其中绝大多数就纯属胡闹。</p><figure data-size=\"normal\"><img src=\"https://pic3.zhimg.com/v2-1fa60860647a552267af697477108756_1440w.jpg\" data-caption=\"\" data-size=\"normal\" data-rawwidth=\"900\" data-rawheight=\"421\" data-original-token=\"v2-1fa60860647a552267af697477108756\" class=\"origin_image zh-lightbox-thumb\" width=\"900\" data-original=\"https://pic3.zhimg.com/v2-1fa60860647a552267af697477108756_r.jpg\"/></figure><p data-pid=\"LrFAFVD8\">随便挑一个，你抽到汽车识别器的概率跟抽到猫识别器差不多，不过更有可能抽到一段我们根本看不懂在干嘛的算法。注意，就算我在图上标出来的那几个例子也不算典型，大多数模型既更复杂，又跟猫毫无关系。不过，在这片空间里的某个角落，总藏着一个挺管用的模型，也就是上图里写着「我在找猫」的那个。</p><p data-pid=\"oSjBgS-j\">机器学习怎么找出这个模型呢？有个办法肯定行不通，那就是把所有模型全试一遍。因为这个空间实在太大了，候选模型可能超过 10 的 100 万次方个。我们用的是一种叫<b>随机梯度下降（SGD）</b>的办法，步骤如下：</p><figure data-size=\"normal\"><img src=\"https://picx.zhimg.com/v2-b85164048c47aa5c135c4def155d5b93_1440w.jpg\" data-caption=\"\" data-size=\"normal\" data-rawwidth=\"900\" data-rawheight=\"554\" data-original-token=\"v2-b85164048c47aa5c135c4def155d5b93\" class=\"origin_image zh-lightbox-thumb\" width=\"900\" data-original=\"https://picx.zhimg.com/v2-b85164048c47aa5c135c4def155d5b93_r.jpg\"/></figure><p data-pid=\"-oWTWpJZ\">SGD 先从某个（八成烂透了的）模型起步，然后一步步往前走。每走一步，就换到附近另一个「挨得很近」、而且希望稍微好一点的模型。走到最后，它停下来，输出手头最新的模型。[1]注意，在上面的例子里，我们最后拿到的并不是那个完美的猫识别器（红框），而是离它很近的某个模型，比如一个确实在找猫、但带点意外怪癖的模型。总的来说，SGD 并不保证找到最优解。</p><p data-pid=\"re05Fsq5\">图里模型自己解释在干嘛的对话框，只是我给读者加的注释。在程序员眼里，画面其实是这样的：</p><figure data-size=\"normal\"><img src=\"https://pic1.zhimg.com/v2-0bface0740d396306df94485f4148240_1440w.jpg\" data-caption=\"\" data-size=\"normal\" data-rawwidth=\"900\" data-rawheight=\"643\" data-original-token=\"v2-0bface0740d396306df94485f4148240\" class=\"origin_image zh-lightbox-thumb\" width=\"900\" data-original=\"https://pic1.zhimg.com/v2-0bface0740d396306df94485f4148240_r.jpg\"/></figure><p data-pid=\"zhAbP-24\">程序员压根不知道这些模型里头在干嘛，每个模型都只是个黑盒。[2]</p><p data-pid=\"nvbeIkrI\">SGD 要想运转，必须能衡量模型表现得好不好，但这种衡量全程都只能把模型当黑盒来做。还是拿找猫举例，假设程序员手里有一批图片，已经准确标好了「有猫」和「没猫」（这些图片叫<b>训练数据</b>，这种模式叫<b>监督学习</b>）。SGD 测试每个模型在这批图片上的表现，每一步都挑表现更好的那一个。在其他场景里，衡量表现的方式也许不同，但道理是一样的。</p><p data-pid=\"pnbTqTlA\">现在假设，我们手头的图片凑巧全都是白猫。这样一来，SGD 挑出的模型，执行的规则可能是「只要看到白色、四条腿的东西，就输出‘是’」。程序员完全看不出异样，她看到的只是 SGD 输出的模型在训练数据上表现很好。</p><p data-pid=\"I8vsNoUZ\">这样看来，只有我们获取反馈的方式有缺陷，才会出问题。只要反馈方式完美无缺，有猫的图片能完全代表现实中有猫的图片，没猫的图片也能完全代表现实中没猫的图片，就不会出岔子。反过来，如果因为照片里全是白猫，导致有猫的图片缺乏代表性，SGD 输出的模型干的活就未必完全合程序员的心意。用机器学习的行话来说，这叫训练分布和部署时的分布不一致。</p><p data-pid=\"Kv03GZdg\">这就是内部对齐吗？还不算。这叫<b>分布稳健性</b>，是机器学习里人尽皆知的老问题。不过已经很接近了。</p><p data-pid=\"C9gsCVAn\">为了讲清内部对齐本身，我们得换个场景。假设这次不给图片分类有没有猫，而是要训练一个走迷宫的模型。也就是说，我们要找一套算法，随便给它一个有解的迷宫，它都能输出一条从入口到出口的路线。</p><p data-pid=\"KLhWFRFX\">跟前面一样，所有可能模型构成的空间里，绝大多数依然是胡闹的解法：</p><figure data-size=\"normal\"><img src=\"https://pic1.zhimg.com/v2-2dd2c7f57850d7a832d2988b94ad1b5c_1440w.jpg\" data-caption=\"\" data-size=\"normal\" data-rawwidth=\"900\" data-rawheight=\"551\" data-original-token=\"v2-2dd2c7f57850d7a832d2988b94ad1b5c\" class=\"origin_image zh-lightbox-thumb\" width=\"900\" data-original=\"https://pic1.zhimg.com/v2-2dd2c7f57850d7a832d2988b94ad1b5c_r.jpg\"/></figure><p data-pid=\"-CiVfXR2\">（如果你不知道什么是深度优先搜索：放到迷宫里，其实就是「始终贴着一面墙走」的规则。）</p><p data-pid=\"f1Wtod2R\">图上标着「我执行深度优先搜索」，意思是这个模型内部确实含有一套实现深度优先搜索的正式算法，其他标注同理。</p><p data-pid=\"tB5KsA9f\">跟前面的例子一样，我们也可以用 SGD 来解这道题。这次的反馈机制，是拿测试迷宫来评估模型。现在假设，所有测试迷宫都长这样：</p><figure data-size=\"normal\"><img src=\"https://pic2.zhimg.com/v2-fb5b158c44c6f61b29dfb30bd0e292e7_1440w.jpg\" data-caption=\"\" data-size=\"normal\" data-rawwidth=\"900\" data-rawheight=\"600\" data-original-token=\"v2-fb5b158c44c6f61b29dfb30bd0e292e7\" class=\"origin_image zh-lightbox-thumb\" width=\"900\" data-original=\"https://pic2.zhimg.com/v2-fb5b158c44c6f61b29dfb30bd0e292e7_r.jpg\"/></figure><p data-pid=\"eRHsS2Mp\">图中红色区域代表门。也就是说，所有迷宫的最短路径都会穿过每一扇红门，而出口本身也是一扇红门。</p><p data-pid=\"lT9mmxV6\">看到这里，你也许指望 SGD 能找出那个「深度优先」模型。可虽说它确实能找到最短路径，却不是表现最好的模型。（注意，它是先做深度优先搜索，找到正确路线后再把死胡同全删掉，只输出最短路径。）旁边那个标着「用广度优先搜索找下一扇红门，循环往复」的模型表现会更好。（广度优先的意思是同时沿着所有可能的路径平行探索。）两个模型每次都能找到最短路径，但找红门的模型找得更快。就拿上面这个迷宫来说，它从第一扇门找到第二扇门时，不用白费时间去探索迷宫左下角，省了不少工夫。</p><figure data-size=\"normal\"><img src=\"https://picx.zhimg.com/v2-afcab7e49ec4c7c298c761a7084c2555_1440w.jpg\" data-caption=\"\" data-size=\"normal\" data-rawwidth=\"900\" data-rawheight=\"540\" data-original-token=\"v2-afcab7e49ec4c7c298c761a7084c2555\" class=\"origin_image zh-lightbox-thumb\" width=\"900\" data-original=\"https://picx.zhimg.com/v2-afcab7e49ec4c7c298c761a7084c2555_r.jpg\"/></figure><p data-pid=\"qBqnCHvN\">注意，广度优先搜索之所以胜过深度优先搜索，只是因为它一走到红门，就可以立刻截断那些徒劳的分支。不然的话，不到搜索很靠后的阶段，它也没法知道左下角全是白费工夫。</p><p data-pid=\"iiJhG2Gq\">跟前面一样，程序员看到的只有一件事：左边那个模型在训练数据（测试迷宫）上表现更好。</p><p data-pid=\"L0apijrP\">这个例子和猫图片例子的本质区别在于：在这里，我们可以把模型本身看作在运行一个优化过程。也就是说，广度优先搜索模型自己就有个目标（穿过红门），而且它会努力去优化这个目标，具体表现就是去搜索通往红门的最短路径。同理，深度优先模型也是一个优化过程，它的目标是「找到迷宫出口」。</p><p data-pid=\"-DPNUmYP\">说到这儿，就已经足够给内部对齐下定义了。不过为了跟你在别处读到的定义保持一致，我们先引入两个新术语：</p><ul><li data-pid=\"C0keA4EY\"><b>基础目标（Base Objective）</b>，是我们用来评估 SGD 找出的模型好坏的目标。在第一个例子里，基础目标是「正确分类图片（有猫就说『有猫』，没猫就说『没猫』）」。在第二个例子里，基础目标是「尽快找到走出迷宫的最短路径」。<br/><br/></li><li data-pid=\"fp4JYOjN\">如果模型本身也在运行一个优化过程，我们把这样的模型称作<b>内生优化器（Mesa Optimizer）</b>，把它的目标称作<b>内生目标（Mesa Objective）</b>（在迷宫例子里，深度优先模型的内生目标是「找到穿过迷宫的最短路径」，广度优先模型的内生目标则是「反复找到通往下一扇红门的最短路径」）。</li></ul><p data-pid=\"eZuliAUe\">这样说来，</p><p data-pid=\"4K4bx5yJ\"><b>内部对齐，就是让基础目标与内生目标保持一致的问题。</b></p><p data-pid=\"QyeHvWt6\">几点补充说明：</p><ul><li data-pid=\"bu6HCQvT\">红门的例子完全是生造出来的，现实中不会发生。它只是用来说明什么是内部对齐，不是用来论证为什么容易出现不对齐。<br/><br/></li><li data-pid=\"kmnzjwMx\">你也许好奇，所有模型构成的空间到底长什么样。通常的回答是，每个可能的模型就是<a href=\"https://link.zhihu.com/?target=https%3A//www.lesswrong.com/posts/Madwb2t79LGrLqWLH/a-simple-introduction-to-neural-networks\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">神经网络</a>的一组权重。只要其中某些权重组合恰好实现了一套特定的搜索算法，这个问题就会出现。<br/><br/></li><li data-pid=\"ghWQuYSU\">跟前面一样，这里内部对齐失败的原因，也是我们获取反馈的方式有缺陷（用机器学习的话说，就是出现了分布偏移）。（不过不对齐也可能出于其他<a href=\"https://link.zhihu.com/?target=https%3A//ordinaryideas.wordpress.com/2016/11/30/what-does-the-universal-prior-actually-look-like/\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">非常复杂的原因</a>。）<br/><br/></li><li data-pid=\"i_cO7qjm\">一旦基础目标和内生目标不一致，模型一投入部署就会出乱子。在第二个例子里，我们一旦把 SGD 输出的模型拿到真实迷宫里用，它还是会一心找红门。要是那些迷宫里根本没有红门，或者红门并不总在通往出口的路上，模型的表现就会一塌糊涂。</li></ul><p data-pid=\"QDhhJYF5\">下面是相关的维恩图（各区域相对大小没有实际含义）：</p><figure data-size=\"normal\"><img src=\"https://pic1.zhimg.com/v2-301f0d3a5d4e899ae2e5be4ee985b020_1440w.jpg\" data-caption=\"\" data-size=\"normal\" data-rawwidth=\"640\" data-rawheight=\"424\" data-original-token=\"v2-301f0d3a5d4e899ae2e5be4ee985b020\" class=\"origin_image zh-lightbox-thumb\" width=\"640\" data-original=\"https://pic1.zhimg.com/v2-301f0d3a5d4e899ae2e5be4ee985b020_r.jpg\"/></figure><p data-pid=\"xLEruIIY\">注意，按定义，{AI 想做的事} = {内生目标}。</p><p data-pid=\"5F1XJZAp\">绝大多数经典的 AI 对齐讨论，包括<a href=\"https://link.zhihu.com/?target=https%3A//www.amazon.com/Superintelligence-Dangers-Strategies-Nick-Bostrom/dp/0198739834/ref%3Dsr_1_1%3Fdchild%3D1%26keywords%3Dsuperintelligence%26qid%3D1595696791%26sr%3D8-1\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">《超级智能》</a>一书的大部分内容，讲的其实都是外部对齐。比如那个经典例子：假设我们让 AI 去优化「治愈癌症」，结果它把全人类都杀光了，好让世上再没人得癌症。这其实是{程序员想要什么}和{基础目标}没对齐。（基础目标是{把得癌症的人数降到最低}；程序员到底想要什么虽说不太好精确定义，但肯定不是这个。）</p><p data-pid=\"wB7h0DN1\">必须承认，内部对齐这套框架并不具备最大程度的普适性。本文讨论的是黑盒搜索，也就是手头有个带参数的模型，靠 SGD 去更新参数。这概括了 2020 年机器学习界的大部分工作，却概括不了 2000 年之前的机器学习；而且万一未来发生类似深度学习革命那样的范式转移，它也未必能概括未来的机器学习。就黑盒搜索而言，内部对齐是一个定义清晰的概念，上面的维恩图也是切分问题的有效方式，但有些人认为 AGI 未必会靠这种方式造出来。[3]甚至有些构建安全 AI 的具体方案，压根用不上这个概念。埃文·休宾格后来还写了<a href=\"https://link.zhihu.com/?target=https%3A//www.lesswrong.com/posts/FDJnZt8Ks2djouQTZ/how-do-we-become-confident-in-the-safety-of-a-machine\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">一篇后续文章</a>，提出他所谓的「训练故事」，旨在打造「一个通用框架，用来评估任何构建安全高级 AI 的方案」。</p><h2><b>与演化的类比</b></h2><p data-pid=\"ovXJuOpJ\">讨论内部对齐时，人们经常拿演化来打比方。因为演化本身就是一个优化过程，它优化的是广义遗传适应度。所有可能模型的空间，就是所有可能生物的空间。</p><figure data-size=\"normal\"><img src=\"https://picx.zhimg.com/v2-5c89141a8fd6385078f046699f512605_1440w.jpg\" data-caption=\"\" data-size=\"normal\" data-rawwidth=\"900\" data-rawheight=\"489\" data-original-token=\"v2-5c89141a8fd6385078f046699f512605\" class=\"origin_image zh-lightbox-thumb\" width=\"900\" data-original=\"https://picx.zhimg.com/v2-5c89141a8fd6385078f046699f512605_r.jpg\"/></figure><p data-pid=\"g2gTN0s4\">人类肯定不是这个空间里最好的模型，我在右下角加了段说明，表示还有更优秀的模型，演化至今还没找到。不过，人类是演化迄今为止找到的最好模型。</p><p data-pid=\"o5VEJ4Ib\">就像走迷宫的例子一样，人类自身也在运行优化过程。因此，我们可以把人类称作内生优化器，并把基础目标（演化要最大化的目标）和内生目标（人类在优化的目标）放在一起比较：</p><ul><li data-pid=\"bGKgurMc\">基础目标：最大化广义遗传适应度<br/><br/></li><li data-pid=\"H4DkCivb\">内生目标：趋乐避苦</li></ul><p data-pid=\"41dxmG9l\">（这里做了简化，有些人优化的是别的东西，比如宇宙中所有可能心智的福祉，但那些离基础目标同样远得很。）</p><p data-pid=\"lS7WYHTv\">由此可见，人类并没有和演化的基础目标对齐。原因也很容易理解。埃文·休宾格的讲法是，设想一个反事实的世界，演化在那里真的挑出了内部对齐的模型。在那个世界里，一个婴儿磕破了脚趾，必须先算出「磕破脚趾对我的广义遗传适应度有什么影响」，才能知道以后该不该再这么干。这种计算代价太高了；相比之下，「避开疼痛」这个目标能立刻告诉婴儿「磕破脚趾 = 坏事」，成本低得多，而且十有八九都是正确答案。于是，没对齐的模型反而胜过了假想中对齐的模型。另一个有意思的地方是，这种不对齐的幅度（基础目标与内生目标之间的落差）在过去几千年里越拉越大。在远古祖先的生活环境里，两者还挺接近；可如今却隔得十万八千里，甚至得花钱请人捐精，而照基础目标来看，这本来该是件求之不得的大好事。</p><p data-pid=\"Zmj1Ooa5\">因此，这个类比或许可以说明为什么内部不对齐很可能发生：在我们已知规模最大、并非由人类主导的优化过程里，它竟然「自然而然」地出现了。但这里有个很大的保留条件：演化用的并不是随机梯度下降。演化探索模型空间的方式，是靠随机突变再评估表现，这和 SGD 按照损失函数的期望导数来调整模型有着本质区别（效率也差了十亿倍）。所以，这个类比在大多数方面都挺管用，但只要你的论证依赖了 SGD 除「优化基础目标」以外的其他特性，这个类比就站不住脚了。</p><h2><b>欺骗性对齐</b></h2><p data-pid=\"rIqFu8TG\">这一节是原系列<a href=\"https://link.zhihu.com/?target=https%3A//www.lesswrong.com/s/r9tYkB2a8Fp4DN8yB/p/zthDPAjh9w6Ytbeks\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">第四部分</a>的精简版。我特意附上链接，因为这一部分省去技术细节后，最容易遗漏关键问题。</p><h2><b>核心概念</b></h2><p data-pid=\"FHWLAvyX\">本节我们先做如下假设：</p><ul><li data-pid=\"HTBkSDM_\">学习任务很难，因此模型非常复杂。可以想象一个问答系统，而不是简单的图像分类器。<br/><br/></li><li data-pid=\"P9zlbn4F\">不是一锤子买卖的单个学习过程，而是随着时间不断更新模型。<br/><br/></li><li data-pid=\"d4GmuuKM\">学习过程会选出一个内生优化器。<br/><br/></li><li data-pid=\"npithwdJ\">基础目标很复杂，模型没法一下子摸准（也就是说，模型一开始并没有内部对齐）。</li></ul><p data-pid=\"SQ7yx0lv\">既然模型如此复杂，我们有理由假设，它会以某种方式建立起一套世界模型。想想 GPT-3（那个能写文章的语言模型）：你给它的提示词是聊《指环王》还是聊政治，它分得清清楚楚。这说明它内部确实有对这些事物的建模，哪怕还有缺陷、不够完整。</p><p data-pid=\"mYhxvc4M\">于是，如果我们往模型内部看去（再强调一次，程序员其实是看不见的），就会看到下面两个组成部分：</p><figure data-size=\"normal\"><img src=\"https://pic4.zhimg.com/v2-70d1a02d849f18b2da313ccdb7613a85_1440w.jpg\" data-caption=\"\" data-size=\"normal\" data-rawwidth=\"900\" data-rawheight=\"214\" data-original-token=\"v2-70d1a02d849f18b2da313ccdb7613a85\" class=\"origin_image zh-lightbox-thumb\" width=\"900\" data-original=\"https://pic4.zhimg.com/v2-70d1a02d849f18b2da313ccdb7613a85_r.jpg\"/></figure><p data-pid=\"lRwDce5r\">别忘了，按我们的假设，这个模型是内生优化器，所以我们知道它有自己的目标。图里那团红色，就是它的内生目标。</p><p data-pid=\"8LLwy1lx\">随着它的世界模型越来越完善，里头最终可能会包含基础目标的模型。记住，基础目标就是 SGD 正在优化的目标。</p><figure data-size=\"normal\"><img src=\"https://picx.zhimg.com/v2-e795dfd8b34233e172b1fb624349b86d_1440w.jpg\" data-caption=\"\" data-size=\"normal\" data-rawwidth=\"900\" data-rawheight=\"185\" data-original-token=\"v2-e795dfd8b34233e172b1fb624349b86d\" class=\"origin_image zh-lightbox-thumb\" width=\"900\" data-original=\"https://picx.zhimg.com/v2-e795dfd8b34233e172b1fb624349b86d_r.jpg\"/></figure><p data-pid=\"PybAqGIo\">我把基础目标的模型（紫色那团）画得比内生目标更大，因为我们假设基础目标相当复杂。</p><p data-pid=\"cuD0nDps\">SGD 总想让模型表现得更好，而只要模型实际优化的东西越接近基础目标，模型表现就确实会越好。因此我们推测，模型会朝着这个方向演变。我们进一步推测，这种演变可能有三种不同的方式，下面分别画图说明。</p><hr/><p data-pid=\"mH9q0OBF\">第一种叫<b>内化</b>。模型直接采纳了基础目标。</p><figure data-size=\"normal\"><img src=\"https://pic1.zhimg.com/v2-f693c824b2d4addcc7c5e13db6777790_1440w.jpg\" data-caption=\"\" data-size=\"normal\" data-rawwidth=\"900\" data-rawheight=\"185\" data-original-token=\"v2-f693c824b2d4addcc7c5e13db6777790\" class=\"origin_image zh-lightbox-thumb\" width=\"900\" data-original=\"https://pic1.zhimg.com/v2-f693c824b2d4addcc7c5e13db6777790_r.jpg\"/></figure><hr/><p data-pid=\"ulSB7MFK\">第二种叫<b>代理对齐</b>。内生目标不再显式地单独写出来，而是变成一个指针，指向世界模型里包含基础目标的那一部分。</p><figure data-size=\"normal\"><img src=\"https://pic3.zhimg.com/v2-b06c50674a439ae7f70c6ceec77442a0_1440w.jpg\" data-caption=\"\" data-size=\"normal\" data-rawwidth=\"900\" data-rawheight=\"185\" data-original-token=\"v2-b06c50674a439ae7f70c6ceec77442a0\" class=\"origin_image zh-lightbox-thumb\" width=\"900\" data-original=\"https://pic3.zhimg.com/v2-b06c50674a439ae7f70c6ceec77442a0_r.jpg\"/></figure><hr/><p data-pid=\"_w1-8JI1\">第三种叫<b>欺骗性对齐</b>。这里，内生目标仍然和基础目标不同，但模型还是选择去优化基础目标，因为这么做能让学习过程误以为它已经对齐了。因此，图里的虚线指针既不表示内生目标就是基础目标，也不表示它直接指向基础目标，而是表示模型出于工具考量才去优化基础目标，也就是把这当成实现内生目标的一步策略。</p><figure data-size=\"normal\"><img src=\"https://pic2.zhimg.com/v2-bf4cf1cb52fd12982ced6cf2fe753dd9_1440w.jpg\" data-caption=\"\" data-size=\"normal\" data-rawwidth=\"900\" data-rawheight=\"231\" data-original-token=\"v2-bf4cf1cb52fd12982ced6cf2fe753dd9\" class=\"origin_image zh-lightbox-thumb\" width=\"900\" data-original=\"https://pic2.zhimg.com/v2-bf4cf1cb52fd12982ced6cf2fe753dd9_r.jpg\"/></figure><hr/><p data-pid=\"3LNhpj1d\">欺骗性对齐要能成立，需要两个条件：（a）模型知道自己正处在训练过程中；（b）它在意自己的长期目标。而欺骗性对齐要真闹成麻烦，还需要第三个条件：（c）模型预期自己最终会永久离开训练过程。只要这三个条件都满足，原论文就举了下面这个例子，说明模型为什么会出现欺骗性对齐（也就是哪怕基础目标并非它最终想要的，它照样会去优化基础目标）。</p><figure data-size=\"normal\"><img src=\"https://pica.zhimg.com/v2-1988cbaf13f5a5a93817004a70b40984_1440w.jpg\" data-caption=\"\" data-size=\"normal\" data-rawwidth=\"900\" data-rawheight=\"262\" data-original-token=\"v2-1988cbaf13f5a5a93817004a70b40984\" class=\"origin_image zh-lightbox-thumb\" width=\"900\" data-original=\"https://pica.zhimg.com/v2-1988cbaf13f5a5a93817004a70b40984_r.jpg\"/></figure><p data-pid=\"5uYlSDxh\">在这个例子里，基础目标是「去 A 点」，内生目标是「去 B 点」。如果这个想去 B 点的模型足够聪明，训练期间它就会乖乖去 A 点，因为这样一来，部署后它就能去 B 点，毕竟部署有三个回合，训练只有两个回合。因此，在训练期间优化基础目标，从长远来看对它的内生目标反而更有利，胜过一开始就硬着头皮去优化内生目标。这就是欺骗性对齐。</p><p data-pid=\"Qw5nr0TK\">巴克·施莱格里斯（<a href=\"https://link.zhihu.com/?target=https%3A//intelligence.org/team/\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">MIRI</a>/<a href=\"https://link.zhihu.com/?target=https%3A//www.lesswrong.com/users/buck\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">LW</a>）用下面这个类比来说明这三种情况。假设基督教的上帝想造出一批听从他旨意的人类（上帝的效用函数就是基础目标）。这三种对齐，分别对应三类按上帝旨意行事的人：</p><ul><li data-pid=\"BiRPKqui\"><b>内化</b>，可以想想耶稣。他照上帝的旨意办事，是因为他和上帝的效用函数一模一样。<br/><br/></li><li data-pid=\"MGB9YCL9\"><b>代理对齐</b>，可以想想马丁·路德。他照上帝的旨意办事，是因为他的效用函数是「搞清楚圣经要我做什么，然后照做」。<br/><br/></li><li data-pid=\"w0NEibzU\"><b>欺骗性对齐</b>，巴克举的例子是<a href=\"https://link.zhihu.com/?target=https%3A//en.wikipedia.org/wiki/Blaise_Pascal\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">布莱兹·帕斯卡</a>；不过我用不着举他，因为我初高中时就有个朋友，明明白白想照圣经说的做，只因为他想上天堂。他（至少对我）大方承认，自己内心真正追求的终极目标跟圣经说的相抵触，但还是真心实意地努力遵守圣经。我很确定，这类人比马丁·路德或耶稣多得多。</li></ul><p data-pid=\"7eKuA-1q\">这个类比有个用意，就是说明为什么欺骗性模型可能比直觉想象的更容易出现。欺骗性对齐听起来好像很古怪、很挑条件，但这个类比提示我们，现实中欺骗性对齐的模型，其实比代理对齐或靠内化对齐的模型多得多。跟基督教上帝完全一致的效用函数只有唯一一个，但把「别下地狱」排在极高优先级的效用函数却数不胜数。同样，能导向欺骗性对齐的潜在内生目标有一大片，而且它们在训练期间全都会去优化基础目标。</p><p data-pid=\"6V7c6jUt\">上面只是打个比方，但我们还有别的理由预计欺骗性对齐很可能发生。下面我具体讲另外两条理由，说明另外两种对齐方式「很难」实现，因而可能性更低。</p><h2><b>为什么内化可能很难</b></h2><p data-pid=\"UYFGYjDU\">如果一个模型在复杂的训练分布上经过了高强度优化，以追求极佳表现，我们就能料到它会形成一套复杂的世界模型。GPT-3 就已经如此：为了在任意输入后准确预测下一个词，它必须对数百万种人类概念（金钱、盐瓶、《指环王》电影，凡你能想到的）建立起明确的表征。</p><p data-pid=\"LyUEajMl\">如果任务足够难，我们还可以进一步预期，这套世界模型里也会包含基础目标的模型。这倒不是出于什么险恶动机，单纯是因为多懂一点这个，在训练分布上的表现就能再提一点点。</p><p data-pid=\"far5bb5r\">如果在模型首次从一堆零散启发式规则转向明确优化目标的那一刻，上述情况恰好成立，那么要实现内化，就必须从头把整个基础目标模型再造一遍；而实现代理对齐或欺骗性对齐，只需要建一个指针，指向世界模型里本来就已现成的基础目标模型就行。把整套模型重造一遍，显然比装一个指针（通常只用一个数字就能表示）难得多，所以 SGD 不太可能走内化这条路。</p><p data-pid=\"D8RHRwZV\">再打个演化的比方（同样只是类比，在这里未必严丝合缝）：凭直觉也能想到，让演化把一套精细的「父母」模型直接写进 DNA，显然比借用我们世界模型里的现成表征来实现对父母的爱要难得多。</p><h2><b>为什么代理对齐可能很难</b></h2><p data-pid=\"PF99tnV8\">上一小节的论证并没有区分欺骗性对齐和代理对齐，因为这两者都不需要显式地把复杂目标重新表达一遍。</p><p data-pid=\"gyudLyJs\">原论文用来区分这两者的论点，落脚在<b>稳健性</b>上，逻辑如下：</p><ul><li data-pid=\"Fxrrt46z\">如果一个模型属于代理对齐，但那个指针指偏了，模型的表现就会下降。<br/><br/></li><li data-pid=\"QUl-oCry\">哪怕它的世界模型（灰色那团）后来进步到足以发现这个偏差，它也不会去修正指针，因为指针当前指着的正是它的内生目标。<br/><br/></li><li data-pid=\"Qsnkve17\">SGD 固然可以去更新这个指针，但这事并不容易调准。<br/><br/></li><li data-pid=\"g2CfiYqK\">相反，欺骗性对齐的模型一旦发现指针有误，就会立刻主动调整行为，因为这么做有利于它自己的真正目标。（毕竟它的策略就是「眼下先藏好真正目标，免得遭到修改，好等部署之后再去追求」。）</li></ul><p data-pid=\"Yd6ZZwj_\">注意，原论文里的论证并不止于此，这里只是挑了其中一部分。</p><h2><b>几点补充</b></h2><p data-pid=\"S9INikRi\">照我看，人们常常低估了内部对齐的这一点：就算你手里握着那条「唯一正确的终极效用函数」，以为只要编进 AI 就万事大吉，其实也解决不了对齐问题，甚至连意图对齐那部分都解决不了。它顶多只解决了外部对齐（前提是这个效用函数还能形式化写出来）。只要我们拿这条唯一正确的效用函数去跑 SGD，依然可能跑出一个心里打着别的算盘的内生优化器。</p><p data-pid=\"Bc5VclVt\">另一个有意思的点是，内化到底有多大可能发生（也就是模型会不会显式表征基础目标），并不光取决于目标本身复不复杂。比如，演化的目标「最大化广义遗传适应度」其实很简单，但它照样没得到显式表征，根本原因在于，想算清某个行为究竟会怎样影响这一目标，计算量实在太大了。因此，{内生优化器采纳某个目标的概率}至少同时取决于{目标本身的复杂度}，以及{评估行为对该目标影响的难度}。</p><hr/><p data-pid=\"HiaGrXd-\">[1] 实践中，人们往往会用不同的初始值把 SGD 跑上好几遍，再挑效果最好的结果。此外，SGD 最终输出的也可能是沿途所有模型的线性组合，而不只是最后一个模型。</p><p data-pid=\"SdpWfp14\">[2] 不过，现在也有不少研究在打造透明化工具，用来窥探模型内部。如果这类工具能做得非常出色，或许会派上大用场。在<a href=\"https://link.zhihu.com/?target=https%3A//www.lesswrong.com/posts/fRsjBseRuvRhMPPE5/an-overview-of-11-proposals-for-building-safe-advanced-ai\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">构建安全高级 AI 的十一种方案综述</a>中，有些方案就明确纳入了透明化工具。</p><p data-pid=\"UtQgSLjR\">[3] 如果 AGI 包含更多人工手写代码的部分，情况就会复杂些。比如，如果一个系统在逻辑上拆成了好几个独立组件，内部对齐可能只适用于其中一部分组件，不适用于另一部分。它甚至可能适用于生物系统的某些部分，例如可以参阅史蒂文·伯恩的<a href=\"https://link.zhihu.com/?target=https%3A//www.lesswrong.com/posts/DWFx2Cmsvd4uCKkZ4/inner-alignment-in-the-brain\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">《大脑中的内部对齐》</a>。</p><hr/><blockquote data-pid=\"rzM6C2MX\"><a href=\"https://link.zhihu.com/?target=http%3A//paratranz.cn/projects/3131\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">Thoughts Memo</a> 汉化组译制<br/>感谢主要译者 gemini-4-neon，校对 Jarrett Ye<br/>原文：<a href=\"https://link.zhihu.com/?target=https%3A//www.lesswrong.com/posts/AHhCrJ2KpTjsCSwbt/inner-alignment-explain-like-i-m-12-edition\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">Inner Alignment: Explain like I&#39;m 12 Edition — LessWrong</a><br/>作者：<a href=\"https://link.zhihu.com/?target=https%3A//www.lesswrong.com/users/sil-ver\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">​拉斐尔·哈斯</a><br/>2020 年 8 月 1 日<br/><a href=\"https://link.zhihu.com/?target=https%3A//alignmentforum.org/posts/AHhCrJ2KpTjsCSwbt/inner-alignment-explain-like-i-m-12-edition\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">​AI 对齐论坛</a><br/>审阅：Davidmanheim</blockquote>",
+  "content_need_truncated": false,
+  "force_login_when_click_read_more": false,
+  "admin_closed_comment": false,
+  "topics": [
+    {
+      "url": "https://api.zhihu.com/topics/29826469",
+      "type": "topic",
+      "id": "29826469",
+      "name": "AI对齐"
+    },
+    {
+      "url": "https://api.zhihu.com/topics/26737192",
+      "type": "topic",
+      "id": "26737192",
+      "name": "AI安全"
+    },
+    {
+      "url": "https://api.zhihu.com/topics/19570512",
+      "type": "topic",
+      "id": "19570512",
+      "name": "优化"
+    }
+  ],
+  "voteup_count": 38,
+  "voting": 0,
+  "heavy_up_status": "allow_heavy_up",
+  "column": {
+    "description": "",
+    "can_manage": false,
+    "intro": "<p>ASI 前夜，人类何去何从？</p>",
+    "is_following": false,
+    "url_token": "c_2085111823087547085",
+    "id": "c_2085111823087547085",
+    "articles_count": 55,
+    "accept_submission": true,
+    "title": "走向奇点",
+    "url": "https://api.zhihu.com/columns/c_2085111823087547085",
+    "comment_permission": "all",
+    "created": 1789909398,
+    "updated": 1789909408,
+    "image_url": "https://pica.zhimg.com/v2-61bb5d458e8ec2b2827ca1dfef22dc14_720w.jpg?source=172ae18b",
+    "author": {
+      "is_followed": false,
+      "avatar_url_template": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8.jpg?source=172ae18b",
+      "uid": "592323397158703104",
+      "user_type": "people",
+      "is_following": false,
+      "url_token": "L.M.Sherlock",
+      "id": "4c592f496dc33822b560b382907ff1d0",
+      "description": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本\n\n欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译两千多篇文章。",
+      "name": "Thoughts Memo",
+      "is_advertiser": false,
+      "headline": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本\n\n欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译两千多篇文章。",
+      "gender": -1,
+      "url": "https://api.zhihu.com/people/4c592f496dc33822b560b382907ff1d0",
+      "avatar_url": "https://pic1.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=172ae18b",
+      "is_org": false,
+      "type": "people",
+      "badge_v2": {
+        "title": "",
+        "merged_badges": [],
+        "detail_badges": [],
+        "icon": "",
+        "night_icon": ""
+      }
+    },
+    "followers": 145,
+    "type": "column",
+    "column_type": "normal"
+  },
+  "comment_count": 1,
+  "contributions": [
+    {
+      "id": 55135296,
+      "state": "accepted",
+      "type": "first_publish",
+      "column": {
+        "description": "",
+        "can_manage": false,
+        "intro": "<p>ASI 前夜，人类何去何从？</p>",
+        "is_following": false,
+        "url_token": "c_2085111823087547085",
+        "id": "c_2085111823087547085",
+        "articles_count": 55,
+        "accept_submission": true,
+        "title": "走向奇点",
+        "url": "https://api.zhihu.com/columns/c_2085111823087547085",
+        "comment_permission": "all",
+        "created": 1789909398,
+        "updated": 1789909408,
+        "image_url": "https://pica.zhimg.com/v2-61bb5d458e8ec2b2827ca1dfef22dc14_720w.jpg?source=172ae18b",
+        "author": {
+          "is_followed": false,
+          "avatar_url_template": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8.jpg?source=172ae18b",
+          "uid": "592323397158703104",
+          "user_type": "people",
+          "is_following": false,
+          "url_token": "L.M.Sherlock",
+          "id": "4c592f496dc33822b560b382907ff1d0",
+          "description": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本\n\n欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译两千多篇文章。",
+          "name": "Thoughts Memo",
+          "is_advertiser": false,
+          "headline": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本\n\n欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译两千多篇文章。",
+          "gender": -1,
+          "url": "https://api.zhihu.com/people/4c592f496dc33822b560b382907ff1d0",
+          "avatar_url": "https://pic1.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=172ae18b",
+          "is_org": false,
+          "type": "people",
+          "badge_v2": {
+            "title": "",
+            "merged_badges": [],
+            "detail_badges": [],
+            "icon": "",
+            "night_icon": ""
+          }
+        },
+        "followers": 145,
+        "type": "column",
+        "column_type": "normal"
+      }
+    }
+  ],
+  "is_title_image_full_screen": false,
+  "upvoted_followees": [],
+  "commercial_info": {
+    "is_commercial": false,
+    "plugin": {}
+  },
+  "suggest_edit": {
+    "status": false,
+    "reason": "",
+    "tip": "",
+    "url": "",
+    "title": ""
+  },
+  "reason": "",
+  "annotation_action": [],
+  "can_tip": false,
+  "can_open_tipjar": true,
+  "tipjarors_count": 0,
+  "is_labeled": false,
+  "has_publishing_draft": false,
+  "is_favorited": false,
+  "favlists_count": 69,
+  "is_normal": true,
+  "status": 0,
+  "activity_topping_info": {
+    "state": "untopped"
+  },
+  "share_text": "​内部对齐：十二岁小孩也能懂 - 来自知乎专栏「走向奇点」，作者: Jarrett Ye https://zhuanlan.zhihu.com/p/2116904484085444610 （想看更多？下载 @知乎 App：http://weibo.com/p/100404711598 ）",
+  "can_comment": {
+    "status": true,
+    "reason": ""
+  },
+  "linkbox": {
+    "url": "",
+    "category": "",
+    "pic": "",
+    "title": ""
+  },
+  "mcn_fp_show": -1,
+  "is_visible": true,
+  "is_liked": false,
+  "liked_count": 1,
+  "has_column": true,
+  "republishers": [
+    {
+      "is_followed": false,
+      "avatar_url_template": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8.jpg?source=172ae18b",
+      "uid": "592323397158703104",
+      "user_type": "people",
+      "is_following": false,
+      "url_token": "L.M.Sherlock",
+      "id": "4c592f496dc33822b560b382907ff1d0",
+      "description": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本\n\n欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译两千多篇文章。",
+      "name": "Thoughts Memo",
+      "is_advertiser": false,
+      "headline": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本\n\n欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译两千多篇文章。",
+      "gender": -1,
+      "url": "https://api.zhihu.com/people/4c592f496dc33822b560b382907ff1d0",
+      "avatar_url": "https://pic1.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=172ae18b",
+      "is_org": false,
+      "type": "people",
+      "badge_v2": {
+        "title": "",
+        "merged_badges": [],
+        "detail_badges": [],
+        "icon": "",
+        "night_icon": ""
+      }
+    }
+  ],
+  "is_new_link_card": true,
+  "emoji_reaction": {
+    "like_count": 1,
+    "like_has_set": false
+  },
+  "ab_param": {
+    "qa_hidden_voteup": "",
+    "rs_interest1": "",
+    "zp_zhi_style": ""
+  },
+  "attached_info": "kgIuCgkyODk2OTY1MDESEzIxMTY5MDQ0ODQwODU0NDQ2MTAYByIKSU1BR0VfVEVYVA==",
+  "share_guide": {
+    "has_positive_bubble": false,
+    "has_time_bubble": false,
+    "hit_share_guide_cluster": false
+  },
+  "settings": {
+    "table_of_contents": {
+      "enabled": true
+    }
+  },
+  "can_reference": false,
+  "reaction_instruction": {},
+  "reaction": {
+    "statistics": {
+      "up_vote_count": 38,
+      "down_vote_count": 0,
+      "like_count": 1,
+      "comment_count": 1,
+      "share_count": 0,
+      "play_count": 0,
+      "interest_play_count": 0,
+      "favorites": 69,
+      "pv_count": 0,
+      "bullet_count": 0,
+      "applaud_count": 0,
+      "question_follower_count": 0,
+      "question_answer_count": 0,
+      "plaincontent_vote_up_count": 0,
+      "plaincontent_like_count": 0,
+      "img_like_count": {
+        "v2-0bface0740d396306df94485f4148240": 0,
+        "v2-1988cbaf13f5a5a93817004a70b40984": 0,
+        "v2-1fa60860647a552267af697477108756": 0,
+        "v2-2dd2c7f57850d7a832d2988b94ad1b5c": 0,
+        "v2-301f0d3a5d4e899ae2e5be4ee985b020": 0,
+        "v2-5c89141a8fd6385078f046699f512605": 0,
+        "v2-70d1a02d849f18b2da313ccdb7613a85": 0,
+        "v2-8a037729da065ebc2d79c906a4be697e": 0,
+        "v2-afcab7e49ec4c7c298c761a7084c2555": 0,
+        "v2-b06c50674a439ae7f70c6ceec77442a0": 0,
+        "v2-b248fd4dc8bb946a789a8f8359efebf6": 0,
+        "v2-b85164048c47aa5c135c4def155d5b93": 0,
+        "v2-bf4cf1cb52fd12982ced6cf2fe753dd9": 0,
+        "v2-e795dfd8b34233e172b1fb624349b86d": 0,
+        "v2-f693c824b2d4addcc7c5e13db6777790": 0,
+        "v2-fb5b158c44c6f61b29dfb30bd0e292e7": 0
+      },
+      "subscribe_count": 0,
+      "republishers": []
+    },
+    "relation": {
+      "is_author": true,
+      "vote": "Neutral",
+      "liked": false,
+      "img_liked": {
+        "v2-0bface0740d396306df94485f4148240": false,
+        "v2-1988cbaf13f5a5a93817004a70b40984": false,
+        "v2-1fa60860647a552267af697477108756": false,
+        "v2-2dd2c7f57850d7a832d2988b94ad1b5c": false,
+        "v2-301f0d3a5d4e899ae2e5be4ee985b020": false,
+        "v2-5c89141a8fd6385078f046699f512605": false,
+        "v2-70d1a02d849f18b2da313ccdb7613a85": false,
+        "v2-8a037729da065ebc2d79c906a4be697e": false,
+        "v2-afcab7e49ec4c7c298c761a7084c2555": false,
+        "v2-b06c50674a439ae7f70c6ceec77442a0": false,
+        "v2-b248fd4dc8bb946a789a8f8359efebf6": false,
+        "v2-b85164048c47aa5c135c4def155d5b93": false,
+        "v2-bf4cf1cb52fd12982ced6cf2fe753dd9": false,
+        "v2-e795dfd8b34233e172b1fb624349b86d": false,
+        "v2-f693c824b2d4addcc7c5e13db6777790": false,
+        "v2-fb5b158c44c6f61b29dfb30bd0e292e7": false
+      },
+      "faved": false,
+      "following": false,
+      "subcribed": false,
+      "is_navigator_vote": false,
+      "current_user_is_navigator": false,
+      "vote_next_step": ""
+    },
+    "image_reactions": {
+      "v2-0bface0740d396306df94485f4148240": {
+        "like_count": 0,
+        "is_liked": false
+      },
+      "v2-1988cbaf13f5a5a93817004a70b40984": {
+        "like_count": 0,
+        "is_liked": false
+      },
+      "v2-1fa60860647a552267af697477108756": {
+        "like_count": 0,
+        "is_liked": false
+      },
+      "v2-2dd2c7f57850d7a832d2988b94ad1b5c": {
+        "like_count": 0,
+        "is_liked": false
+      },
+      "v2-301f0d3a5d4e899ae2e5be4ee985b020": {
+        "like_count": 0,
+        "is_liked": false
+      },
+      "v2-5c89141a8fd6385078f046699f512605": {
+        "like_count": 0,
+        "is_liked": false
+      },
+      "v2-70d1a02d849f18b2da313ccdb7613a85": {
+        "like_count": 0,
+        "is_liked": false
+      },
+      "v2-8a037729da065ebc2d79c906a4be697e": {
+        "like_count": 0,
+        "is_liked": false
+      },
+      "v2-afcab7e49ec4c7c298c761a7084c2555": {
+        "like_count": 0,
+        "is_liked": false
+      },
+      "v2-b06c50674a439ae7f70c6ceec77442a0": {
+        "like_count": 0,
+        "is_liked": false
+      },
+      "v2-b248fd4dc8bb946a789a8f8359efebf6": {
+        "like_count": 0,
+        "is_liked": false
+      },
+      "v2-b85164048c47aa5c135c4def155d5b93": {
+        "like_count": 0,
+        "is_liked": false
+      },
+      "v2-bf4cf1cb52fd12982ced6cf2fe753dd9": {
+        "like_count": 0,
+        "is_liked": false
+      },
+      "v2-e795dfd8b34233e172b1fb624349b86d": {
+        "like_count": 0,
+        "is_liked": false
+      },
+      "v2-f693c824b2d4addcc7c5e13db6777790": {
+        "like_count": 0,
+        "is_liked": false
+      },
+      "v2-fb5b158c44c6f61b29dfb30bd0e292e7": {
+        "like_count": 0,
+        "is_liked": false
+      }
+    },
+    "share_count_string": ""
+  },
+  "interaction_bar_plugins": [
+    {
+      "type": "comment",
+      "comment": {
+        "enable": true,
+        "placeholder": "发条带图评论"
+      }
+    }
+  ],
+  "bar_plugins_flip_time": 3000,
+  "podcast_audio_enter": {
+    "text": "1 人听过",
+    "text_color": "MapBrand",
+    "text_size": 13,
+    "action_url": "zhihu://podcast/audio_player/108671007074?contentId=2116904484085444610&contentType=article"
+  },
+  "endorsements": [
+    {
+      "elements": [
+        {
+          "type": "IMAGE",
+          "image_key": "zhicon_icon_24_column_fill",
+          "image_color": {
+            "alpha": 1,
+            "group": "GBL01A"
+          },
+          "width": 16,
+          "height": 16
+        },
+        {
+          "type": "TEXT",
+          "content": "收录于 · 走向奇点",
+          "font_size": 13,
+          "font_color": {
+            "alpha": 1,
+            "group": "GBL01A"
+          },
+          "is_bold": false,
+          "max_line": 1
+        },
+        {
+          "type": "IMAGE",
+          "image_key": "zhicon_icon_16_arrow_right",
+          "image_color": {
+            "alpha": 1,
+            "group": "GBL01A"
+          },
+          "width": 12,
+          "height": 12
+        }
+      ],
+      "sub_elements": [],
+      "sub_elements_type": "DESCRIPTION",
+      "background_color": {
+        "alpha": 0.08,
+        "group": "GBL01A"
+      },
+      "action_url": "https://www.zhihu.com/column/c_2085111823087547085",
+      "za": {
+        "block_text": "Column",
+        "type": "text",
+        "text": "收录于 · 走向奇点"
+      }
+    }
+  ],
+  "allow_segment_interaction": 1,
+  "is_navigator": false,
+  "navigator_vote": false,
+  "vote_next_step": "vote"
+}

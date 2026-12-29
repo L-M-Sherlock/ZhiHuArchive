@@ -1,0 +1,357 @@
+{
+  "id": "2120899090972201999",
+  "title": "作家为什么还在低估大语言模型？",
+  "type": "article",
+  "article_type": "normal",
+  "excerpt_title": "",
+  "url": "https://api.zhihu.com/articles/2120899090972201999",
+  "image_url": "https://pica.zhimg.com/v2-22edb4f84addaac0be9e64e628692232_720w.jpg?source=172ae18b",
+  "title_image": "https://picx.zhimg.com/v2-22edb4f84addaac0be9e64e628692232_720w.jpg?source=172ae18b",
+  "excerpt": "……从 <a href=\"https://link.zhihu.com/?target=https%3A//arxiv.org/abs/2005.14165%23openai\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">GPT-3</a>.5 到 <a href=\"https://link.zhihu.com/?target=https%3A//openai.com/blog/chatgpt/\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">ChatGPT</a>，再到 <a href=\"https://link.zhihu.com/?target=https%3A//openai.com/index/gpt-4-research/\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">GPT-4</a>，人们对它们常有误判，<a href=\"https://link.zhihu.com/?target=https%3A//www.nytimes.com/interactive/2023/11/12/magazine/andrew-wylie-interview.html\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">这又是一个例子</a>：RLHF 训练既引发<a href=\"https://link.zhihu.com/?target=https%3A//gwern.net/doc/reinforcement-learning/preference-learning/mode-collapse/index\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">模式坍缩</a>，又包含出于商业和公关考量的刻意调教，存心把模型弄得枯燥无聊、毫无创意；可人们却把这种表现误当成某种有效标尺，以为真能拿来衡量大语言模型的虚…",
+  "created": 1798442672,
+  "updated": 1798442672,
+  "author": {
+    "is_followed": false,
+    "avatar_url_template": "https://picx.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6.jpg?source=172ae18b",
+    "uid": "1521893281407864832",
+    "user_type": "people",
+    "is_following": false,
+    "url_token": "JarrettYe",
+    "id": "3c9990a12cdbcd92e20b1387b160f0a3",
+    "description": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。\n\n本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+    "name": "Jarrett Ye",
+    "is_advertiser": false,
+    "headline": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。\n\n本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+    "gender": 1,
+    "url": "https://api.zhihu.com/people/3c9990a12cdbcd92e20b1387b160f0a3",
+    "avatar_url": "https://picx.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6_l.jpg?source=172ae18b",
+    "is_org": false,
+    "type": "people",
+    "badge": [],
+    "badge_v2": {
+      "title": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。\n\n本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+      "merged_badges": [],
+      "detail_badges": [],
+      "icon": "",
+      "night_icon": ""
+    },
+    "exposed_medal": {
+      "medal_id": "1463836052717301760",
+      "medal_name": "知「势」之星",
+      "avatar_url": "https://picx.zhimg.com/v2-e66f695db706a1c8c79b8097c1565da2_r.png?source=172ae18b",
+      "mini_avatar_url": "https://picx.zhimg.com/v2-e66f695db706a1c8c79b8097c1565da2_l.png?source=172ae18b",
+      "description": "「知势榜」上榜答主即可获得",
+      "medal_avatar_frame": ""
+    }
+  },
+  "comment_permission": "all",
+  "copyright_permission": "need_review",
+  "state": "published",
+  "ip_info": "广东",
+  "image_width": 738,
+  "image_height": 414,
+  "content": "<p data-pid=\"Xsd2sg_9\">……从 <a href=\"https://link.zhihu.com/?target=https%3A//arxiv.org/abs/2005.14165%23openai\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">GPT-3</a>.5 到 <a href=\"https://link.zhihu.com/?target=https%3A//openai.com/blog/chatgpt/\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">ChatGPT</a>，再到 <a href=\"https://link.zhihu.com/?target=https%3A//openai.com/index/gpt-4-research/\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">GPT-4</a>，人们对它们常有误判，<a href=\"https://link.zhihu.com/?target=https%3A//www.nytimes.com/interactive/2023/11/12/magazine/andrew-wylie-interview.html\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">这又是一个例子</a>：RLHF 训练既引发<a href=\"https://link.zhihu.com/?target=https%3A//gwern.net/doc/reinforcement-learning/preference-learning/mode-collapse/index\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">模式坍缩</a>，又包含出于商业和公关考量的刻意调教，存心把模型弄得枯燥无聊、毫无创意；可人们却把这种表现误当成某种有效标尺，以为真能拿来衡量大语言模型的虚构与非虚构创意写作能力。</p><p data-pid=\"je9YI-p0\">聊天机器人写出来的文字确实糟糕透顶：哪怕是「不错」的成品，行文也总是不停来回弹跳，一句接一句短促出拳，把人打得晕头转向。写作节拍器咔哒咔哒走个不停，那种轻快又抖机灵的腔调、没完没了的对比，让人一刻也不得喘息。先立论，再否定，插个破折号，整段话亮明观点，偏要拿一句反衬收尾……就算没用「不是 X，而是 Y」，也没用更露骨的<a href=\"https://link.zhihu.com/?target=https%3A//en.wikipedia.org/wiki/tricolons\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">三段排比</a>，读到最后照样让人精疲力竭。</p><p data-pid=\"FEDJfbSR\">实际上，这类测试顶多只能测出模型水平的下限；<a href=\"https://link.zhihu.com/?target=https%3A//gwern.net/gpt-3%23prompts-as-programming\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">还是那句老话</a>：「采样能证明有某种知识，却证明不了没有。」模型经过大量训练，目的就是让它尽可能含糊敷衍、枯燥乏味，看来甚至还加了专门的系统指令，不准它模仿在世作家（比如拉什迪或马尔凯塞）。经过这一番限制，要是最终结果最差也不过「无聊又俗套」，那就说明底层模型其实强得多，而且未来的模型还会比这强得多。</p><p data-pid=\"Fu64AAyt\">他们是错了，但这完全可以理解。说真的，这听起来确实荒唐。谁能想到会这样？OpenAI 干嘛要故意这么做？正常人都会料到，模型肯定要受各种审查，比如不让它生成色情文字或冰毒合成教程；可谁能想到，它的创造力竟也被故意废掉，连「写一首不押韵的诗」这类事都办不到，或者十分吃力？在编程等许多其他领域，GPT-4 早就把 2020 年 6 月的 GPT-3 远远甩在身后了；可为什么我 2020 年 6 月生成的那些「远古」 <a href=\"https://link.zhihu.com/?target=https%3A//gwern.net/gpt-3\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">GPT-3 小说样本</a>，现在读起来依然这么出彩？为什么<a href=\"https://link.zhihu.com/?target=https%3A//www.lesswrong.com/posts/tbJdxJMAiehewGpq2/impressions-from-base-gpt-4\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">基座版 GPT-4</a> 又这么不一样？</p><p data-pid=\"BrVSTG2V\">这些事实相当出人意料，网上显眼的地方也没人解释。你要是常看我的网站，或者在推特上关注对了那些顶着动漫头像的匿名账号，或许会知道；可一位上了年纪的文学经纪人，上哪儿知道去？ChatGPT 的官方文档绝不会告诉你这些，更可笑的是，连「专家」也搞不明白。看看那些接连发表的计算机诗歌论文吧：研究者发现 ChatGPT 除了押韵诗什么都不肯写（比如研究<a href=\"https://link.zhihu.com/?target=https%3A//arxiv.org/abs/2305.11064\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">惠特曼</a>的那篇），于是百思不得其解，断定大语言模型不知怎的天生就写不了诗，因为深度学习已经撞墙了。其实真正的原因，很可能是 <a href=\"https://link.zhihu.com/?target=https%3A//gwern.net/gpt-3%23bpes\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">BPE</a> 分词与 RLHF 或评审员偏见共同作用的结果。</p><p data-pid=\"gzZYQ7qA\">这让我不禁琢磨，作家们是不是低估了大语言模型，这里面是不是早就积压了不少尚未释放的潜能。眼下，大多数官司和怒火，背后的理由似乎都还比较次要：不爽自己的作品进了训练语料，觉得或许能从 AI 公司身上榨出点租金，或者烦透了靠大语言模型炮制的低端 SEO 网络垃圾。在译者、插画师或色情从业者身上，你能闻到一股怕被彻底取代、深入骨髓的恐惧气息；可在作家这边，普遍还闻不到。神经机器翻译模型和图像生成模型其实并没有类似 RLHF 或指令微调的训练，部分原因或许就在这里：不妨这么说，基座版 GPT-4 及其后续模型也许真能把作家也「Stable Diffusion」一番，但它们永远不会走到这一步，因为它们始终要经过 RLHF 训练。</p><p data-pid=\"oXwfXV1t\">所以我不禁在想：大语言模型的创意写作能力，会不会先积压起一大截潜能？等到某个临界点，一款新的自由开源纯基座模型问世，说不定还配上某种新采样策略（想要提升创意写作水平，<a href=\"https://link.zhihu.com/?target=https%3A//gwern.net/doc/reinforcement-learning/exploration/2011-lehman.pdf\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">新奇性搜索</a>显然仍是最值得探索的方向），高端写作会不会一夜之间就迎来自己的「Stable Diffusion 时刻」？</p><hr/><blockquote data-pid=\"rzM6C2MX\"><a href=\"https://link.zhihu.com/?target=http%3A//paratranz.cn/projects/3131\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">Thoughts Memo</a> 汉化组译制<br/>感谢主要译者 gemini-4-neon，校对 Jarrett Ye<br/>原文：<a href=\"https://link.zhihu.com/?target=https%3A//gwern.net/blog/2023/mode-collapse\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">“Why Do Writers Still Underestimate LLMs?”, by Gwern · Gwern.net</a><br/>发布于 2023 年 11 月 12 日<br/>更新于 2024 年 7 月 10 日</blockquote>",
+  "content_need_truncated": false,
+  "force_login_when_click_read_more": false,
+  "admin_closed_comment": false,
+  "topics": [
+    {
+      "url": "https://api.zhihu.com/topics/19554741",
+      "type": "topic",
+      "id": "19554741",
+      "name": "作家"
+    },
+    {
+      "url": "https://api.zhihu.com/topics/27267395",
+      "type": "topic",
+      "id": "27267395",
+      "name": "大语言模型"
+    },
+    {
+      "url": "https://api.zhihu.com/topics/19552516",
+      "type": "topic",
+      "id": "19552516",
+      "name": "写作"
+    }
+  ],
+  "voteup_count": 18,
+  "voting": 0,
+  "heavy_up_status": "allow_heavy_up",
+  "column": {
+    "description": "",
+    "can_manage": true,
+    "intro": "<p>一个以其对各种复杂主题进行深入、数据驱动且常带有实验性质的长篇分析而著称的在线知识库。</p>",
+    "is_following": false,
+    "url_token": "c_1852018338747789312",
+    "id": "c_1852018338747789312",
+    "articles_count": 58,
+    "accept_submission": true,
+    "title": "Gwern Branwen",
+    "url": "https://api.zhihu.com/columns/c_1852018338747789312",
+    "comment_permission": "all",
+    "created": 1734335580,
+    "updated": 1748398995,
+    "image_url": "https://picx.zhimg.com/v2-4b910985349d5659b0bf280706fc6fa6_720w.jpg?source=172ae18b",
+    "author": {
+      "is_followed": false,
+      "avatar_url_template": "https://picx.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6.jpg?source=172ae18b",
+      "uid": "1521893281407864832",
+      "user_type": "people",
+      "is_following": false,
+      "url_token": "JarrettYe",
+      "id": "3c9990a12cdbcd92e20b1387b160f0a3",
+      "description": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。\n\n本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+      "name": "Jarrett Ye",
+      "is_advertiser": false,
+      "headline": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。\n\n本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+      "gender": 1,
+      "url": "https://api.zhihu.com/people/3c9990a12cdbcd92e20b1387b160f0a3",
+      "avatar_url": "https://picx.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6_l.jpg?source=172ae18b",
+      "is_org": false,
+      "type": "people",
+      "badge_v2": {
+        "title": "",
+        "merged_badges": [],
+        "detail_badges": [],
+        "icon": "",
+        "night_icon": ""
+      }
+    },
+    "followers": 128,
+    "type": "column",
+    "column_type": "normal"
+  },
+  "comment_count": 0,
+  "contributions": [
+    {
+      "id": 55185996,
+      "state": "accepted",
+      "type": "first_publish",
+      "column": {
+        "description": "",
+        "can_manage": true,
+        "intro": "<p>一个以其对各种复杂主题进行深入、数据驱动且常带有实验性质的长篇分析而著称的在线知识库。</p>",
+        "is_following": false,
+        "url_token": "c_1852018338747789312",
+        "id": "c_1852018338747789312",
+        "articles_count": 58,
+        "accept_submission": true,
+        "title": "Gwern Branwen",
+        "url": "https://api.zhihu.com/columns/c_1852018338747789312",
+        "comment_permission": "all",
+        "created": 1734335580,
+        "updated": 1748398995,
+        "image_url": "https://picx.zhimg.com/v2-4b910985349d5659b0bf280706fc6fa6_720w.jpg?source=172ae18b",
+        "author": {
+          "is_followed": false,
+          "avatar_url_template": "https://picx.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6.jpg?source=172ae18b",
+          "uid": "1521893281407864832",
+          "user_type": "people",
+          "is_following": false,
+          "url_token": "JarrettYe",
+          "id": "3c9990a12cdbcd92e20b1387b160f0a3",
+          "description": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。\n\n本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+          "name": "Jarrett Ye",
+          "is_advertiser": false,
+          "headline": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。\n\n本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+          "gender": 1,
+          "url": "https://api.zhihu.com/people/3c9990a12cdbcd92e20b1387b160f0a3",
+          "avatar_url": "https://picx.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6_l.jpg?source=172ae18b",
+          "is_org": false,
+          "type": "people",
+          "badge_v2": {
+            "title": "",
+            "merged_badges": [],
+            "detail_badges": [],
+            "icon": "",
+            "night_icon": ""
+          }
+        },
+        "followers": 128,
+        "type": "column",
+        "column_type": "normal"
+      }
+    }
+  ],
+  "is_title_image_full_screen": false,
+  "upvoted_followees": [],
+  "commercial_info": {
+    "is_commercial": false,
+    "plugin": {}
+  },
+  "suggest_edit": {
+    "status": false,
+    "reason": "",
+    "tip": "",
+    "url": "",
+    "title": ""
+  },
+  "reason": "",
+  "annotation_action": [],
+  "can_tip": false,
+  "can_open_tipjar": true,
+  "tipjarors_count": 0,
+  "is_labeled": false,
+  "has_publishing_draft": false,
+  "is_favorited": false,
+  "favlists_count": 9,
+  "is_normal": true,
+  "status": 0,
+  "activity_topping_info": {
+    "state": "untopped"
+  },
+  "share_text": "作家为什么还在低估大语言模型？ - 来自知乎专栏「Gwern Branwen」，作者: Jarrett Ye https://zhuanlan.zhihu.com/p/2120899090972201999 （想看更多？下载 @知乎 App：http://weibo.com/p/100404711598 ）",
+  "can_comment": {
+    "status": true,
+    "reason": ""
+  },
+  "linkbox": {
+    "url": "",
+    "category": "",
+    "pic": "",
+    "title": ""
+  },
+  "mcn_fp_show": -1,
+  "is_visible": true,
+  "is_liked": false,
+  "liked_count": 2,
+  "has_column": true,
+  "republishers": [],
+  "is_new_link_card": true,
+  "emoji_reaction": {
+    "like_count": 2,
+    "like_has_set": false
+  },
+  "ab_param": {
+    "qa_hidden_voteup": "",
+    "rs_interest1": "",
+    "zp_zhi_style": ""
+  },
+  "attached_info": "kgIuCgkyOTAzNjIxMDcSEzIxMjA4OTkwOTA5NzIyMDE5OTkYByIKSU1BR0VfVEVYVA==",
+  "share_guide": {
+    "has_positive_bubble": false,
+    "has_time_bubble": false,
+    "hit_share_guide_cluster": false
+  },
+  "settings": {
+    "table_of_contents": {
+      "enabled": false
+    }
+  },
+  "can_reference": false,
+  "reaction_instruction": {},
+  "reaction": {
+    "statistics": {
+      "up_vote_count": 18,
+      "down_vote_count": 0,
+      "like_count": 2,
+      "comment_count": 0,
+      "share_count": 0,
+      "play_count": 0,
+      "interest_play_count": 0,
+      "favorites": 9,
+      "pv_count": 0,
+      "bullet_count": 0,
+      "applaud_count": 0,
+      "question_follower_count": 0,
+      "question_answer_count": 0,
+      "plaincontent_vote_up_count": 0,
+      "plaincontent_like_count": 0,
+      "img_like_count": {
+        "v2-22edb4f84addaac0be9e64e628692232": 0
+      },
+      "subscribe_count": 0,
+      "republishers": []
+    },
+    "relation": {
+      "is_author": true,
+      "vote": "Neutral",
+      "liked": false,
+      "img_liked": {
+        "v2-22edb4f84addaac0be9e64e628692232": false
+      },
+      "faved": false,
+      "following": false,
+      "subcribed": false,
+      "is_navigator_vote": false,
+      "current_user_is_navigator": false,
+      "vote_next_step": ""
+    },
+    "image_reactions": {
+      "v2-22edb4f84addaac0be9e64e628692232": {
+        "like_count": 0,
+        "is_liked": false
+      }
+    },
+    "share_count_string": ""
+  },
+  "interaction_bar_plugins": [
+    {
+      "type": "comment",
+      "comment": {
+        "enable": true,
+        "placeholder": "发条带图评论"
+      }
+    }
+  ],
+  "bar_plugins_flip_time": 3000,
+  "podcast_audio_enter": {
+    "text": "听内容",
+    "text_color": "MapBrand",
+    "text_size": 13,
+    "action_url": "zhihu://podcast/audio_player/110091553773?contentId=2120899090972201999&contentType=article"
+  },
+  "endorsements": [
+    {
+      "elements": [
+        {
+          "type": "IMAGE",
+          "image_key": "zhicon_icon_24_column_fill",
+          "image_color": {
+            "alpha": 1,
+            "group": "GBL01A"
+          },
+          "width": 16,
+          "height": 16
+        },
+        {
+          "type": "TEXT",
+          "content": "收录于 · Gwern Branwen",
+          "font_size": 13,
+          "font_color": {
+            "alpha": 1,
+            "group": "GBL01A"
+          },
+          "is_bold": false,
+          "max_line": 1
+        },
+        {
+          "type": "IMAGE",
+          "image_key": "zhicon_icon_16_arrow_right",
+          "image_color": {
+            "alpha": 1,
+            "group": "GBL01A"
+          },
+          "width": 12,
+          "height": 12
+        }
+      ],
+      "sub_elements": [],
+      "sub_elements_type": "DESCRIPTION",
+      "background_color": {
+        "alpha": 0.08,
+        "group": "GBL01A"
+      },
+      "action_url": "https://www.zhihu.com/column/c_1852018338747789312",
+      "za": {
+        "block_text": "Column",
+        "type": "text",
+        "text": "收录于 · Gwern Branwen"
+      }
+    }
+  ],
+  "allow_segment_interaction": 1,
+  "is_navigator": false,
+  "navigator_vote": false,
+  "vote_next_step": "vote"
+}

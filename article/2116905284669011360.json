@@ -1,0 +1,389 @@
+{
+  "id": "2116905284669011360",
+  "title": "模型并不会「拿到奖励」",
+  "type": "article",
+  "article_type": "normal",
+  "excerpt_title": "",
+  "url": "https://api.zhihu.com/articles/2116905284669011360",
+  "image_url": "https://picx.zhimg.com/v2-985965e58c7e0ea508ef7f61253ac33e_720w.jpg?source=172ae18b",
+  "title_image": "https://pic1.zhimg.com/v2-985965e58c7e0ea508ef7f61253ac33e_720w.jpg?source=172ae18b",
+  "excerpt": "<img src=\"https://pic3.zhimg.com/v2-e1150e8591039fe1427a19dd083f43a6_200x112.jpg\" data-caption=\"\" data-size=\"normal\" data-rawwidth=\"1004\" data-rawheight=\"1006\" data-watermark=\"original\" data-original-src=\"v2-e1150e8591039fe1427a19dd083f43a6\" data-watermark-src=\"v2-21ae204deac7af947acf80865dfdae20\" data-private-watermark-src=\"\" class=\"origin_image inline-img zh-lightbox-thumb\" data-original=\"https://pic3.zhimg.com/v2-e1150e8591039fe1427a19dd083f43a6_r.jpg\"/>（本文在内容上与<a href=\"https://link.zhihu.com/?target=https%3A//www.lesswrong.com/posts/pdaGN6pQyQarFHXF4/reward-is-not-the-optimization-target\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">《奖励不是优化目标》</a>一文多有重合。我基本上是用自己觉得更清晰的说法重写了那篇文章的一部分，重点突出我认为最核心的洞见。）思考模型欺骗和 RLHF 训练时，人们常想到下面这个简化的威胁模型： 模型采取某些行动。如果人类认可这些行动…",
+  "created": 1797932429,
+  "updated": 1797932429,
+  "author": {
+    "is_followed": false,
+    "avatar_url_template": "https://picx.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6.jpg?source=172ae18b",
+    "uid": "1521893281407864832",
+    "user_type": "people",
+    "is_following": false,
+    "url_token": "JarrettYe",
+    "id": "3c9990a12cdbcd92e20b1387b160f0a3",
+    "description": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。\n\n本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+    "name": "Jarrett Ye",
+    "is_advertiser": false,
+    "headline": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。\n\n本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+    "gender": 1,
+    "url": "https://api.zhihu.com/people/3c9990a12cdbcd92e20b1387b160f0a3",
+    "avatar_url": "https://picx.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6_l.jpg?source=172ae18b",
+    "is_org": false,
+    "type": "people",
+    "badge": [],
+    "badge_v2": {
+      "title": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。\n\n本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+      "merged_badges": [],
+      "detail_badges": [],
+      "icon": "",
+      "night_icon": ""
+    },
+    "exposed_medal": {
+      "medal_id": "1463836052717301760",
+      "medal_name": "知「势」之星",
+      "avatar_url": "https://picx.zhimg.com/v2-e66f695db706a1c8c79b8097c1565da2_r.png?source=172ae18b",
+      "mini_avatar_url": "https://picx.zhimg.com/v2-e66f695db706a1c8c79b8097c1565da2_l.png?source=172ae18b",
+      "description": "「知势榜」上榜答主即可获得",
+      "medal_avatar_frame": ""
+    }
+  },
+  "comment_permission": "all",
+  "copyright_permission": "need_review",
+  "state": "published",
+  "ip_info": "吉林",
+  "image_width": 2752,
+  "image_height": 1728,
+  "content": "<blockquote data-pid=\"AddFcLP7\">（本文在内容上与<a href=\"https://link.zhihu.com/?target=https%3A//www.lesswrong.com/posts/pdaGN6pQyQarFHXF4/reward-is-not-the-optimization-target\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">《奖励不是优化目标》</a>一文多有重合。我基本上是用自己觉得更清晰的说法重写了那篇文章的一部分，重点突出我认为最核心的洞见。）</blockquote><p data-pid=\"5xtFEcWg\">思考模型欺骗和 RLHF 训练时，人们常想到下面这个简化的威胁模型：</p><ul><li data-pid=\"A0w96Bin\">模型采取某些行动。</li><li data-pid=\"AzF3K9L0\">如果人类认可这些行动，就给模型一些奖励。</li><li data-pid=\"N6caETM7\">人类可能受骗：有些情况如果他们了解得更多本不会给奖励，骗一骗他们就给了。</li><li data-pid=\"BAMz30Pw\">模型会钻这个空子，好拿到更多奖励。</li><li data-pid=\"471jr08w\">因此，模型就会变得善于欺骗。</li></ul><p data-pid=\"14UCKll-\">继续往下读之前，建议你先认真琢磨一下上面这几条。你觉得说得通吗？里面有没有藏着什么隐含假设？有没有漏掉什么步骤？你能把它改写得更符合实际机制吗？</p><p data-pid=\"vI7YX789\">我觉得，人们拿上面这套威胁模型来说事，要么只是用它简指别的机制，要么根本没搞懂强化学习是怎么运转的。大多数对齐研究者属于第一种，可我以前属于第二种。</p><p data-pid=\"VUkIsTRi\">我之前漏掉了一点很关键的认识，没搞清强化学习这套流程在实际中到底是怎么实现的。就是因为没懂这点，我过去想问题糊里糊涂，措辞也常常不严谨。我看到不少人犯着一模一样的错，所以想写篇文章，劝大家把用词说得更准确些。</p><h2><b>标准强化学习是怎么运转的</b></h2><p data-pid=\"5212dn_N\">如果我要向父母解释强化学习（RL），大概会这么说：</p><ul><li data-pid=\"Qg2VRC6n\">你想训练小狗坐下。</li><li data-pid=\"5sVDHrTC\">你喊一声「坐下」，小狗坐下了，你就给它一块饼干。</li><li data-pid=\"Djn5Qf-C\">小狗喜欢吃饼干，久而久之就会明白，听口令坐下能换来更多饼干。</li><li data-pid=\"Drqc8YTK\">靠饼干，你就激励出了自己想要的行为。</li><li data-pid=\"vaiy-Q_k\">我们对电脑干的也是同一回事：电脑做了我们喜欢的事，我们就给它「奖励」。久而久之，为了拿到更多奖励，电脑就会多做我们喜欢的事。</li></ul><p data-pid=\"RI-QdcMx\">你赞同这个说法吗？这个类比有没有什么毛病？</p><p data-pid=\"8O7wUgEZ\"><b>我认为，标准强化学习其实根本不是这么回事。</b></p><p data-pid=\"MjrsJMXJ\">上面那种说法，把模型当成了「想要」奖励的东西，把奖励当成了模型做出某些行为后「收到」的东西。而实际发生的过程是这样的：</p><ul><li data-pid=\"q9US8SeY\">模型采取一连串行动（我们会在好几个「回合」里把这些行动收集起来）。</li><li data-pid=\"eXdHIOco\">等把这些回合全收集完，我们才用奖励函数评判每个回合里的行动有多好。</li><li data-pid=\"LY-LkcsN\">接着，我们用梯度下降去修改模型参数，好让下次再收集回合时，好行动出现的概率更高，坏行动出现的概率更低。</li></ul><p data-pid=\"-OQCQkXj\">关键的洞见在于：模型自己从来没有「拿到」过奖励。奖励是完全独立于模型和环境之外使用的东西。</p><p data-pid=\"v7WD_4A9\">为了把这点说透，我们别站在整个训练循环的外部来看，改从模型自身的视角来看上面这个过程。为了方便演示，姑且假设模型是个有意识、思维连贯的实体。在它眼里，整个过程大概是这样的：</p><ul><li data-pid=\"l7wo-0pG\">在某个环境里醒来，脑子里一片空白，没有任何记忆。</li><li data-pid=\"W1QAaAZn\">做出一连串行动。</li><li data-pid=\"fFDIAUQh\">突然失去意识。</li><li data-pid=\"aIJ-CqmR\">又在某个环境里醒来，依然没有任何记忆。</li><li data-pid=\"R8RzQLoU\">做出一连串行动。</li><li data-pid=\"pnRAR72F\">就这样循环往复……</li></ul><p data-pid=\"JacQhi6D\">模型从来没有「见过」奖励。每回它在环境里醒来，它的认知都已经悄悄改了一点，比上一次更容易做出某些行动。</p><p data-pid=\"oEJl1l92\"><b>奖励是我们用来筛选参数的机制，而不是「发给」模型的东西。</b></p><p data-pid=\"VI9LBKMt\">如果要（有点残忍地）接回刚才训狗的比方，强化学习其实更像是让 100 条狗坐下，把乖乖坐下的留下来繁育，把没坐下的全杀掉。时间一长，你就能得到一条听口令就会坐下的狗。<b>从头到尾，没有哪条狗拿到过一块饼干。</b></p><p data-pid=\"WGUjqVIb\">我觉得最清楚的表述是：看待强化学习，应当用「选择」的视角，而绝不是「激励」的视角。</p><h2><b>这为什么重要？</b></h2><p data-pid=\"-GjP9-qN\">换上「选择视角」后，我对对齐的不少直觉都变了。</p><p data-pid=\"TMdPIKPq\"><b>目标导向</b></p><p data-pid=\"VET7X9es\">它改变了我对目标导向系统的看法。以前我下意识地以为，模型默认就是高度目标导向的，会想尽一切办法去拿更多奖励。</p><p data-pid=\"E8TYq9ae\">现在就清楚多了：模型会不会有目标导向，根本不是铁板钉钉的事，而是训练过程有可能诱发出来的结果。如果一个模型对某个目标确实呈现出目标导向，那是因为训练过程把这种目标导向的认知筛选了出来。更进一步说，显然无论它学出什么目标，都绝不会是「拿到更多奖励」，而一定是别的东西。毕竟模型连奖励长什么样都没见过！</p><p data-pid=\"-ySXWbMS\"><b>CoinRun</b></p><p data-pid=\"DXk9h_lt\"><a href=\"https://link.zhihu.com/?target=https%3A//arxiv.org/pdf/2105.14111.pdf\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">朗戈斯科等人</a>在 <a href=\"https://link.zhihu.com/?target=https%3A//openai.com/blog/quantifying-generalization-in-reinforcement-learning/\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">CoinRun</a> 游戏里发现了一个很有意思的失效模式。</p><figure data-size=\"normal\"><img src=\"https://pic3.zhimg.com/v2-e1150e8591039fe1427a19dd083f43a6_1440w.jpg\" data-caption=\"\" data-size=\"normal\" data-rawwidth=\"1004\" data-rawheight=\"1006\" data-original-token=\"v2-e1150e8591039fe1427a19dd083f43a6\" class=\"origin_image zh-lightbox-thumb\" width=\"1004\" data-original=\"https://pic3.zhimg.com/v2-e1150e8591039fe1427a19dd083f43a6_r.jpg\"/></figure><p data-pid=\"Xk9lW4IM\">实验设置是这样的：</p><ul><li data-pid=\"YwuoEzkF\">让智能体在关卡环境里移动，金币始终放在关卡右边。</li><li data-pid=\"CnfAP7uf\">只要智能体碰到金币，就给模型记上奖励。</li></ul><p data-pid=\"6mv-rRls\">训练期间，一切都跟你想的一样：智能体会一路往关卡右边走，拿到金币。</p><p data-pid=\"2mDnSEEX\">可是，到了测试阶段，如果你把金币挪到关卡左边，智能体却压根不往金币那边去，而是照旧闷头往右边走。</p><p data-pid=\"bDZSo7lZ\">第一次看到这个结果时，我先是一头雾水，紧接着就想：「内部不对齐是真的，这下麻烦大了。」</p><p data-pid=\"_HNWW93l\">照「奖励即激励」的理解，我当时给 CoinRun 里的这种行为找的解释是：</p><ul><li data-pid=\"uiSQ37HZ\">训练时，模型「想要」拿到金币。</li><li data-pid=\"c1_X2HXN\">可是测试时分布一变，模型现在「想要」往关卡右边走了。</li></ul><p data-pid=\"NV03q2p4\">（事后回头看，我当时想岔了好几处……）</p><p data-pid=\"KWQg5aEA\">换用「奖励即选择」的视角，这种行为就没那么让人费解了：</p><ul><li data-pid=\"s4TVkuMj\">我们用奖励去筛选那些最终让智能体拿到金币的行动。</li><li data-pid=\"juGMBcLm\">这么做，会选出执行「朝金币走」这套算法的模型。</li><li data-pid=\"WO02b6IX\">但与此同时，也会选出执行「永远往右走」这套算法的模型。</li><li data-pid=\"ZDRVXkDn\">因此，最后跑出一个永远往右走、未必奔着金币去的智能体，也就一点都不奇怪了。</li></ul><h2><b>重写威胁模型</b></h2><p data-pid=\"pOI7El_Z\">我们回头再看一遍开头那个简化的欺骗与 RLHF 威胁模型：</p><ul><li data-pid=\"DhNy5MqL\">模型采取某些行动。</li><li data-pid=\"KR2Jilfv\">如果人类认可这些行动，就给模型一些奖励。</li><li data-pid=\"Fr8LyyYN\">人类可能受骗：有些情况如果他们了解得更多本不会给奖励，骗一骗他们就给了。</li><li data-pid=\"2XYZ0oy_\">模型会钻这个空子，好拿到更多奖励。</li><li data-pid=\"i7gkWIC-\">因此，模型就会变得善于欺骗。</li></ul><p data-pid=\"DjAtsDcK\">这套说法默认模型「想要」奖励，但这并不成立。我认为，这个威胁模型把两种相关但不同的失效情形混为一谈了，我会把它改写成下面这样：</p><p data-pid=\"OmKAaHHh\"><b>1. 筛选出不良行为</b></p><ul><li data-pid=\"b4TVwe53\">模型采取某些行动。</li><li data-pid=\"nRIfHjvK\">人类给认可的行动打上正奖励。</li><li data-pid=\"VGICaY_d\">强化学习让这类行动以后出现的概率更高。</li><li data-pid=\"Lr7CvKRh\">有些行为，人类要是知道得更多本不会给奖励，却还是给了。</li><li data-pid=\"heuO_1O6\">强化学习就会把这类行为强化下来。</li><li data-pid=\"qSkb0u2Z\">因此，RLHF 可能会在模型里诱发出意料之外、而且我们细想之后根本不想要的认知。</li></ul><p data-pid=\"Jd9TyiSn\"><b>2. 诱发出目标导向</b></p><ul><li data-pid=\"fbnZGixL\">设想有这样一个模型：它选择行动的方式，是去优化某个内部目标，而这个内部目标恰好跟人类监督者会给出的奖励高度相关。</li><li data-pid=\"GSyZXOKa\">显然，强化学习会偏向于把这类模型筛选出来。</li><li data-pid=\"QXkYh8jN\">于是，RLHF 就可能诱发出目标导向的认知。</li><li data-pid=\"2D3GnsjN\">到了这一步，模型就真的「想要」按某个内部指标拿到高分了。</li><li data-pid=\"DbVYU7y3\">而拿到高分的一条路，就是欺骗……诸如此类。</li></ul><p data-pid=\"Z5bR2MXD\">所以，欺骗这类失效情形依然完全可能发生，不过我猜，有不少人其实没搞清欺骗究竟是怎么一步步催生出来的。我觉得，搞清这点确实会实实在在地改变你看待对齐的方式。比方说，重读阿杰雅·科特拉谈<a href=\"https://link.zhihu.com/?target=https%3A//www.lesswrong.com/posts/pRkFkzwKZ2zfa3R6H/without-specific-countermeasures-the-easiest-path-to\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">情境意识</a>的文章时，我原先以为「模型会玩训练游戏」几乎是必然的，现在则觉得这顶多是有可能发生，而且只有在训练过程先以某种方式在模型里诱发出目标导向之后，才可能出现。</p><h2><b>留给读者的最后一个练习</b></h2><p data-pid=\"U5KDZGcT\">现在我读对齐相关的文章时，发现自己总会下意识核对下面这几件事：</p><ol><li data-pid=\"9D9mGIyx\">作者有没有说过模型「得到了奖励」？</li><li data-pid=\"UH5zeysI\">作者有没有说过模型采取行动是为了「拿到奖励」？</li><li data-pid=\"dBO78Xq0\">如果上面两条占了任何一条，你能不能换用「选择」的角度重新表述他的论点？</li><li data-pid=\"uTtu6pzU\">能不能再进一步，把「奖励」这个词彻底禁用，重新表述一遍他的论点？</li><li data-pid=\"Do61uA3T\">做完这个练习后，你觉得原论点更有说服力了，还是更没说服力了？</li></ol><p data-pid=\"og6_gwhL\">我自己试下来，觉得这套练习很能帮人打磨直觉。希望它对你也同样管用！</p><hr/><blockquote data-pid=\"rzM6C2MX\"><a href=\"https://link.zhihu.com/?target=http%3A//paratranz.cn/projects/3131\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">Thoughts Memo</a> 汉化组译制<br/>感谢主要译者 gemini-4-neon，校对 Jarrett Ye<br/>原文：<a href=\"https://link.zhihu.com/?target=https%3A//www.lesswrong.com/posts/TWorNr22hhYegE4RT/models-don-t-get-reward\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">Models Don&#39;t &#34;Get Reward&#34; — LessWrong</a><br/>作者：<a href=\"https://link.zhihu.com/?target=https%3A//www.lesswrong.com/users/sam-ringer\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">​山姆·林格</a><br/>2022 年 12 月 30 日<br/><a href=\"https://link.zhihu.com/?target=https%3A//alignmentforum.org/posts/TWorNr22hhYegE4RT/models-don-t-get-reward\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">​AI 对齐论坛</a></blockquote>",
+  "content_need_truncated": false,
+  "force_login_when_click_read_more": false,
+  "admin_closed_comment": false,
+  "topics": [
+    {
+      "url": "https://api.zhihu.com/topics/21288993",
+      "type": "topic",
+      "id": "21288993",
+      "name": "深度强化学习"
+    },
+    {
+      "url": "https://api.zhihu.com/topics/26737192",
+      "type": "topic",
+      "id": "26737192",
+      "name": "AI安全"
+    },
+    {
+      "url": "https://api.zhihu.com/topics/29826469",
+      "type": "topic",
+      "id": "29826469",
+      "name": "AI对齐"
+    }
+  ],
+  "voteup_count": 35,
+  "voting": 0,
+  "heavy_up_status": "allow_heavy_up",
+  "column": {
+    "description": "",
+    "can_manage": false,
+    "intro": "<p>ASI 前夜，人类何去何从？</p>",
+    "is_following": false,
+    "url_token": "c_2085111823087547085",
+    "id": "c_2085111823087547085",
+    "articles_count": 55,
+    "accept_submission": true,
+    "title": "走向奇点",
+    "url": "https://api.zhihu.com/columns/c_2085111823087547085",
+    "comment_permission": "all",
+    "created": 1789909398,
+    "updated": 1789909408,
+    "image_url": "https://pica.zhimg.com/v2-61bb5d458e8ec2b2827ca1dfef22dc14_720w.jpg?source=172ae18b",
+    "author": {
+      "is_followed": false,
+      "avatar_url_template": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8.jpg?source=172ae18b",
+      "uid": "592323397158703104",
+      "user_type": "people",
+      "is_following": false,
+      "url_token": "L.M.Sherlock",
+      "id": "4c592f496dc33822b560b382907ff1d0",
+      "description": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本\n\n欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译两千多篇文章。",
+      "name": "Thoughts Memo",
+      "is_advertiser": false,
+      "headline": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本\n\n欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译两千多篇文章。",
+      "gender": -1,
+      "url": "https://api.zhihu.com/people/4c592f496dc33822b560b382907ff1d0",
+      "avatar_url": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=172ae18b",
+      "is_org": false,
+      "type": "people",
+      "badge_v2": {
+        "title": "",
+        "merged_badges": [],
+        "detail_badges": [],
+        "icon": "",
+        "night_icon": ""
+      }
+    },
+    "followers": 145,
+    "type": "column",
+    "column_type": "normal"
+  },
+  "comment_count": 5,
+  "contributions": [
+    {
+      "id": 55159204,
+      "state": "accepted",
+      "type": "first_publish",
+      "column": {
+        "description": "",
+        "can_manage": false,
+        "intro": "<p>ASI 前夜，人类何去何从？</p>",
+        "is_following": false,
+        "url_token": "c_2085111823087547085",
+        "id": "c_2085111823087547085",
+        "articles_count": 55,
+        "accept_submission": true,
+        "title": "走向奇点",
+        "url": "https://api.zhihu.com/columns/c_2085111823087547085",
+        "comment_permission": "all",
+        "created": 1789909398,
+        "updated": 1789909408,
+        "image_url": "https://pica.zhimg.com/v2-61bb5d458e8ec2b2827ca1dfef22dc14_720w.jpg?source=172ae18b",
+        "author": {
+          "is_followed": false,
+          "avatar_url_template": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8.jpg?source=172ae18b",
+          "uid": "592323397158703104",
+          "user_type": "people",
+          "is_following": false,
+          "url_token": "L.M.Sherlock",
+          "id": "4c592f496dc33822b560b382907ff1d0",
+          "description": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本\n\n欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译两千多篇文章。",
+          "name": "Thoughts Memo",
+          "is_advertiser": false,
+          "headline": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本\n\n欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译两千多篇文章。",
+          "gender": -1,
+          "url": "https://api.zhihu.com/people/4c592f496dc33822b560b382907ff1d0",
+          "avatar_url": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=172ae18b",
+          "is_org": false,
+          "type": "people",
+          "badge_v2": {
+            "title": "",
+            "merged_badges": [],
+            "detail_badges": [],
+            "icon": "",
+            "night_icon": ""
+          }
+        },
+        "followers": 145,
+        "type": "column",
+        "column_type": "normal"
+      }
+    }
+  ],
+  "is_title_image_full_screen": false,
+  "upvoted_followees": [],
+  "commercial_info": {
+    "is_commercial": false,
+    "plugin": {}
+  },
+  "suggest_edit": {
+    "status": false,
+    "reason": "",
+    "tip": "",
+    "url": "",
+    "title": ""
+  },
+  "reason": "",
+  "annotation_action": [],
+  "can_tip": false,
+  "can_open_tipjar": true,
+  "tipjarors_count": 0,
+  "is_labeled": false,
+  "has_publishing_draft": false,
+  "is_favorited": false,
+  "favlists_count": 28,
+  "is_normal": true,
+  "status": 0,
+  "activity_topping_info": {
+    "state": "untopped"
+  },
+  "share_text": "模型并不会「拿到奖励」 - 来自知乎专栏「走向奇点」，作者: Jarrett Ye https://zhuanlan.zhihu.com/p/2116905284669011360 （想看更多？下载 @知乎 App：http://weibo.com/p/100404711598 ）",
+  "can_comment": {
+    "status": true,
+    "reason": ""
+  },
+  "linkbox": {
+    "url": "",
+    "category": "",
+    "pic": "",
+    "title": ""
+  },
+  "mcn_fp_show": -1,
+  "is_visible": true,
+  "is_liked": false,
+  "liked_count": 1,
+  "has_column": true,
+  "republishers": [
+    {
+      "is_followed": false,
+      "avatar_url_template": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8.jpg?source=172ae18b",
+      "uid": "592323397158703104",
+      "user_type": "people",
+      "is_following": false,
+      "url_token": "L.M.Sherlock",
+      "id": "4c592f496dc33822b560b382907ff1d0",
+      "description": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本\n\n欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译两千多篇文章。",
+      "name": "Thoughts Memo",
+      "is_advertiser": false,
+      "headline": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本\n\n欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译两千多篇文章。",
+      "gender": -1,
+      "url": "https://api.zhihu.com/people/4c592f496dc33822b560b382907ff1d0",
+      "avatar_url": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=172ae18b",
+      "is_org": false,
+      "type": "people",
+      "badge_v2": {
+        "title": "",
+        "merged_badges": [],
+        "detail_badges": [],
+        "icon": "",
+        "night_icon": ""
+      }
+    }
+  ],
+  "is_new_link_card": true,
+  "emoji_reaction": {
+    "like_count": 1,
+    "like_has_set": false
+  },
+  "ab_param": {
+    "qa_hidden_voteup": "",
+    "rs_interest1": "",
+    "zp_zhi_style": ""
+  },
+  "attached_info": "kgIuCgkyODk2OTY4MDQSEzIxMTY5MDUyODQ2NjkwMTEzNjAYByIKSU1BR0VfVEVYVA==",
+  "share_guide": {
+    "has_positive_bubble": false,
+    "has_time_bubble": false,
+    "hit_share_guide_cluster": false
+  },
+  "settings": {
+    "table_of_contents": {
+      "enabled": true
+    }
+  },
+  "can_reference": false,
+  "reaction_instruction": {},
+  "reaction": {
+    "statistics": {
+      "up_vote_count": 35,
+      "down_vote_count": 1,
+      "like_count": 1,
+      "comment_count": 5,
+      "share_count": 0,
+      "play_count": 0,
+      "interest_play_count": 0,
+      "favorites": 28,
+      "pv_count": 0,
+      "bullet_count": 0,
+      "applaud_count": 0,
+      "question_follower_count": 0,
+      "question_answer_count": 0,
+      "plaincontent_vote_up_count": 0,
+      "plaincontent_like_count": 0,
+      "img_like_count": {
+        "v2-985965e58c7e0ea508ef7f61253ac33e": 0,
+        "v2-e1150e8591039fe1427a19dd083f43a6": 0
+      },
+      "subscribe_count": 0,
+      "republishers": []
+    },
+    "relation": {
+      "is_author": true,
+      "vote": "Neutral",
+      "liked": false,
+      "img_liked": {
+        "v2-985965e58c7e0ea508ef7f61253ac33e": false,
+        "v2-e1150e8591039fe1427a19dd083f43a6": false
+      },
+      "faved": false,
+      "following": false,
+      "subcribed": false,
+      "is_navigator_vote": false,
+      "current_user_is_navigator": false,
+      "vote_next_step": ""
+    },
+    "image_reactions": {
+      "v2-985965e58c7e0ea508ef7f61253ac33e": {
+        "like_count": 0,
+        "is_liked": false
+      },
+      "v2-e1150e8591039fe1427a19dd083f43a6": {
+        "like_count": 0,
+        "is_liked": false
+      }
+    },
+    "share_count_string": ""
+  },
+  "interaction_bar_plugins": [
+    {
+      "type": "comment",
+      "comment": {
+        "enable": true,
+        "placeholder": "发条带图评论"
+      }
+    }
+  ],
+  "bar_plugins_flip_time": 3000,
+  "podcast_audio_enter": {
+    "text": "1 人听过",
+    "text_color": "MapBrand",
+    "text_size": 13,
+    "action_url": "zhihu://podcast/audio_player/109333906843?contentId=2116905284669011360&contentType=article"
+  },
+  "endorsements": [
+    {
+      "elements": [
+        {
+          "type": "IMAGE",
+          "image_key": "zhicon_icon_24_column_fill",
+          "image_color": {
+            "alpha": 1,
+            "group": "GBL01A"
+          },
+          "width": 16,
+          "height": 16
+        },
+        {
+          "type": "TEXT",
+          "content": "收录于 · 走向奇点",
+          "font_size": 13,
+          "font_color": {
+            "alpha": 1,
+            "group": "GBL01A"
+          },
+          "is_bold": false,
+          "max_line": 1
+        },
+        {
+          "type": "IMAGE",
+          "image_key": "zhicon_icon_16_arrow_right",
+          "image_color": {
+            "alpha": 1,
+            "group": "GBL01A"
+          },
+          "width": 12,
+          "height": 12
+        }
+      ],
+      "sub_elements": [],
+      "sub_elements_type": "DESCRIPTION",
+      "background_color": {
+        "alpha": 0.08,
+        "group": "GBL01A"
+      },
+      "action_url": "https://www.zhihu.com/column/c_2085111823087547085",
+      "za": {
+        "block_text": "Column",
+        "type": "text",
+        "text": "收录于 · 走向奇点"
+      }
+    }
+  ],
+  "allow_segment_interaction": 1,
+  "is_navigator": false,
+  "navigator_vote": false,
+  "vote_next_step": "vote"
+}

@@ -1,0 +1,94 @@
+{
+  "allow_segment_interaction": 1,
+  "answer_type": "normal",
+  "author": {
+    "avatar_url": "https://picx.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6_l.jpg?source=2c26e567",
+    "avatar_url_template": "https://picx.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6.jpg?source=2c26e567",
+    "badge": [],
+    "badge_v2": {
+      "detail_badges": [],
+      "icon": "",
+      "merged_badges": [],
+      "night_icon": "",
+      "title": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。\n\n本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/"
+    },
+    "gender": 1,
+    "headline": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。\n\n本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+    "id": "3c9990a12cdbcd92e20b1387b160f0a3",
+    "is_advertiser": false,
+    "is_org": false,
+    "is_privacy": false,
+    "name": "Jarrett Ye",
+    "type": "people",
+    "url": "https://www.zhihu.com/api/v4/people/3c9990a12cdbcd92e20b1387b160f0a3",
+    "url_token": "JarrettYe",
+    "user_type": "people"
+  },
+  "biz_ext": {
+    "share_guide": {
+      "has_positive_bubble": false,
+      "has_time_bubble": false,
+      "hit_share_guide_cluster": false
+    }
+  },
+  "comment_count": 28,
+  "content": "<p data-pid=\"QiFK2kRJ\">侧信道攻击（</p><p data-pid=\"yS2s8YZL\">其实 GPT 6.3 Astra 做的这些只不过是雕虫小技，还在普通人理解的范围之内。但如果多看几篇侧信道攻击的论文，就会发现只有你想不到，没有你办不到。比如 <a href=\"https://link.zhihu.com/?target=https%3A//ieeexplore.ieee.org/document/10646886\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">Video-Based Cryptanalysis: Extracting Cryptographic Keys from Video Footage of a Device’s Power LED Captured by Standard Video Cameras | IEEE Conference Publication | IEEE Xplore</a> 这篇论文，研究者用 iPhone 13 的摄像头拍摄连接到同一 USB 集线器的音箱电源灯，利用摄像头的「卷帘快门」高频采样特性，成功提取出了正在充电的三星手机的 378 位加密密钥。这里让哈基米解释一下原理：</p><p data-pid=\"SZfnJk-k\">通过拍摄设备电源灯来窃取加密密钥，在信息安全领域被称为<b>基于视频的光学侧信道攻击</b>（Video-Based Cryptanalysis）。</p><p data-pid=\"1k2H3qAH\">听起来像科幻电影，但它的底层原理其实非常清晰，是由<b>三个巧妙的物理与工程环节</b>串联而成的：</p><h2>第一步：为什么电源灯会泄露密钥？（功耗侧信道）</h2><p data-pid=\"n7qLrler\">计算机的CPU在做加密运算（例如用私钥给消息签名）时，并不是匀速耗电的。</p><ul><li data-pid=\"GqL0G6Lm\">密钥本质上是一串由 <code>0</code> 和 <code>1</code> 组成的数字。<br/><br/></li><li data-pid=\"dQG4gk08\">当处理器根据密钥的不同位去执行不同指令（比如遇到 <code>1</code> 要多做一次乘法，遇到 <code>0</code> 直接跳过）时，电路中瞬间流过的<b>电流大小会随之产生微小的起伏</b>。<br/><br/></li><li data-pid=\"ytNgmPBJ\">根据欧姆定律，电流的波动会导致供电线路上的<b>电压出现极其微小的下降或回升</b>。</li></ul><p data-pid=\"VuIXW-L9\">而很多电子设备的电源指示灯（LED），并没有配备昂贵的独立稳压电路，只是简单串联一个电阻后直接接在主板或供电线路上。因此，<b>处理器耗电量的微小变化，会直接转化为LED灯亮度的微弱闪烁</b>。</p><blockquote data-pid=\"ywt5axDt\"><b>为什么连在同一个USB集线器上的“音箱电源灯”也会泄密？</b> 在文章提到的真实论文实验中，三星手机和一对廉价USB音箱插在同一个USB集线器上。手机运算时导致的电流波动，拉低了整个集线器5V供电轨的电压；而廉价音箱的电源灯直接从这个供电轨取电，于是音箱的电源灯就像一块“电压表”，忠实地把手机的功耗变化以光亮变化的形式广播了出来。</blockquote><h2>第二步：普通摄像头只有60帧/秒，怎么拍到高频闪烁？（卷帘快门效应）</h2><p data-pid=\"mAJENZbC\">这是很多人直觉上觉得“不可能”的地方：CPU运算极快，灯光闪烁频率高达几万次/秒，而普通手机录像每秒只有60帧，怎么可能拍得下来？</p><p data-pid=\"sNXeS-oA\">答案在于现代摄像头（CMOS传感器）普遍采用的<b>卷帘快门（Rolling Shutter）</b>机制：</p><ul><li data-pid=\"-LcjAt0R\">摄像头拍下一帧画面时，<b>并不是整张照片在同一瞬间同时曝光的</b>，而是像老式扫描仪一样，<b>从上到下逐行扫描</b>（先读第1行像素，再读第2行，一直读到第1080行）。<br/><br/></li><li data-pid=\"CtxIj99x\">假设摄像头是60帧/秒，每帧画面有1000行像素，那么它每秒钟实际上扫描了 <code>60 × 1000 = 60,000</code> 行！<br/><br/></li><li data-pid=\"0VMsgXy2\">这意味着，<b>同一张照片里，第1行像素和第500行像素记录的并不是同一个时刻的光线</b>，它们之间相差了微秒级的时间。</li></ul><p data-pid=\"umfvHTbu\">攻击者只需要把镜头对准发光的LED（甚至故意稍微拉近或利用光晕，让灯光覆盖画面中尽可能多的“行”），LED灯随时间的明暗闪烁，就会在静止的视频帧上转化为肉眼看不见的、极其微弱的<b>横向明暗条纹</b>。</p><p data-pid=\"be4f-9g-\">把视频里每一帧的每一行像素亮度按顺序拼接起来，一台普通的60帧手机摄像头，瞬间就变成了一台<b>每秒采样数万次（几十kHz）的高速光学传感器</b>。（如果攻击者还能在底层修改摄像头固件，让感光元件定点高频读出而不必逐行扫描整幅画面，采样率甚至可以进一步飙升。）</p><h2>第三步：如何从噪点中还原出真正的密钥？（信号处理与密码分析）</h2><p data-pid=\"6qLMHxYT\">当然，单凭一次闪烁变化是看不出密钥的——电压起伏导致的亮度变化极小，完全被环境光和相机传感器自带的噪点淹没了。</p><p data-pid=\"fxY1FtBh\">因此，攻击还需要最后一步——<b>长期录制与统计学分析</b>：</p><ol><li data-pid=\"nPaUOOXO\"><b>积累样本</b>：正如文章所说，需要目标设备在一段时间内（例如一小时左右）反复使用同一个密钥进行加密或签名，积累成千上万次运算的录像。<br/><br/></li><li data-pid=\"edpgpvEo\"><b>去噪叠加</b>：将提取出的亮度波形进行滤波处理，剔除环境光变化和随机噪点。把成千上万次加密的波形对齐叠加后，随机噪点会相互抵消，而与密钥相关的规律性功耗特征就会清晰地浮现出来。<br/><br/></li><li data-pid=\"U5zMsBqU\"><b>密码学破解</b>：结合已知加密算法的实现漏洞（例如不同密钥位导致的运算时间长短差异或功耗波形差异），用侧信道分析算法反向推导出密钥的每一位，最终拼出完整的私钥。</li></ol><h2>总结</h2><p data-pid=\"v5ralSsW\">这项攻击并没有打破任何物理学定律，而是利用了三个环节的“意外串联”：</p><ol><li data-pid=\"qsGkQS4w\"><b>硬件设计不够彻底</b>：电源灯直接暴露了供电轨的电压波动；<br/><br/></li><li data-pid=\"_ckvLzwU\"><b>成像原理的副产品</b>：把相机为了省成本而采用的“卷帘快门”，变成了高采样率的时间记录仪；<br/><br/></li><li data-pid=\"ngDqAol3\"><b>统计学与密码学</b>：用海量重复观测抵消微弱信号中的噪音。</li></ol><hr/><p data-pid=\"M9WhAGhz\">理解了原理，就不会觉得 GPT 6.3 Astra 的那些操作是什么魔法了。实际上现实中充满了可以被利用的因果路径，只是普通人的直觉太匮乏了。</p>",
+  "content_need_truncated": false,
+  "created_time": 1797589569,
+  "creation_disclaimer": "包含 AI 辅助创作 作者对内容负责",
+  "excerpt": "侧信道攻击（ 其实 GPT 6.3 Astra 做的这些只不过是雕虫小技，还在普通人理解的范围之内。但如果多看几篇侧信道攻击的论文，就会发现只有你想不到，没有你办不到。比如 Video-Based Cryptanalysis: Extracting Cryptographic Keys from Video Footage of a Device’s Power LED Captured by Standard Video Cameras | IEEE Conference Publication | IEEE Xplore 这篇论文，研究者用 iPhone 13 的摄像头拍摄连接到同一 USB 集线…",
+  "extras": "",
+  "force_login_when_click_read_more": false,
+  "id": "2117324794727343295",
+  "is_collapsed": false,
+  "is_copyable": true,
+  "is_jump_native": false,
+  "podcast_audio_enter": {
+    "action_url": "zhihu://podcast/audio_player/108824151411?contentId=2117324794727343295&contentType=answer&subType=&entrance=detail_page",
+    "sub_type": "",
+    "text": "4 人听过",
+    "text_color": "MapBrand",
+    "text_size": 13
+  },
+  "question": {
+    "created": 1797201792,
+    "detail": "<p></p><figure data-size=\"normal\"><img src=\"https://pic3.zhimg.com/v2-bae16f2e10808e17b62bad3801408414_1440w.png\" data-caption=\"\" data-size=\"normal\" data-rawwidth=\"480\" data-rawheight=\"594\" class=\"origin_image zh-lightbox-thumb\" width=\"480\" data-original=\"https://pic3.zhimg.com/v2-bae16f2e10808e17b62bad3801408414_r.jpg\"/></figure><p></p>",
+    "id": "2115698343007593278",
+    "question_type": "normal",
+    "relationship": {},
+    "title": "网友发现 GPT6.3-Astra 可以通过笔头的轨迹、声音等判断写字的内容，是真的吗？这是啥原理？",
+    "type": "question",
+    "updated_time": 1797255140,
+    "url": "https://www.zhihu.com/api/v4/questions/2115698343007593278"
+  },
+  "relationship": {
+    "upvoted_followees": []
+  },
+  "segment_infos": [
+    {
+      "marks": [
+        {
+          "end_index": 70,
+          "is_annotation": false,
+          "seg_info": {
+            "comment_count": 2,
+            "is_like": false,
+            "is_span": false,
+            "like_count": 9,
+            "my_comment_count": 0,
+            "seg_ids": [
+              "2117899923395975063"
+            ]
+          },
+          "start_index": 60
+        }
+      ],
+      "pid": "M9WhAGhz",
+      "text": "理解了原理，就不会觉得 GPT 6.3 Astra 的那些操作是什么魔法了。实际上现实中充满了可以被利用的因果路径，只是普通人的直觉太匮乏了。"
+    }
+  ],
+  "type": "answer",
+  "updated_time": 1797589584,
+  "url": "https://www.zhihu.com/api/v4/answers/2117324794727343295",
+  "voteup_count": 837
+}

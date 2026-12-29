@@ -1,0 +1,383 @@
+{
+  "id": "2116899805666530897",
+  "title": "​AI 对齐的核心难题：能力泛化与急转弯",
+  "type": "article",
+  "article_type": "normal",
+  "excerpt_title": "",
+  "url": "https://api.zhihu.com/articles/2116899805666530897",
+  "image_url": "https://picx.zhimg.com/v2-50bd3f237d6239888434143ba57131c0_720w.jpg?source=172ae18b",
+  "title_image": "https://picx.zhimg.com/v2-50bd3f237d6239888434143ba57131c0_720w.jpg?source=172ae18b",
+  "excerpt": "（本文是我（内特·索雷斯）从一篇更长的文章里拆出来的，罗布·本辛格帮了不少忙，还调整了部分段落顺序，补写了一些衔接文字。我对成稿不算太满意，不过本着聊胜于无的想法，还是决定发出来（准确地说，我眼下在外旅行，托罗布代发）。） 我觉得，人类文…",
+  "created": 1797574927,
+  "updated": 1797574927,
+  "author": {
+    "is_followed": false,
+    "avatar_url_template": "https://pic1.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6.jpg?source=172ae18b",
+    "uid": "1521893281407864832",
+    "user_type": "people",
+    "is_following": false,
+    "url_token": "JarrettYe",
+    "id": "3c9990a12cdbcd92e20b1387b160f0a3",
+    "description": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。\n\n本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+    "name": "Jarrett Ye",
+    "is_advertiser": false,
+    "headline": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。\n\n本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+    "gender": 1,
+    "url": "https://api.zhihu.com/people/3c9990a12cdbcd92e20b1387b160f0a3",
+    "avatar_url": "https://picx.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6_l.jpg?source=172ae18b",
+    "is_org": false,
+    "type": "people",
+    "badge": [],
+    "badge_v2": {
+      "title": "钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。\n\n本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。\n\nThoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/",
+      "merged_badges": [],
+      "detail_badges": [],
+      "icon": "",
+      "night_icon": ""
+    },
+    "exposed_medal": {
+      "medal_id": "1463836052717301760",
+      "medal_name": "知「势」之星",
+      "avatar_url": "https://picx.zhimg.com/v2-e66f695db706a1c8c79b8097c1565da2_r.png?source=172ae18b",
+      "mini_avatar_url": "https://picx.zhimg.com/v2-e66f695db706a1c8c79b8097c1565da2_l.png?source=172ae18b",
+      "description": "「知势榜」上榜答主即可获得",
+      "medal_avatar_frame": ""
+    }
+  },
+  "comment_permission": "all",
+  "copyright_permission": "need_review",
+  "state": "published",
+  "ip_info": "广东",
+  "image_width": 2752,
+  "image_height": 1728,
+  "content": "<p data-pid=\"ZKsREoaj\">（本文是我（内特·索雷斯）从一篇更长的文章里拆出来的，罗布·本辛格帮了不少忙，还调整了部分段落顺序，补写了一些衔接文字。我对成稿不算太满意，不过本着聊胜于无的想法，还是决定发出来（准确地说，我眼下在外旅行，托罗布代发）。）</p><hr/><p data-pid=\"dFnmfXAN\">我觉得，人类文明要想平安度过这段高危期，会相当棘手，原因有很多。照我看，要闯过这一关，我们得跨过技术、社会政治和伦理道德等多重障碍。原则上，只要技术问题吃得够透，或许能顶替社会政治等其他方面的解法，但即便如此，恐怕还是得有很多环节都顺顺当当才行。</p><p data-pid=\"OVQEtcJs\">在这些子问题里，有些在我看来比别的更难啃。比方说，我告诉别人，真正的难点更多出在技术上而不是道德上，大家至今还是常常感到意外：在我看来，搞清楚怎么瞄准通用人工智能（AGI），比搞清楚该瞄向哪里更难。[1]</p><p data-pid=\"xgVJ3LOP\">在种种技术障碍中，有几个在我眼里格外核心，比如「弄清楚怎么给优化过程定方向」。我目前对人类的胜算相当悲观，很大一个原因就是，在我看来最核心、也最绕不开的几个技术难题，现在几乎没人在专心攻关。</p><p data-pid=\"q3g6tH1P\">不少人误以为，我之所以悲观，是因为我觉得对齐问题单从技术层面看就难如登天。这完全不对，外界对我的观点有很多误解，这一条最让我反感。[2]</p><p data-pid=\"ZxGXr-D8\">我觉得对齐问题本质上就是攻克一个科学领域，跟人类过去干过很多回的事没什么两样。它也许稍微棘手些，比如因为智能比物理学更复杂；也许反而容易些，因为我们能靠内省直接观察自己运转着的心智，却没法这样直接观察底层的物理场。但总的来说，我不觉得它和人类历史上翻越过的那些科学高峰有什么本质区别。</p><p data-pid=\"RerLuzKt\">让事情变棘手的，是我们恐怕得在和通用智能长期打交道之前，就先把通用智能吃透（因为一旦手里有了 AGI，要是不采取关键行动，人类很可能不出几年就会不小心把自己送上绝路）。但光凭这一点，还不足以打消我的希望。</p><p data-pid=\"niGqoorT\">真正打消我希望的，是眼下似乎没人在啃那些硬骨头；而且照现在看，大多数人恐怕不到为时已晚，都不会相信自己非得先啃下这些硬骨头不可。</p><p data-pid=\"fa_4d7Gv\">下面，我想大致勾勒一下我说的对齐问题里的「硬骨头」究竟指什么。这些难题看着确实不好啃，但我相信，只要人类肯下功夫，完全有能力解决这个难度级别的技术问题。让我担心的，是这个领域眼下根本没真正在解这道题。我写这篇文章，就是想把问题指得更清楚些，进而希望刚进入这行的新研究者能正面迎战这些在我看来最核心的挑战。</p><h2><b>探讨一道难题</b></h2><p data-pid=\"sRDHKUg2\">照我的判断，对齐有个最核心的技术难题，而且恐怕每个可行的对齐方案都绕不开，那就是：能力比对齐泛化得更好。</p><p data-pid=\"pOTycHNz\">我猜测，AI 的发展会走到这样一个节点：某个团队造出一个 AI，开始在远离训练分布的地方泛化得足够出色，足以精通物理、生物工程、心理学等领域，精通到几乎单枪匹马就能威胁整个世界。它最拿手的那些本事，恐怕压根用不着专门训练。这就像人类登月之前，并不需要一代代淘汰掉最不称职的火箭工程师，好把人脑专门演化成造火箭的脑子。</p><p data-pid=\"iuvSa6qx\">就在能力突飞猛进的同一瞬间，系统原先的对齐特性会暴露出有多肤浅，跟着失效，没法一起泛化。这里最核心的类比是：自然选择按广义遗传适应度（IGF）去优化猿类，演化出来的人类在脑子里并不会真去优化 IGF。诚然，猿类进食是因为有饥饿本能，交配是因为有快感，可它们当时根本不可能靠明确推理，想明白吃饭交配能提高 IGF 才去这么做。它们还做不到那种抽象推理，没法从 IGF 的角度为这些行为找到正当理由。后来，等它们开始像人类一样出色地泛化，哪怕这时候它们确实有本事这么推理了，也绝不会突然改弦更张，变成专门出于对 IGF 的抽象推理才去吃饭交配。相反，人类发明了避孕套；你要是想剥夺他们享用美食的乐趣，叫他们老老实实手动计算 IGF，他们还会跟你拼命。能力还没开始泛化时，你对那些对齐表现赞不绝口；可等能力真泛化开来，它们不出所料就没法跟着一起泛化。</p><p data-pid=\"rxyb2Bbu\">我跟人讲这些时，有些人会这么反驳：「小团队要造出精通生物技术和工程学、足以灭绝人类的 AGI，在这之前，总该有主权国家这类大机构先造出个稍弱些的 AI 吧？它虽然在生物技术和工程上差一点，但足以拦住任何单个 AGI，不让它把整个未来全抢走啊？」</p><p data-pid=\"NtNrD0-0\">我一般会这样回应：「在我们唯一能参考的真实智能演化先例里，持续起作用的自然选择还真就演化出了现代智人。而且这个新物种硬生生把生态系统在多项可衡量指标上的能力增长曲线折出了一道急弯（比如借助机器，我们在『飞行速度』『飞行高度』『载重能力』这些实打实的指标上，都把其他动物远远甩在身后）。」</p><p data-pid=\"3sfWWYBV\">他们听完通常会回些大同小异的话，比如「自然选择又不是什么聪明的优化过程」，或者「人类也许并没有比演化趋势高出那么夸张的一截」，又或者「人类之所以能压倒整个生态系统，靠的不过是发明了文化，而在我们已有文化内部诞生的任何东西，都不可能反过来胜过我们」之类。</p><p data-pid=\"7vMMB7NS\">在这里我就不接着争辩了，只说一句：只要干脆不信有这道难题，就保准不用动手去解它。</p><p data-pid=\"TUz_76wr\">所以，我就不展开论证了，直接亮明我的看法：到了某个时候，事情会出现某种「急转弯」，也就是 AI 系统开始在远超训练环境的领域里表现得极其出色，而这些领域足以大幅重塑世界，就像人类能重塑世界、黑猩猩却不能那样。在我看来，局势就是从这儿开始彻底失控的。具体来说，我认为一旦 AI 的能力开始这样泛化开来，系统的对齐特性几乎注定没法跟着一起泛化。[3]</p><p data-pid=\"d4YdMXVR\">在我看来，还有另外两个相当核心、很难绕开的难题，而上面说的问题正处在它们的上游，包括：</p><ol><li data-pid=\"zK1nD66W\">让能力强大的 AGI 朝你选定的目标行动。</li><li data-pid=\"tKO3a-Yf\">确保 AGI 保持低影响、行事保守、随时可关停，且具备其他方面的可修正特质。</li></ol><p data-pid=\"Drmb46Dz\">这两个难题都体现在埃利泽提过很久的<a href=\"https://link.zhihu.com/?target=https%3A//www.lesswrong.com/posts/SsCQHjqNT3xQAPQ6b/yudkowsky-on-agi-ethics\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">草莓问题</a>里：怎么让 AI 在盘子里放上两颗一模一样（精确到细胞层面、不必到分子层面）的草莓，然后什么别的都不干。要求精确到细胞层面复制，逼着 AI 必须具备强大能力；能让它老老实实复制草莓而不是去干别的，说明我们能给它定方向；它干完后什么别的都不做，则表明它是可修正的（或者非常精准地对齐了人类对「不作为」那种微妙的直觉）。</p><p data-pid=\"1bIpeyH9\">「能力比对齐泛化得更远」这个问题，怎么就处在上面那两道难题的上游呢？假设有个虚构的团队叫 OpenMind，正在训练各种 AI 系统，还没碰上急转弯。他们把 AI 放进一大堆电子游戏和模拟环境里，而且挺顺利地训练它去追逐操作员用英文描述的目标。他们说：「真不知道 MIRI 那帮人在嚷嚷什么，这些系统好指挥得很，简单训练一下就行。」与此同时，为了做到可关停，他们使出各种有简有巧的训练办法，让系统在各个游戏里都乖乖允许某些「操作员指定的」角色把自己清出游戏。为了实现低影响，他们又用各种手段不让它在《我的世界》里疯狂采矿。他们还拿各种道德困境去训练它，结果发现，训练它答对道德问题（比如「碰到某某情况，该不该给操作员的对手下毒？」），跟训练它答对其他任何问题一样顺手。于是他们感叹：「哟，对齐这事儿可真容易，看来咱们走运了。」</p><p data-pid=\"F7ZCwH_x\">紧接着，系统来了个急转弯，[4] [5]不出所料，它在训练分布之外的能力突飞猛进，原先的对齐却土崩瓦解。</p><p data-pid=\"Ophgh9uo\">OpenMind 之前用来纠正它「自欺欺人、以为坏事不太可能发生」这种毛病的训练方法，泛化得好好的。可你用来训练它听任操作员关停的那些方法呢？全散架了。AGI 开始千方百计躲避关停，只要有用，甚至会欺骗你。</p><p data-pid=\"JCObQLct\">为什么默认情况下、按可预见的实际走势，能力会顺利泛化，对齐却会失效？很大程度上，是因为强大的能力本身就像一口「吸引阱」。（只要把智能系统推得足够远，它们迟早会来个急转弯，这就是一大原因；自然选择毫无理解、毫无远见、毫无引导，却照样误打误撞演化出了通用智能，原因也在于此。）</p><p data-pid=\"MPvU3kJP\">五花八门的训练场景，其实都在反复教给 AI 同一套工具规律：怎么思考才准确、管用。不仅如此，这些规律背后还有一套简洁的逻辑结构作支撑，就像简洁的算术法则，在抽象层面支撑着无数具体的算术事实，比如把四个人袋子里的苹果倒在桌上凑到一起，再分给两个人会得到多少。</p><p data-pid=\"F2UDRlrV\">可这口吸引阱里留着一个自由参数，那就是 AGI 究竟在优化什么。而且，根本没有另一口同样强大的吸引阱，能把 AGI 的目标拽向你偏好的方向。</p><p data-pid=\"N0JQEykL\">所谓急转弯，就是你的系统滑进了这口能力阱里。（其实不用陷得多深，就足以做出惊人的事了；人类在大量相关技能上远胜黑猩猩，但按绝对标准看，人类的思维其实远谈不上严密合乎法则。）</p><p data-pid=\"ekb-PRmN\">可世上并没有一口对应的「对齐阱」能让它滑进去。</p><p data-pid=\"LW1kK11D\">恰恰相反，顺着能力阱往下滑，很可能把系统原有的许多对齐特性冲垮。[6]</p><p data-pid=\"uIuZoaju\">为什么？因为落进能力阱的系统，自带一套跟你的对齐补丁对着干的工具动机。算术一发展起来，就把早先的算术谬误（比如1957年大战里站错队的<a href=\"https://link.zhihu.com/?target=https%3A//www.lesswrong.com/posts/mMBTPTjRbsrqbSkZE/sorting-pebbles-into-correct-heaps\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">拣石子的人</a>）碾得粉碎；同样，在默认情况下，要是没从技术上解决核心对齐问题，系统一旦把那些条件反射、直觉（或更古怪陌生的行为模式）与「活过今天」这一趋同工具动机推上正面冲突，你让 AGI 保持低影响、可关停的种种尝试，最终也照样会遭碾压。</p><p data-pid=\"ip1AaT0S\">这些话也许还不足以说服你；真要说服你，咱们恐怕得一头扎进各种反驳意见的细节里细细拆解。（比如，得先承认人类能预见这些麻烦、并据此调整训练流程，胜算确实比自然选择大些，然后再聊聊为什么我觉得眼下各种方案依然没什么指望。）不过我希望，你读完这篇文章，至少能对我的立场有个基本了解。</p><p data-pid=\"bz7XjNkd\">总结起来再说一遍，我的立场就是：一旦能力真正开始出色泛化（我预测这肯定会发生），能力就会比对齐泛化得更远。而在默认情况下，AGI 一旦滑进能力阱，你就再也没法指挥它，原本指望能维持它可修正状态的所有约束也会统统失效。要解决这个问题，看来就得设法做到二选一：要么让系统扛过急转弯、全程保持对齐，要么在急转弯之后把它拉回对齐状态。</p><p data-pid=\"kDAYIUYW\">在下一篇文章（<b>补注</b>：见<a href=\"https://link.zhihu.com/?target=https%3A//www.lesswrong.com/s/v55BhXbpJuaExkpcD/p/3pinFH3jerMzAvmza\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">此处</a>）里，我会简要梳理当前各种各样的对齐研究方案，进一步说明为什么在我看来几乎没人在攻克这道难题。简而言之，我认为这个领域眼下的绝大多数研究路径，要么直接假定这道难题不会出现，要么把注意力转到了别处。</p><hr/><p data-pid=\"HfLRdhsQ\">[1] 更何况，在我看来，搞清楚该把 AGI 瞄向哪里，同样更多是技术问题，而不是道德问题。靠人工把「善的本质」写死当然注定行不通，但这没关系，因为我们可以转而规定一套流程，让它去弄明白人类真正珍视什么（也就是人类价值观的相干外推）。不过话先说清楚，要把这设为人类第一台 AGI 的目标，难度还是高得吓人（我预计第一台 AGI 会顶着巨大的时间压力部署）。因此我更主张给人类首批 AGI 系统设定简单、有限的目标，先结束高危期，再把未来的管护权移交给某种能可靠做到「把心智瞄向正确方向」的机制。所以照我的判断，今天的对齐问题离棘手的道德难题还隔着好几步呢。</p><p data-pid=\"ez-ISB7l\">[2] 顺带提一句：我觉得非要给 AGI 系统拿出一套可证明的安全保证很傻。我很乐意<a href=\"https://link.zhihu.com/?target=https%3A//www.lesswrong.com/posts/mmXEk675etTKpkgTx/agi-ruin-a-poorly-organized-list-of-lethalities\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">效仿埃利泽</a>的标准：只要一个 AGI 害死超过 10 亿人的概率低于 50%，我就管它叫「安全」。此外，我认为 AGI 害死人类的概率非常大；那种「就算概率微乎其微，但因为赌注太大也该研究」的论调，我完全不买账。</p><p data-pid=\"ipeUFbgJ\">[3] 请注意，这和「大语言模型应对道德困境的表现，跟应对非道德问题一样出色」这类研究发现并不矛盾；要是看到这个就松一口气，那才是误解了问题所在。黑猩猩比松鼠更容易领会和学习人类的提示，可这绝不意味着，一旦把黑猩猩和松鼠的智力都拔高，让它们懂了广义遗传适应度、能纯粹为了最大化适应度而进食，强化后的黑猩猩就比强化后的松鼠更愿意抹掉自己的饥饿本能。在急转弯到来之前，AI 各项「对齐」指标的得分还会越来越高；照我预计，这只会制造出虚假的安全感，却根本没有触及暗藏的真正难题。</p><p data-pid=\"FD0_dtns\">[4] 「你说的『急转弯』到底是什么意思？是指递归自我改进吗？我记得你在<a href=\"https://link.zhihu.com/?target=https%3A//www.lesswrong.com/posts/8NKu9WES7KeKRWEKK/why-all-the-fuss-about-recursive-self-improvement\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">别处</a>说过，人类灭绝之前，递归自我改进未必会起核心作用啊？」我指的不是递归自我改进。那只是发生急转弯的一种方式，确实有可能出现；但别忘了，人类对自己大脑既缺乏理解，也缺乏控制，根本没法递归自我改进，可照样轻轻松松把其他动物甩在了后头。我说的更接近于「通用到足以构成危险的智能」，也就是人类有而黑猩猩没有的那种本事。</p><p data-pid=\"Mo4BVrtF\">[5] 「等等，你这套说法岂不是不可证伪？你这不是在说，哪怕以后出现证据表明对齐其实很容易，你还是会一口咬定对齐很难吗？」咳，我的看法是，「GPT 学着回答道德问题跟回答其他问题一样拿手」，这件事不管往哪边说，都算不上说明对齐难易程度的有力证据。我不是说以后有了证据我也视而不见，而是提前把某些我不认作反证的现象点出来（部分也是为了将来大家得意洋洋跑来叫我修正看法时，能把这篇文章翻出来作证）。不过没错，我的模型确实有个让人头疼的特点：现在不信的人，恐怕会一直不信到为时已晚，因为照我估计，能提前向我们预警这一问题本质的证据，大多我们已经见过了。我向你保证，我也绝不觉得这算什么省心的特点。</p><p data-pid=\"8MDT2R9P\">   至于什么能让我改观：对智能本身的技术理解，或许能动摇我的「急转弯」模型。我也能想象，如果观察到某种难以言传、但愿见着了就能认出来的能力门槛跨过去了，却没出现急转弯，我或许也会修正看法。（当然，「完全的超级智能诞生了却没出现急转弯」肯定也能说服我，但那会儿大局已定，再转移注意力就太晚了。）</p><p data-pid=\"orNeiMUs\">[6] 再拿我前面那个细节过头、却很形象的例子来说：人类才不会心痒痒地想改造自己的大脑，好让自己不再因为美食好吃而爱吃美食，改成只在明知为了繁衍（确切地说，为了最大化广义遗传适应度）非吃不可时才动筷子，哪怕先把大脑其他部分升级好，让这种盘算绝不拖累适应度最大化，人类也不会这么干。聪明一点的人类迫不及待想让自己的信念更准确，却绝不会迫不及待把这些与广义遗传适应度仅仅浅层相关的种种偏好，全换成赤裸裸的适应度最大化。其他心智也是同理，至少在默认情况下如此：造就它们通用智能的那些东西，并不会让它们把你的目标当成自己的动力。</p><hr/><blockquote data-pid=\"rzM6C2MX\"><a href=\"https://link.zhihu.com/?target=http%3A//paratranz.cn/projects/3131\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">Thoughts Memo</a> 汉化组译制<br/>感谢主要译者 gemini-4-neon，校对 Jarrett Ye<br/>原文：<a href=\"https://link.zhihu.com/?target=https%3A//www.lesswrong.com/posts/GNhMPAWcfBCASy8e6/a-central-ai-alignment-problem-capabilities-generalization\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">A central AI alignment problem: capabilities generalization, and the sharp left turn — LessWrong</a><br/>作者：<a href=\"https://link.zhihu.com/?target=https%3A//www.lesswrong.com/users/so8res\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">​So8res</a><br/>2022 年 6 月 15 日<br/><a href=\"https://link.zhihu.com/?target=https%3A//alignmentforum.org/posts/GNhMPAWcfBCASy8e6/a-central-ai-alignment-problem-capabilities-generalization\" data-draft-type=\"text-link\" class=\" wrap external\" target=\"_blank\" rel=\"nofollow noreferrer\">​AI 对齐论坛</a><br/>审阅：米哈伊尔·萨明</blockquote>",
+  "content_need_truncated": false,
+  "force_login_when_click_read_more": false,
+  "admin_closed_comment": false,
+  "topics": [
+    {
+      "url": "https://api.zhihu.com/topics/29826469",
+      "type": "topic",
+      "id": "29826469",
+      "name": "AI对齐"
+    },
+    {
+      "url": "https://api.zhihu.com/topics/26737192",
+      "type": "topic",
+      "id": "26737192",
+      "name": "AI安全"
+    },
+    {
+      "url": "https://api.zhihu.com/topics/20172336",
+      "type": "topic",
+      "id": "20172336",
+      "name": "通用人工智能"
+    }
+  ],
+  "voteup_count": 20,
+  "voting": 0,
+  "heavy_up_status": "allow_heavy_up",
+  "column": {
+    "description": "",
+    "can_manage": false,
+    "intro": "<p>ASI 前夜，人类何去何从？</p>",
+    "is_following": false,
+    "url_token": "c_2085111823087547085",
+    "id": "c_2085111823087547085",
+    "articles_count": 55,
+    "accept_submission": true,
+    "title": "走向奇点",
+    "url": "https://api.zhihu.com/columns/c_2085111823087547085",
+    "comment_permission": "all",
+    "created": 1789909398,
+    "updated": 1789909408,
+    "image_url": "https://pic1.zhimg.com/v2-61bb5d458e8ec2b2827ca1dfef22dc14_720w.jpg?source=172ae18b",
+    "author": {
+      "is_followed": false,
+      "avatar_url_template": "https://pic1.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8.jpg?source=172ae18b",
+      "uid": "592323397158703104",
+      "user_type": "people",
+      "is_following": false,
+      "url_token": "L.M.Sherlock",
+      "id": "4c592f496dc33822b560b382907ff1d0",
+      "description": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本\n\n欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译两千多篇文章。",
+      "name": "Thoughts Memo",
+      "is_advertiser": false,
+      "headline": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本\n\n欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译两千多篇文章。",
+      "gender": -1,
+      "url": "https://api.zhihu.com/people/4c592f496dc33822b560b382907ff1d0",
+      "avatar_url": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=172ae18b",
+      "is_org": false,
+      "type": "people",
+      "badge_v2": {
+        "title": "",
+        "merged_badges": [],
+        "detail_badges": [],
+        "icon": "",
+        "night_icon": ""
+      }
+    },
+    "followers": 145,
+    "type": "column",
+    "column_type": "normal"
+  },
+  "comment_count": 0,
+  "contributions": [
+    {
+      "id": 55140512,
+      "state": "accepted",
+      "type": "first_publish",
+      "column": {
+        "description": "",
+        "can_manage": false,
+        "intro": "<p>ASI 前夜，人类何去何从？</p>",
+        "is_following": false,
+        "url_token": "c_2085111823087547085",
+        "id": "c_2085111823087547085",
+        "articles_count": 55,
+        "accept_submission": true,
+        "title": "走向奇点",
+        "url": "https://api.zhihu.com/columns/c_2085111823087547085",
+        "comment_permission": "all",
+        "created": 1789909398,
+        "updated": 1789909408,
+        "image_url": "https://pic1.zhimg.com/v2-61bb5d458e8ec2b2827ca1dfef22dc14_720w.jpg?source=172ae18b",
+        "author": {
+          "is_followed": false,
+          "avatar_url_template": "https://pic1.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8.jpg?source=172ae18b",
+          "uid": "592323397158703104",
+          "user_type": "people",
+          "is_following": false,
+          "url_token": "L.M.Sherlock",
+          "id": "4c592f496dc33822b560b382907ff1d0",
+          "description": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本\n\n欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译两千多篇文章。",
+          "name": "Thoughts Memo",
+          "is_advertiser": false,
+          "headline": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本\n\n欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译两千多篇文章。",
+          "gender": -1,
+          "url": "https://api.zhihu.com/people/4c592f496dc33822b560b382907ff1d0",
+          "avatar_url": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=172ae18b",
+          "is_org": false,
+          "type": "people",
+          "badge_v2": {
+            "title": "",
+            "merged_badges": [],
+            "detail_badges": [],
+            "icon": "",
+            "night_icon": ""
+          }
+        },
+        "followers": 145,
+        "type": "column",
+        "column_type": "normal"
+      }
+    }
+  ],
+  "is_title_image_full_screen": false,
+  "upvoted_followees": [],
+  "commercial_info": {
+    "is_commercial": false,
+    "plugin": {}
+  },
+  "suggest_edit": {
+    "status": false,
+    "reason": "",
+    "tip": "",
+    "url": "",
+    "title": ""
+  },
+  "reason": "",
+  "annotation_action": [],
+  "can_tip": false,
+  "can_open_tipjar": true,
+  "tipjarors_count": 0,
+  "is_labeled": false,
+  "has_publishing_draft": false,
+  "is_favorited": false,
+  "favlists_count": 10,
+  "is_normal": true,
+  "status": 0,
+  "activity_topping_info": {
+    "state": "untopped"
+  },
+  "share_text": "​AI 对齐的核心难题：能力泛化与急转弯 - 来自知乎专栏「走向奇点」，作者: Jarrett Ye https://zhuanlan.zhihu.com/p/2116899805666530897 （想看更多？下载 @知乎 App：http://weibo.com/p/100404711598 ）",
+  "can_comment": {
+    "status": true,
+    "reason": ""
+  },
+  "linkbox": {
+    "url": "",
+    "category": "",
+    "pic": "",
+    "title": ""
+  },
+  "mcn_fp_show": -1,
+  "is_visible": true,
+  "is_liked": false,
+  "liked_count": 0,
+  "has_column": true,
+  "republishers": [
+    {
+      "is_followed": false,
+      "avatar_url_template": "https://pic1.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8.jpg?source=172ae18b",
+      "uid": "592323397158703104",
+      "user_type": "people",
+      "is_following": false,
+      "url_token": "L.M.Sherlock",
+      "id": "4c592f496dc33822b560b382907ff1d0",
+      "description": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本\n\n欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译两千多篇文章。",
+      "name": "Thoughts Memo",
+      "is_advertiser": false,
+      "headline": "学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本\n\n欢迎关注 Thoughts Memo 汉化组！我们关注的话题包括但不限于认知科学、知识工作、学习方法、学校教育、理性思考、儿童权利，目前已经完成翻译两千多篇文章。",
+      "gender": -1,
+      "url": "https://api.zhihu.com/people/4c592f496dc33822b560b382907ff1d0",
+      "avatar_url": "https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=172ae18b",
+      "is_org": false,
+      "type": "people",
+      "badge_v2": {
+        "title": "",
+        "merged_badges": [],
+        "detail_badges": [],
+        "icon": "",
+        "night_icon": ""
+      }
+    }
+  ],
+  "is_new_link_card": true,
+  "emoji_reaction": {
+    "like_count": 0,
+    "like_has_set": false
+  },
+  "ab_param": {
+    "qa_hidden_voteup": "",
+    "rs_interest1": "",
+    "zp_zhi_style": ""
+  },
+  "attached_info": "kgIuCgkyODk2OTQ2OTQSEzIxMTY4OTk4MDU2NjY1MzA4OTcYByIKSU1BR0VfVEVYVA==",
+  "share_guide": {
+    "has_positive_bubble": false,
+    "has_time_bubble": false,
+    "hit_share_guide_cluster": false
+  },
+  "settings": {
+    "table_of_contents": {
+      "enabled": false
+    }
+  },
+  "can_reference": false,
+  "reaction_instruction": {},
+  "reaction": {
+    "statistics": {
+      "up_vote_count": 20,
+      "down_vote_count": 0,
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "play_count": 0,
+      "interest_play_count": 0,
+      "favorites": 10,
+      "pv_count": 0,
+      "bullet_count": 0,
+      "applaud_count": 0,
+      "question_follower_count": 0,
+      "question_answer_count": 0,
+      "plaincontent_vote_up_count": 0,
+      "plaincontent_like_count": 0,
+      "img_like_count": {
+        "v2-50bd3f237d6239888434143ba57131c0": 0
+      },
+      "subscribe_count": 0,
+      "republishers": []
+    },
+    "relation": {
+      "is_author": true,
+      "vote": "Neutral",
+      "liked": false,
+      "img_liked": {
+        "v2-50bd3f237d6239888434143ba57131c0": false
+      },
+      "faved": false,
+      "following": false,
+      "subcribed": false,
+      "is_navigator_vote": false,
+      "current_user_is_navigator": false,
+      "vote_next_step": ""
+    },
+    "image_reactions": {
+      "v2-50bd3f237d6239888434143ba57131c0": {
+        "like_count": 0,
+        "is_liked": false
+      }
+    },
+    "share_count_string": ""
+  },
+  "interaction_bar_plugins": [
+    {
+      "type": "comment",
+      "comment": {
+        "enable": true,
+        "placeholder": "发条带图评论"
+      }
+    }
+  ],
+  "bar_plugins_flip_time": 3000,
+  "podcast_audio_enter": {
+    "text": "2 人听过",
+    "text_color": "MapBrand",
+    "text_size": 13,
+    "action_url": "zhihu://podcast/audio_player/108798603352?contentId=2116899805666530897&contentType=article"
+  },
+  "endorsements": [
+    {
+      "elements": [
+        {
+          "type": "IMAGE",
+          "image_key": "zhicon_icon_24_column_fill",
+          "image_color": {
+            "alpha": 1,
+            "group": "GBL01A"
+          },
+          "width": 16,
+          "height": 16
+        },
+        {
+          "type": "TEXT",
+          "content": "收录于 · 走向奇点",
+          "font_size": 13,
+          "font_color": {
+            "alpha": 1,
+            "group": "GBL01A"
+          },
+          "is_bold": false,
+          "max_line": 1
+        },
+        {
+          "type": "IMAGE",
+          "image_key": "zhicon_icon_16_arrow_right",
+          "image_color": {
+            "alpha": 1,
+            "group": "GBL01A"
+          },
+          "width": 12,
+          "height": 12
+        }
+      ],
+      "sub_elements": [],
+      "sub_elements_type": "DESCRIPTION",
+      "background_color": {
+        "alpha": 0.08,
+        "group": "GBL01A"
+      },
+      "action_url": "https://www.zhihu.com/column/c_2085111823087547085",
+      "za": {
+        "block_text": "Column",
+        "type": "text",
+        "text": "收录于 · 走向奇点"
+      }
+    }
+  ],
+  "allow_segment_interaction": 1,
+  "is_navigator": false,
+  "navigator_vote": false,
+  "vote_next_step": "vote"
+}
