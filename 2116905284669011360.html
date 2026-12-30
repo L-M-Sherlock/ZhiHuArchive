@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<title>模型并不会「拿到奖励」 | ZhiHu Archive</title>
+<meta charset="UTF-8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="模型并不会「拿到奖励」 | ZhiHu Archive">
+<meta property="og:site_name" content="ZhiHu Archive for Thoughts Memo">
+<meta property="og:url" content="https://l-m-sherlock.github.io/ZhiHuArchive/2116905284669011360.html">
+<meta property="og:image" content="https://picx.zhimg.com/v2-985965e58c7e0ea508ef7f61253ac33e_720w.jpg?source=172ae18b">
+<meta property="og:description" content="（本文在内容上与 《奖励不是优化目标》 一文多有重合。我基本上是用自己觉得更清晰的说法重写了那篇文章的一部分，重点突出我认为最核心的洞见。）思考模型欺骗和 RLHF 训练时，人们常想到下面这个简化的威胁模型： 模型采取某些行动。如果人类认可这些行动…">
+<meta name="description" content="（本文在内容上与 《奖励不是优化目标》 一文多有重合。我基本上是用自己觉得更清晰的说法重写了那篇文章的一部分，重点突出我认为最核心的洞见。）思考模型欺骗和 RLHF 训练时，人们常想到下面这个简化的威胁模型： 模型采取某些行动。如果人类认可这些行动…">
+<meta data-pagefind-meta="title" content="模型并不会「拿到奖励」">
+<meta data-pagefind-meta="image" content="https://picx.zhimg.com/v2-985965e58c7e0ea508ef7f61253ac33e_720w.jpg?source=172ae18b">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="模型并不会「拿到奖励」 | ZhiHu Archive">
+<meta name="twitter:description" content="（本文在内容上与 《奖励不是优化目标》 一文多有重合。我基本上是用自己觉得更清晰的说法重写了那篇文章的一部分，重点突出我认为最核心的洞见。）思考模型欺骗和 RLHF 训练时，人们常想到下面这个简化的威胁模型： 模型采取某些行动。如果人类认可这些行动…">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+<meta name="google-site-verification" content="U7ZAFUgGNK60mmMqaRygg5vy-k8pwbPbDFXNjDCu7Xk" />
+<link rel="canonical" href="https://l-m-sherlock.github.io/ZhiHuArchive/2116905284669011360.html">
+<link rel="alternate" type="application/rss+xml" title="ZhiHu Archive for Thoughts Memo" href="https://l-m-sherlock.github.io/ZhiHuArchive/feed.xml">
+<link rel="stylesheet" href="https://gcore.jsdelivr.net/npm/yue.css@0.4.0/yue.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"模型并不会「拿到奖励」","description":"（本文在内容上与 《奖励不是优化目标》 一文多有重合。我基本上是用自己觉得更清晰的说法重写了那篇文章的一部分，重点突出我认为最核心的洞见。）思考模型欺骗和 RLHF 训练时，人们常想到下面这个简化的威胁模型： 模型采取某些行动。如果人类认可这些行动…","author":{"@type":"Person","name":"Jarrett Ye","url":"https://www.zhihu.com/people/JarrettYe"},"datePublished":"2026-12-22T17:40:29+08:00","dateModified":"2026-12-22T17:40:29+08:00","mainEntityOfPage":{"@type":"WebPage","@id":"https://l-m-sherlock.github.io/ZhiHuArchive/2116905284669011360.html"},"url":"https://l-m-sherlock.github.io/ZhiHuArchive/2116905284669011360.html","isPartOf":{"@type":"WebSite","name":"ZhiHu Archive for Thoughts Memo","url":"https://l-m-sherlock.github.io/ZhiHuArchive/"},"image":["https://picx.zhimg.com/v2-985965e58c7e0ea508ef7f61253ac33e_720w.jpg?source=172ae18b"]}</script>
+<script>
+const redirect = false;
+if (redirect) {
+window.location.replace("https://zhuanlan.zhihu.com/p/2116905284669011360");
+}
+</script>
+<style>
+.origin_image {
+width: 100%;
+}
+figure {
+margin: 1.4em 0;
+}
+figure img {
+width: 100%;
+}
+img {
+vertical-align: middle;
+}
+.author {
+display: flex;
+gap: 1em;
+align-items: center;
+}
+#avatar {
+width: 100px;
+height: 100px;
+}
+.author > div {
+flex: 1;
+}
+a {
+color: #2563eb;
+text-decoration: none;
+border-bottom: 1px solid rgba(37, 99, 235, 0.3);
+border-radius: 4px;
+padding: 0 0.1em;
+transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+a:hover,
+a:focus-visible {
+color: #1d4ed8;
+border-bottom-color: rgba(29, 78, 216, 0.6);
+background-color: rgba(37, 99, 235, 0.08);
+}
+a:focus-visible {
+outline: none;
+box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25);
+}
+a[data-draft-type="link-card"] {
+display: block;
+border-bottom: none;
+text-decoration: underline;
+text-decoration-color: rgba(37, 99, 235, 0.3);
+padding: 0;
+background: none;
+}
+.references {
+font-size: 0.85em;
+}
+.formula-display {
+display: block;
+text-align: center;
+}
+.archive-restoration-notice {
+margin: 1.25em 0;
+padding: 0.75em 1em;
+border-left: 4px solid #ea580c;
+background: #fff7ed;
+color: #7c2d12;
+}
+.archive-restoration-notice p {
+margin: 0.35em 0 0;
+}
+.archive-restored-content {
+padding-left: 0.85em;
+border-left: 4px solid #f97316;
+background: #fff7ed;
+}
+</style>
+<script>(function(){var k='zhihu-archive-theme',p='auto';try{var s=localStorage.getItem(k);if(s==='light'||s==='dark'||s==='auto')p=s;}catch(e){}var d=p==='dark'||(p==='auto'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);var r=document.documentElement;r.dataset.theme=d?'dark':'light';r.dataset.themePref=p;})();</script>
+<link rel="stylesheet" href="./theme.css">
+<script src="./theme.js" defer></script><link rel="stylesheet" href="./references.css?v=63aec40cd002"><script src="./references.js?v=99618d829422" defer></script>
+</head>
+<body style="max-width: 1000px; margin: 0 auto; padding: 0 1em 0 1em;" class="yue">
+<div class="ref-track"><div class="ref-source">
+<div class="top-bar" data-pagefind-ignore>
+<p class="top-bar-link"><a href="./">← 返回目录</a></p>
+<div class="theme-switcher" role="group" aria-label="主题模式" data-pagefind-ignore><button type="button" class="theme-btn" data-theme-option="auto" aria-pressed="false" title="跟随系统主题">自动</button><button type="button" class="theme-btn" data-theme-option="light" aria-pressed="false" title="浅色模式">浅色</button><button type="button" class="theme-btn" data-theme-option="dark" aria-pressed="false" title="深色模式">深色</button></div>
+</div>
+<hr>
+<header>
+<img class="origin_image" src="https://picx.zhimg.com/v2-985965e58c7e0ea508ef7f61253ac33e_720w.jpg?source=172ae18b"/>
+<h1><a href="https://zhuanlan.zhihu.com/p/2116905284669011360" target="_blank" rel="noopener noreferrer">模型并不会「拿到奖励」</a></h1>
+<div class="author">
+<img class="avatar" id="avatar" src="https://picx.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6_l.jpg?source=172ae18b" />
+<div>
+<h2 rel="author">
+<a href="https://www.zhihu.com/people/JarrettYe" target="_blank" rel="noopener noreferrer">@Jarrett Ye</a>
+</h2>
+<p>钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。 本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。 Thoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/</p>
+</div>
+</div>
+<time datetime="2026-12-22T09:40:29">发表于 2026年12月22日</time>
+<p rel="stats"style="color: #999; font-size: 0.9em;">35 👍 / 5 💬</p>
+</header>
+<article data-pagefind-body>
+
+<blockquote data-pid="AddFcLP7">（本文在内容上与<a class="wrap external" data-draft-type="text-link" href="https://www.lesswrong.com/posts/pdaGN6pQyQarFHXF4/reward-is-not-the-optimization-target" rel="nofollow noreferrer noopener" target="_blank">《奖励不是优化目标》</a>一文多有重合。我基本上是用自己觉得更清晰的说法重写了那篇文章的一部分，重点突出我认为最核心的洞见。）</blockquote><p data-pid="5xtFEcWg">思考模型欺骗和 RLHF 训练时，人们常想到下面这个简化的威胁模型：</p><ul><li data-pid="A0w96Bin">模型采取某些行动。</li><li data-pid="AzF3K9L0">如果人类认可这些行动，就给模型一些奖励。</li><li data-pid="N6caETM7">人类可能受骗：有些情况如果他们了解得更多本不会给奖励，骗一骗他们就给了。</li><li data-pid="BAMz30Pw">模型会钻这个空子，好拿到更多奖励。</li><li data-pid="471jr08w">因此，模型就会变得善于欺骗。</li></ul><p data-pid="14UCKll-">继续往下读之前，建议你先认真琢磨一下上面这几条。你觉得说得通吗？里面有没有藏着什么隐含假设？有没有漏掉什么步骤？你能把它改写得更符合实际机制吗？</p><p data-pid="vI7YX789">我觉得，人们拿上面这套威胁模型来说事，要么只是用它简指别的机制，要么根本没搞懂强化学习是怎么运转的。大多数对齐研究者属于第一种，可我以前属于第二种。</p><p data-pid="VUkIsTRi">我之前漏掉了一点很关键的认识，没搞清强化学习这套流程在实际中到底是怎么实现的。就是因为没懂这点，我过去想问题糊里糊涂，措辞也常常不严谨。我看到不少人犯着一模一样的错，所以想写篇文章，劝大家把用词说得更准确些。</p><h2><b>标准强化学习是怎么运转的</b></h2><p data-pid="5212dn_N">如果我要向父母解释强化学习（RL），大概会这么说：</p><ul><li data-pid="Qg2VRC6n">你想训练小狗坐下。</li><li data-pid="5sVDHrTC">你喊一声「坐下」，小狗坐下了，你就给它一块饼干。</li><li data-pid="Djn5Qf-C">小狗喜欢吃饼干，久而久之就会明白，听口令坐下能换来更多饼干。</li><li data-pid="Drqc8YTK">靠饼干，你就激励出了自己想要的行为。</li><li data-pid="vaiy-Q_k">我们对电脑干的也是同一回事：电脑做了我们喜欢的事，我们就给它「奖励」。久而久之，为了拿到更多奖励，电脑就会多做我们喜欢的事。</li></ul><p data-pid="RI-QdcMx">你赞同这个说法吗？这个类比有没有什么毛病？</p><p data-pid="8O7wUgEZ"><b>我认为，标准强化学习其实根本不是这么回事。</b></p><p data-pid="MjrsJMXJ">上面那种说法，把模型当成了「想要」奖励的东西，把奖励当成了模型做出某些行为后「收到」的东西。而实际发生的过程是这样的：</p><ul><li data-pid="q9US8SeY">模型采取一连串行动（我们会在好几个「回合」里把这些行动收集起来）。</li><li data-pid="eXdHIOco">等把这些回合全收集完，我们才用奖励函数评判每个回合里的行动有多好。</li><li data-pid="LY-LkcsN">接着，我们用梯度下降去修改模型参数，好让下次再收集回合时，好行动出现的概率更高，坏行动出现的概率更低。</li></ul><p data-pid="-OQCQkXj">关键的洞见在于：模型自己从来没有「拿到」过奖励。奖励是完全独立于模型和环境之外使用的东西。</p><p data-pid="v7WD_4A9">为了把这点说透，我们别站在整个训练循环的外部来看，改从模型自身的视角来看上面这个过程。为了方便演示，姑且假设模型是个有意识、思维连贯的实体。在它眼里，整个过程大概是这样的：</p><ul><li data-pid="l7wo-0pG">在某个环境里醒来，脑子里一片空白，没有任何记忆。</li><li data-pid="W1QAaAZn">做出一连串行动。</li><li data-pid="fFDIAUQh">突然失去意识。</li><li data-pid="aIJ-CqmR">又在某个环境里醒来，依然没有任何记忆。</li><li data-pid="R8RzQLoU">做出一连串行动。</li><li data-pid="pnRAR72F">就这样循环往复……</li></ul><p data-pid="JacQhi6D">模型从来没有「见过」奖励。每回它在环境里醒来，它的认知都已经悄悄改了一点，比上一次更容易做出某些行动。</p><p data-pid="oEJl1l92"><b>奖励是我们用来筛选参数的机制，而不是「发给」模型的东西。</b></p><p data-pid="VI9LBKMt">如果要（有点残忍地）接回刚才训狗的比方，强化学习其实更像是让 100 条狗坐下，把乖乖坐下的留下来繁育，把没坐下的全杀掉。时间一长，你就能得到一条听口令就会坐下的狗。<b>从头到尾，没有哪条狗拿到过一块饼干。</b></p><p data-pid="WGUjqVIb">我觉得最清楚的表述是：看待强化学习，应当用「选择」的视角，而绝不是「激励」的视角。</p><h2><b>这为什么重要？</b></h2><p data-pid="-GjP9-qN">换上「选择视角」后，我对对齐的不少直觉都变了。</p><p data-pid="TMdPIKPq"><b>目标导向</b></p><p data-pid="VET7X9es">它改变了我对目标导向系统的看法。以前我下意识地以为，模型默认就是高度目标导向的，会想尽一切办法去拿更多奖励。</p><p data-pid="E8TYq9ae">现在就清楚多了：模型会不会有目标导向，根本不是铁板钉钉的事，而是训练过程有可能诱发出来的结果。如果一个模型对某个目标确实呈现出目标导向，那是因为训练过程把这种目标导向的认知筛选了出来。更进一步说，显然无论它学出什么目标，都绝不会是「拿到更多奖励」，而一定是别的东西。毕竟模型连奖励长什么样都没见过！</p><p data-pid="-ySXWbMS"><b>CoinRun</b></p><p data-pid="DXk9h_lt"><a class="wrap external" data-draft-type="text-link" href="https://arxiv.org/pdf/2105.14111.pdf" rel="nofollow noreferrer noopener" target="_blank">朗戈斯科等人</a>在 <a class="wrap external" data-draft-type="text-link" href="https://openai.com/blog/quantifying-generalization-in-reinforcement-learning/" rel="nofollow noreferrer noopener" target="_blank">CoinRun</a> 游戏里发现了一个很有意思的失效模式。</p><figure data-size="normal"><img class="origin_image zh-lightbox-thumb" data-caption="" data-original="https://pic3.zhimg.com/v2-e1150e8591039fe1427a19dd083f43a6_r.jpg" data-original-token="v2-e1150e8591039fe1427a19dd083f43a6" data-rawheight="1006" data-rawwidth="1004" data-size="normal" src="https://pic3.zhimg.com/v2-e1150e8591039fe1427a19dd083f43a6_1440w.jpg" width="1004"/></figure><p data-pid="Xk9lW4IM">实验设置是这样的：</p><ul><li data-pid="YwuoEzkF">让智能体在关卡环境里移动，金币始终放在关卡右边。</li><li data-pid="CnfAP7uf">只要智能体碰到金币，就给模型记上奖励。</li></ul><p data-pid="6mv-rRls">训练期间，一切都跟你想的一样：智能体会一路往关卡右边走，拿到金币。</p><p data-pid="2mDnSEEX">可是，到了测试阶段，如果你把金币挪到关卡左边，智能体却压根不往金币那边去，而是照旧闷头往右边走。</p><p data-pid="bDZSo7lZ">第一次看到这个结果时，我先是一头雾水，紧接着就想：「内部不对齐是真的，这下麻烦大了。」</p><p data-pid="_HNWW93l">照「奖励即激励」的理解，我当时给 CoinRun 里的这种行为找的解释是：</p><ul><li data-pid="uiSQ37HZ">训练时，模型「想要」拿到金币。</li><li data-pid="c1_X2HXN">可是测试时分布一变，模型现在「想要」往关卡右边走了。</li></ul><p data-pid="NV03q2p4">（事后回头看，我当时想岔了好几处……）</p><p data-pid="KWQg5aEA">换用「奖励即选择」的视角，这种行为就没那么让人费解了：</p><ul><li data-pid="s4TVkuMj">我们用奖励去筛选那些最终让智能体拿到金币的行动。</li><li data-pid="juGMBcLm">这么做，会选出执行「朝金币走」这套算法的模型。</li><li data-pid="WO02b6IX">但与此同时，也会选出执行「永远往右走」这套算法的模型。</li><li data-pid="ZDRVXkDn">因此，最后跑出一个永远往右走、未必奔着金币去的智能体，也就一点都不奇怪了。</li></ul><h2><b>重写威胁模型</b></h2><p data-pid="pOI7El_Z">我们回头再看一遍开头那个简化的欺骗与 RLHF 威胁模型：</p><ul><li data-pid="DhNy5MqL">模型采取某些行动。</li><li data-pid="KR2Jilfv">如果人类认可这些行动，就给模型一些奖励。</li><li data-pid="Fr8LyyYN">人类可能受骗：有些情况如果他们了解得更多本不会给奖励，骗一骗他们就给了。</li><li data-pid="2XYZ0oy_">模型会钻这个空子，好拿到更多奖励。</li><li data-pid="i7gkWIC-">因此，模型就会变得善于欺骗。</li></ul><p data-pid="DjAtsDcK">这套说法默认模型「想要」奖励，但这并不成立。我认为，这个威胁模型把两种相关但不同的失效情形混为一谈了，我会把它改写成下面这样：</p><p data-pid="OmKAaHHh"><b>1. 筛选出不良行为</b></p><ul><li data-pid="b4TVwe53">模型采取某些行动。</li><li data-pid="nRIfHjvK">人类给认可的行动打上正奖励。</li><li data-pid="VGICaY_d">强化学习让这类行动以后出现的概率更高。</li><li data-pid="Lr7CvKRh">有些行为，人类要是知道得更多本不会给奖励，却还是给了。</li><li data-pid="heuO_1O6">强化学习就会把这类行为强化下来。</li><li data-pid="qSkb0u2Z">因此，RLHF 可能会在模型里诱发出意料之外、而且我们细想之后根本不想要的认知。</li></ul><p data-pid="Jd9TyiSn"><b>2. 诱发出目标导向</b></p><ul><li data-pid="fbnZGixL">设想有这样一个模型：它选择行动的方式，是去优化某个内部目标，而这个内部目标恰好跟人类监督者会给出的奖励高度相关。</li><li data-pid="GSyZXOKa">显然，强化学习会偏向于把这类模型筛选出来。</li><li data-pid="QXkYh8jN">于是，RLHF 就可能诱发出目标导向的认知。</li><li data-pid="2D3GnsjN">到了这一步，模型就真的「想要」按某个内部指标拿到高分了。</li><li data-pid="DbVYU7y3">而拿到高分的一条路，就是欺骗……诸如此类。</li></ul><p data-pid="Z5bR2MXD">所以，欺骗这类失效情形依然完全可能发生，不过我猜，有不少人其实没搞清欺骗究竟是怎么一步步催生出来的。我觉得，搞清这点确实会实实在在地改变你看待对齐的方式。比方说，重读阿杰雅·科特拉谈<a class="wrap external" data-draft-type="text-link" href="https://www.lesswrong.com/posts/pRkFkzwKZ2zfa3R6H/without-specific-countermeasures-the-easiest-path-to" rel="nofollow noreferrer noopener" target="_blank">情境意识</a>的文章时，我原先以为「模型会玩训练游戏」几乎是必然的，现在则觉得这顶多是有可能发生，而且只有在训练过程先以某种方式在模型里诱发出目标导向之后，才可能出现。</p><h2><b>留给读者的最后一个练习</b></h2><p data-pid="U5KDZGcT">现在我读对齐相关的文章时，发现自己总会下意识核对下面这几件事：</p><ol><li data-pid="9D9mGIyx">作者有没有说过模型「得到了奖励」？</li><li data-pid="UH5zeysI">作者有没有说过模型采取行动是为了「拿到奖励」？</li><li data-pid="dBO78Xq0">如果上面两条占了任何一条，你能不能换用「选择」的角度重新表述他的论点？</li><li data-pid="uTtu6pzU">能不能再进一步，把「奖励」这个词彻底禁用，重新表述一遍他的论点？</li><li data-pid="Do61uA3T">做完这个练习后，你觉得原论点更有说服力了，还是更没说服力了？</li></ol><p data-pid="og6_gwhL">我自己试下来，觉得这套练习很能帮人打磨直觉。希望它对你也同样管用！</p><hr/><blockquote data-pid="rzM6C2MX"><a class="wrap external" data-draft-type="text-link" href="http://paratranz.cn/projects/3131" rel="nofollow noreferrer noopener" target="_blank">Thoughts Memo</a> 汉化组译制<br/>感谢主要译者 gemini-4-neon，校对 Jarrett Ye<br/>原文：<a class="wrap external" data-draft-type="text-link" href="https://www.lesswrong.com/posts/TWorNr22hhYegE4RT/models-don-t-get-reward" rel="nofollow noreferrer noopener" target="_blank">Models Don't "Get Reward" — LessWrong</a><br/>作者：<a class="wrap external" data-draft-type="text-link" href="https://www.lesswrong.com/users/sam-ringer" rel="nofollow noreferrer noopener" target="_blank">​山姆·林格</a><br/>2022 年 12 月 30 日<br/><a class="wrap external" data-draft-type="text-link" href="https://alignmentforum.org/posts/TWorNr22hhYegE4RT/models-don-t-get-reward" rel="nofollow noreferrer noopener" target="_blank">​AI 对齐论坛</a></blockquote>
+
+
+<hr>
+<div class="column" style="margin: 1em 0; padding: 0.5em 1em; border: 2px solid #999; border-radius: 5px;" data-pagefind-ignore>
+<h2>专栏：走向奇点</h2>
+<p></p>
+</div>
+<hr>
+<p data-pagefind-ignore><a href="./">← 返回目录</a></p>
+</article>
+<footer>
+<p style="color: #999; font-size: 0.85em; text-align: center; margin-top: 2em;">
+本页面由 <a href="https://github.com/L-M-Sherlock/ZhiHuArchive" target="_blank" rel="noopener noreferrer">ZhiHuArchive</a> 渲染，模板参考 <a href="https://github.com/frostming/fxzhihu" target="_blank" rel="noopener noreferrer">FxZhihu</a>。
+</p>
+</footer>
+<script src="https://giscus.app/client.js"
+data-repo="L-M-Sherlock/ZhiHuArchive"
+data-repo-id="MDEwOlJlcG9zaXRvcnkzNDk5NDE0MzM="
+data-category="Announcements"
+data-category-id="DIC_kwDOFNuuuc4Ck92x"
+data-mapping="title"
+data-strict="0"
+data-reactions-enabled="1"
+data-emit-metadata="0"
+data-input-position="top"
+data-theme="preferred_color_scheme"
+data-lang="zh-CN"
+data-loading="lazy"
+crossorigin="anonymous"
+async>
+</script>
+</div></div>
+</body>
+</html>

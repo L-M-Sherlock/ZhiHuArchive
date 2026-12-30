@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<title>网友发现 GPT6.3-Astra 可以通过笔头的轨迹、声音等判断写字的内容，是真的吗？这是啥原理？ - @Jarrett Ye | ZhiHu Archive</title>
+<meta charset="UTF-8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="网友发现 GPT6.3-Astra 可以通过笔头的轨迹、声音等判断写字的内容，是真的吗？这是啥原理？ - @Jarrett Ye | ZhiHu Archive">
+<meta property="og:site_name" content="ZhiHu Archive for Thoughts Memo">
+<meta property="og:description" itemprop="description" content="侧信道攻击（ 其实 GPT 6.3 Astra 做的这些只不过是雕虫小技，还在普通人理解的范围之内。但如果多看几篇侧信道攻击的论文，就会发现只有你想不到，没有你办不到。比如 Video-Based Cryptanalysis: Extracting Cryptographic Keys from Video Fo...">
+<meta property="og:url" content="https://l-m-sherlock.github.io/ZhiHuArchive/2117324794727343295.html">
+<meta name="description" content="侧信道攻击（ 其实 GPT 6.3 Astra 做的这些只不过是雕虫小技，还在普通人理解的范围之内。但如果多看几篇侧信道攻击的论文，就会发现只有你想不到，没有你办不到。比如 Video-Based Cryptanalysis: Extracting Cryptographic Keys from Video Fo...">
+<meta data-pagefind-meta="title" content="网友发现 GPT6.3-Astra 可以通过笔头的轨迹、声音等判断写字的内容，是真的吗？这是啥原理？">
+<link rel="stylesheet" href="https://gcore.jsdelivr.net/npm/yue.css@0.4.0/yue.css">
+<meta property="twitter:card" content="summary">
+<meta name="twitter:title" content="网友发现 GPT6.3-Astra 可以通过笔头的轨迹、声音等判断写字的内容，是真的吗？这是啥原理？ - @Jarrett Ye | ZhiHu Archive">
+<meta name="twitter:description" content="侧信道攻击（ 其实 GPT 6.3 Astra 做的这些只不过是雕虫小技，还在普通人理解的范围之内。但如果多看几篇侧信道攻击的论文，就会发现只有你想不到，没有你办不到。比如 Video-Based Cryptanalysis: Extracting Cryptographic Keys from Video Fo...">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+<meta name="google-site-verification" content="U7ZAFUgGNK60mmMqaRygg5vy-k8pwbPbDFXNjDCu7Xk" />
+<link rel="canonical" href="https://l-m-sherlock.github.io/ZhiHuArchive/2117324794727343295.html">
+<link rel="alternate" type="application/rss+xml" title="ZhiHu Archive for Thoughts Memo" href="https://l-m-sherlock.github.io/ZhiHuArchive/feed.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"网友发现 GPT6.3-Astra 可以通过笔头的轨迹、声音等判断写字的内容，是真的吗？这是啥原理？","description":"侧信道攻击（ 其实 GPT 6.3 Astra 做的这些只不过是雕虫小技，还在普通人理解的范围之内。但如果多看几篇侧信道攻击的论文，就会发现只有你想不到，没有你办不到。比如 Video-Based Cryptanalysis: Extracting Cryptographic Keys from Video Fo...","author":{"@type":"Person","name":"Jarrett Ye","url":"https://www.zhihu.com/people/JarrettYe"},"datePublished":"2026-12-18T18:26:09+08:00","dateModified":"2026-12-18T18:26:24+08:00","mainEntityOfPage":{"@type":"WebPage","@id":"https://l-m-sherlock.github.io/ZhiHuArchive/2117324794727343295.html"},"url":"https://l-m-sherlock.github.io/ZhiHuArchive/2117324794727343295.html","isPartOf":{"@type":"WebSite","name":"ZhiHu Archive for Thoughts Memo","url":"https://l-m-sherlock.github.io/ZhiHuArchive/"}}</script>
+<script>
+const redirect = false;
+if (redirect) {
+window.location.replace("https://www.zhihu.com/question/2115698343007593278/answer/2117324794727343295");
+}
+</script>
+<style>
+img {
+vertical-align: middle;
+}
+figure img {
+width: 100%;
+}
+figure {
+margin: 1.4em 0;
+}
+.author {
+display: flex;
+gap: 1em;
+align-items: center;
+}
+#avatar {
+width: 100px;
+height: 100px;
+}
+.author > div {
+flex: 1;
+}
+a {
+color: #2563eb;
+text-decoration: none;
+border-bottom: 1px solid rgba(37, 99, 235, 0.3);
+border-radius: 4px;
+padding: 0 0.1em;
+transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+a:hover,
+a:focus-visible {
+color: #1d4ed8;
+border-bottom-color: rgba(29, 78, 216, 0.6);
+background-color: rgba(37, 99, 235, 0.08);
+}
+a:focus-visible {
+outline: none;
+box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25);
+}
+a[data-draft-type="link-card"] {
+   display: block;
+   border-bottom: none;
+   text-decoration: underline;
+   text-decoration-color: rgba(37, 99, 235, 0.3);
+   padding: 0;
+   background: none;
+}
+.references {
+font-size: 0.85em;
+}
+.formula-display {
+display: block;
+text-align: center;
+}
+.archive-restoration-notice {
+margin: 1.25em 0;
+padding: 0.75em 1em;
+border-left: 4px solid #ea580c;
+background: #fff7ed;
+color: #7c2d12;
+}
+.archive-restoration-notice p {
+margin: 0.35em 0 0;
+}
+.archive-restored-content {
+padding-left: 0.85em;
+border-left: 4px solid #f97316;
+background: #fff7ed;
+}
+.question-detail-box {
+margin: 0;
+padding: 0.5em 1em;
+border-left: 4px solid #999;
+font-size: 0.86em;
+background: #f9f9f9;
+}
+.question-detail-body {
+position: relative;
+}
+.question-detail-body.is-collapsed {
+max-height: 220px;
+overflow: hidden;
+}
+.question-detail-body.is-collapsed::after {
+content: "";
+position: absolute;
+left: 0;
+right: 0;
+bottom: 0;
+height: 64px;
+background: linear-gradient(to bottom, rgba(249, 249, 249, 0), #f9f9f9);
+pointer-events: none;
+}
+.question-detail-toggle {
+display: inline-block;
+margin-top: 0.6em;
+padding: 0.25em 0.75em;
+border: 1px solid #d1d5db;
+border-radius: 6px;
+background: #ffffff;
+color: #2563eb;
+font-size: 0.92em;
+cursor: pointer;
+transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+.question-detail-toggle:hover {
+border-color: #93c5fd;
+background: #eff6ff;
+color: #1d4ed8;
+}
+.question-detail-toggle[hidden] {
+display: none;
+}
+</style>
+<script>(function(){var k='zhihu-archive-theme',p='auto';try{var s=localStorage.getItem(k);if(s==='light'||s==='dark'||s==='auto')p=s;}catch(e){}var d=p==='dark'||(p==='auto'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);var r=document.documentElement;r.dataset.theme=d?'dark':'light';r.dataset.themePref=p;})();</script>
+<link rel="stylesheet" href="./theme.css">
+<script src="./theme.js" defer></script><link rel="stylesheet" href="./references.css?v=63aec40cd002"><script src="./references.js?v=99618d829422" defer></script>
+</head>
+<body style="max-width: 1000px; margin: 0 auto; padding: 0 1em 0 1em;" class="yue">
+<div class="ref-track"><div class="ref-source">
+<div class="top-bar" data-pagefind-ignore>
+<p class="top-bar-link"><a href="./">← 返回目录</a></p>
+<div class="theme-switcher" role="group" aria-label="主题模式" data-pagefind-ignore><button type="button" class="theme-btn" data-theme-option="auto" aria-pressed="false" title="跟随系统主题">自动</button><button type="button" class="theme-btn" data-theme-option="light" aria-pressed="false" title="浅色模式">浅色</button><button type="button" class="theme-btn" data-theme-option="dark" aria-pressed="false" title="深色模式">深色</button></div>
+</div>
+<hr>
+<header>
+<h1><a href="https://www.zhihu.com/question/2115698343007593278/answer/2117324794727343295" target="_blank" rel="noopener noreferrer">网友发现 GPT6.3-Astra 可以通过笔头的轨迹、声音等判断写字的内容，是真的吗？这是啥原理？</a></h1>
+<div class="author">
+<img class="avatar" id="avatar" src="https://picx.zhimg.com/v2-531a5c925d857e1a3b944414bbd451c6_l.jpg?source=2c26e567" />
+<div>
+<h2 rel="author">
+<a href="https://www.zhihu.com/people/JarrettYe" target="_blank" rel="noopener noreferrer">@Jarrett Ye</a>
+</h2>
+<p>钻研人类记忆，探索复习算法。改善教育公平，践行自由学习。 本科毕业哈尔滨工业大学（深圳）计算机专业。目前在墨墨科技担任研究工程师，专注于间隔重复算法和人类记忆建模。 Thoughts Memo 汉化组的组长，这是一个致力于传播教育技术的翻译小组。知乎备份：https://l-m-sherlock.github.io/ZhiHuArchive/</p>
+</div>
+</div>
+<time datetime="2026-12-18T10:26:09">发表于 2026年12月18日</time>
+<p rel="stats"style="color: #999; font-size: 0.9em;">837 👍 / 28 💬</p>
+</header>
+<article data-pagefind-body>
+<div class="question-detail-box">
+<h2>问题描述</h2>
+<div class="question-detail-body">
+<p></p><figure data-size="normal"><img class="origin_image zh-lightbox-thumb" data-caption="" data-original="https://pic3.zhimg.com/v2-bae16f2e10808e17b62bad3801408414_r.jpg" data-rawheight="594" data-rawwidth="480" data-size="normal" src="https://pic3.zhimg.com/v2-bae16f2e10808e17b62bad3801408414_1440w.png" width="480"/></figure><p></p>
+</div>
+<button type="button" class="question-detail-toggle" hidden aria-expanded="false" data-pagefind-ignore>展开全部问题描述</button>
+</div>
+<hr>
+
+<p data-pid="QiFK2kRJ">侧信道攻击（</p><p data-pid="yS2s8YZL">其实 GPT 6.3 Astra 做的这些只不过是雕虫小技，还在普通人理解的范围之内。但如果多看几篇侧信道攻击的论文，就会发现只有你想不到，没有你办不到。比如 <a class="wrap external" data-draft-type="text-link" href="https://ieeexplore.ieee.org/document/10646886" rel="nofollow noreferrer noopener" target="_blank">Video-Based Cryptanalysis: Extracting Cryptographic Keys from Video Footage of a Device’s Power LED Captured by Standard Video Cameras | IEEE Conference Publication | IEEE Xplore</a> 这篇论文，研究者用 iPhone 13 的摄像头拍摄连接到同一 USB 集线器的音箱电源灯，利用摄像头的「卷帘快门」高频采样特性，成功提取出了正在充电的三星手机的 378 位加密密钥。这里让哈基米解释一下原理：</p><p data-pid="SZfnJk-k">通过拍摄设备电源灯来窃取加密密钥，在信息安全领域被称为<b>基于视频的光学侧信道攻击</b>（Video-Based Cryptanalysis）。</p><p data-pid="1k2H3qAH">听起来像科幻电影，但它的底层原理其实非常清晰，是由<b>三个巧妙的物理与工程环节</b>串联而成的：</p><h2>第一步：为什么电源灯会泄露密钥？（功耗侧信道）</h2><p data-pid="n7qLrler">计算机的CPU在做加密运算（例如用私钥给消息签名）时，并不是匀速耗电的。</p><ul><li data-pid="GqL0G6Lm">密钥本质上是一串由 <code>0</code> 和 <code>1</code> 组成的数字。<br/><br/></li><li data-pid="dQG4gk08">当处理器根据密钥的不同位去执行不同指令（比如遇到 <code>1</code> 要多做一次乘法，遇到 <code>0</code> 直接跳过）时，电路中瞬间流过的<b>电流大小会随之产生微小的起伏</b>。<br/><br/></li><li data-pid="ytNgmPBJ">根据欧姆定律，电流的波动会导致供电线路上的<b>电压出现极其微小的下降或回升</b>。</li></ul><p data-pid="VuIXW-L9">而很多电子设备的电源指示灯（LED），并没有配备昂贵的独立稳压电路，只是简单串联一个电阻后直接接在主板或供电线路上。因此，<b>处理器耗电量的微小变化，会直接转化为LED灯亮度的微弱闪烁</b>。</p><blockquote data-pid="ywt5axDt"><b>为什么连在同一个USB集线器上的“音箱电源灯”也会泄密？</b> 在文章提到的真实论文实验中，三星手机和一对廉价USB音箱插在同一个USB集线器上。手机运算时导致的电流波动，拉低了整个集线器5V供电轨的电压；而廉价音箱的电源灯直接从这个供电轨取电，于是音箱的电源灯就像一块“电压表”，忠实地把手机的功耗变化以光亮变化的形式广播了出来。</blockquote><h2>第二步：普通摄像头只有60帧/秒，怎么拍到高频闪烁？（卷帘快门效应）</h2><p data-pid="mAJENZbC">这是很多人直觉上觉得“不可能”的地方：CPU运算极快，灯光闪烁频率高达几万次/秒，而普通手机录像每秒只有60帧，怎么可能拍得下来？</p><p data-pid="sNXeS-oA">答案在于现代摄像头（CMOS传感器）普遍采用的<b>卷帘快门（Rolling Shutter）</b>机制：</p><ul><li data-pid="-LcjAt0R">摄像头拍下一帧画面时，<b>并不是整张照片在同一瞬间同时曝光的</b>，而是像老式扫描仪一样，<b>从上到下逐行扫描</b>（先读第1行像素，再读第2行，一直读到第1080行）。<br/><br/></li><li data-pid="CtxIj99x">假设摄像头是60帧/秒，每帧画面有1000行像素，那么它每秒钟实际上扫描了 <code>60 × 1000 = 60,000</code> 行！<br/><br/></li><li data-pid="0VMsgXy2">这意味着，<b>同一张照片里，第1行像素和第500行像素记录的并不是同一个时刻的光线</b>，它们之间相差了微秒级的时间。</li></ul><p data-pid="umfvHTbu">攻击者只需要把镜头对准发光的LED（甚至故意稍微拉近或利用光晕，让灯光覆盖画面中尽可能多的“行”），LED灯随时间的明暗闪烁，就会在静止的视频帧上转化为肉眼看不见的、极其微弱的<b>横向明暗条纹</b>。</p><p data-pid="be4f-9g-">把视频里每一帧的每一行像素亮度按顺序拼接起来，一台普通的60帧手机摄像头，瞬间就变成了一台<b>每秒采样数万次（几十kHz）的高速光学传感器</b>。（如果攻击者还能在底层修改摄像头固件，让感光元件定点高频读出而不必逐行扫描整幅画面，采样率甚至可以进一步飙升。）</p><h2>第三步：如何从噪点中还原出真正的密钥？（信号处理与密码分析）</h2><p data-pid="6qLMHxYT">当然，单凭一次闪烁变化是看不出密钥的——电压起伏导致的亮度变化极小，完全被环境光和相机传感器自带的噪点淹没了。</p><p data-pid="fxY1FtBh">因此，攻击还需要最后一步——<b>长期录制与统计学分析</b>：</p><ol><li data-pid="nPaUOOXO"><b>积累样本</b>：正如文章所说，需要目标设备在一段时间内（例如一小时左右）反复使用同一个密钥进行加密或签名，积累成千上万次运算的录像。<br/><br/></li><li data-pid="edpgpvEo"><b>去噪叠加</b>：将提取出的亮度波形进行滤波处理，剔除环境光变化和随机噪点。把成千上万次加密的波形对齐叠加后，随机噪点会相互抵消，而与密钥相关的规律性功耗特征就会清晰地浮现出来。<br/><br/></li><li data-pid="U5zMsBqU"><b>密码学破解</b>：结合已知加密算法的实现漏洞（例如不同密钥位导致的运算时间长短差异或功耗波形差异），用侧信道分析算法反向推导出密钥的每一位，最终拼出完整的私钥。</li></ol><h2>总结</h2><p data-pid="v5ralSsW">这项攻击并没有打破任何物理学定律，而是利用了三个环节的“意外串联”：</p><ol><li data-pid="qsGkQS4w"><b>硬件设计不够彻底</b>：电源灯直接暴露了供电轨的电压波动；<br/><br/></li><li data-pid="_ckvLzwU"><b>成像原理的副产品</b>：把相机为了省成本而采用的“卷帘快门”，变成了高采样率的时间记录仪；<br/><br/></li><li data-pid="ngDqAol3"><b>统计学与密码学</b>：用海量重复观测抵消微弱信号中的噪音。</li></ol><hr/><p data-pid="M9WhAGhz">理解了原理，就不会觉得 GPT 6.3 Astra 的那些操作是什么魔法了。实际上现实中充满了可以被利用的因果路径，只是普通人的直觉太匮乏了。</p>
+
+
+<hr>
+<p data-pagefind-ignore><a href="./">← 返回目录</a></p>
+</article>
+<footer>
+<p style="color: #999; font-size: 0.85em; text-align: center; margin-top: 2em;">
+本页面由 <a href="https://github.com/L-M-Sherlock/ZhiHuArchive" target="_blank" rel="noopener noreferrer">ZhiHuArchive</a> 渲染，模板参考 <a href="https://github.com/frostming/fxzhihu" target="_blank" rel="noopener noreferrer">FxZhihu</a>。
+</p>
+</footer>
+<script src="https://giscus.app/client.js"
+data-repo="L-M-Sherlock/ZhiHuArchive"
+data-repo-id="MDEwOlJlcG9zaXRvcnkzNDk5NDE0MzM="
+data-category="Announcements"
+data-category-id="DIC_kwDOFNuuuc4Ck92x"
+data-mapping="title"
+data-strict="0"
+data-reactions-enabled="1"
+data-emit-metadata="0"
+data-input-position="top"
+data-theme="preferred_color_scheme"
+data-lang="zh-CN"
+data-loading="lazy"
+crossorigin="anonymous"
+async>
+</script>
+<script>
+(function () {
+const box = document.querySelector(".question-detail-box");
+if (!box) return;
+const body = box.querySelector(".question-detail-body");
+const btn = box.querySelector(".question-detail-toggle");
+if (!body || !btn) return;
+const maxCollapsedHeight = 220;
+let userExpanded = false;
+
+const syncState = () => {
+const isOverflowing = body.scrollHeight > maxCollapsedHeight + 8;
+if (!isOverflowing) {
+body.classList.remove("is-collapsed");
+btn.hidden = true;
+btn.setAttribute("aria-expanded", "true");
+return;
+}
+btn.hidden = false;
+if (userExpanded) {
+body.classList.remove("is-collapsed");
+btn.textContent = "收起问题描述";
+btn.setAttribute("aria-expanded", "true");
+} else {
+body.classList.add("is-collapsed");
+btn.textContent = "展开全部问题描述";
+btn.setAttribute("aria-expanded", "false");
+}
+};
+
+btn.addEventListener("click", () => {
+userExpanded = !userExpanded;
+syncState();
+});
+
+body.querySelectorAll("img").forEach((img) => {
+if (!img.complete) {
+img.addEventListener("load", syncState);
+img.addEventListener("error", syncState);
+}
+});
+
+window.addEventListener("load", syncState);
+window.addEventListener("resize", syncState);
+syncState();
+})();
+</script>
+</div></div>
+</body>
+</html>

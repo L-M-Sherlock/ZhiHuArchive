@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<title>记忆的神经统计模型 | ZhiHu Archive</title>
+<meta charset="UTF-8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="记忆的神经统计模型 | ZhiHu Archive">
+<meta property="og:site_name" content="ZhiHu Archive for Thoughts Memo">
+<meta property="og:url" content="https://l-m-sherlock.github.io/ZhiHuArchive/277483881.html">
+<meta property="og:image" content="https://pic1.zhimg.com/v2-0462e44efc13d7ab99f7c40fccf8969a_r.jpg?source=172ae18b">
+<meta property="og:description" content="原文： Neurostatistical Model of Memory 概要记忆的神经统计模型描述了长期记忆形成的基本过程。在该模型中，记忆由四个核心属性来描述： 稳定性 、 连贯性 [1]、 可提取性 [2]和 复杂性 。由来记忆的神经统计模型是基于从 不同间隔复习计划 的记忆效果中得出的长…">
+<meta name="description" content="原文： Neurostatistical Model of Memory 概要记忆的神经统计模型描述了长期记忆形成的基本过程。在该模型中，记忆由四个核心属性来描述： 稳定性 、 连贯性 [1]、 可提取性 [2]和 复杂性 。由来记忆的神经统计模型是基于从 不同间隔复习计划 的记忆效果中得出的长…">
+<meta data-pagefind-meta="title" content="记忆的神经统计模型">
+<meta data-pagefind-meta="image" content="https://pic1.zhimg.com/v2-0462e44efc13d7ab99f7c40fccf8969a_r.jpg?source=172ae18b">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="记忆的神经统计模型 | ZhiHu Archive">
+<meta name="twitter:description" content="原文： Neurostatistical Model of Memory 概要记忆的神经统计模型描述了长期记忆形成的基本过程。在该模型中，记忆由四个核心属性来描述： 稳定性 、 连贯性 [1]、 可提取性 [2]和 复杂性 。由来记忆的神经统计模型是基于从 不同间隔复习计划 的记忆效果中得出的长…">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+<meta name="google-site-verification" content="U7ZAFUgGNK60mmMqaRygg5vy-k8pwbPbDFXNjDCu7Xk" />
+<link rel="canonical" href="https://l-m-sherlock.github.io/ZhiHuArchive/277483881.html">
+<link rel="alternate" type="application/rss+xml" title="ZhiHu Archive for Thoughts Memo" href="https://l-m-sherlock.github.io/ZhiHuArchive/feed.xml">
+<link rel="stylesheet" href="https://gcore.jsdelivr.net/npm/yue.css@0.4.0/yue.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"记忆的神经统计模型","description":"原文： Neurostatistical Model of Memory 概要记忆的神经统计模型描述了长期记忆形成的基本过程。在该模型中，记忆由四个核心属性来描述： 稳定性 、 连贯性 [1]、 可提取性 [2]和 复杂性 。由来记忆的神经统计模型是基于从 不同间隔复习计划 的记忆效果中得出的长…","author":{"@type":"Person","name":"Thoughts Memo","url":"https://www.zhihu.com/people/L.M.Sherlock"},"datePublished":"2020-11-07T13:22:25+08:00","dateModified":"2026-10-27T16:51:02+08:00","mainEntityOfPage":{"@type":"WebPage","@id":"https://l-m-sherlock.github.io/ZhiHuArchive/277483881.html"},"url":"https://l-m-sherlock.github.io/ZhiHuArchive/277483881.html","isPartOf":{"@type":"WebSite","name":"ZhiHu Archive for Thoughts Memo","url":"https://l-m-sherlock.github.io/ZhiHuArchive/"},"image":["https://pic1.zhimg.com/v2-0462e44efc13d7ab99f7c40fccf8969a_r.jpg?source=172ae18b"]}</script>
+<script>
+const redirect = false;
+if (redirect) {
+window.location.replace("https://zhuanlan.zhihu.com/p/277483881");
+}
+</script>
+<style>
+.origin_image {
+width: 100%;
+}
+figure {
+margin: 1.4em 0;
+}
+figure img {
+width: 100%;
+}
+img {
+vertical-align: middle;
+}
+.author {
+display: flex;
+gap: 1em;
+align-items: center;
+}
+#avatar {
+width: 100px;
+height: 100px;
+}
+.author > div {
+flex: 1;
+}
+a {
+color: #2563eb;
+text-decoration: none;
+border-bottom: 1px solid rgba(37, 99, 235, 0.3);
+border-radius: 4px;
+padding: 0 0.1em;
+transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+a:hover,
+a:focus-visible {
+color: #1d4ed8;
+border-bottom-color: rgba(29, 78, 216, 0.6);
+background-color: rgba(37, 99, 235, 0.08);
+}
+a:focus-visible {
+outline: none;
+box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25);
+}
+a[data-draft-type="link-card"] {
+display: block;
+border-bottom: none;
+text-decoration: underline;
+text-decoration-color: rgba(37, 99, 235, 0.3);
+padding: 0;
+background: none;
+}
+.references {
+font-size: 0.85em;
+}
+.formula-display {
+display: block;
+text-align: center;
+}
+.archive-restoration-notice {
+margin: 1.25em 0;
+padding: 0.75em 1em;
+border-left: 4px solid #ea580c;
+background: #fff7ed;
+color: #7c2d12;
+}
+.archive-restoration-notice p {
+margin: 0.35em 0 0;
+}
+.archive-restored-content {
+padding-left: 0.85em;
+border-left: 4px solid #f97316;
+background: #fff7ed;
+}
+</style>
+<script>(function(){var k='zhihu-archive-theme',p='auto';try{var s=localStorage.getItem(k);if(s==='light'||s==='dark'||s==='auto')p=s;}catch(e){}var d=p==='dark'||(p==='auto'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);var r=document.documentElement;r.dataset.theme=d?'dark':'light';r.dataset.themePref=p;})();</script>
+<link rel="stylesheet" href="./theme.css">
+<script src="./theme.js" defer></script><link rel="stylesheet" href="./references.css?v=63aec40cd002"><script src="./references.js?v=99618d829422" defer></script>
+</head>
+<body style="max-width: 1000px; margin: 0 auto; padding: 0 1em 0 1em;" class="yue">
+<div class="ref-track"><div class="ref-source">
+<div class="top-bar" data-pagefind-ignore>
+<p class="top-bar-link"><a href="./">← 返回目录</a></p>
+<div class="theme-switcher" role="group" aria-label="主题模式" data-pagefind-ignore><button type="button" class="theme-btn" data-theme-option="auto" aria-pressed="false" title="跟随系统主题">自动</button><button type="button" class="theme-btn" data-theme-option="light" aria-pressed="false" title="浅色模式">浅色</button><button type="button" class="theme-btn" data-theme-option="dark" aria-pressed="false" title="深色模式">深色</button></div>
+</div>
+<hr>
+<header>
+<img class="origin_image" src="https://pic1.zhimg.com/v2-0462e44efc13d7ab99f7c40fccf8969a_r.jpg?source=172ae18b"/>
+<h1><a href="https://zhuanlan.zhihu.com/p/277483881" target="_blank" rel="noopener noreferrer">记忆的神经统计模型</a></h1>
+<div class="author">
+<img class="avatar" id="avatar" src="https://pic1.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=172ae18b" />
+<div>
+<h2 rel="author">
+<a href="https://www.zhihu.com/people/L.M.Sherlock" target="_blank" rel="noopener noreferrer">@Thoughts Memo</a>
+</h2>
+<p>学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本</p>
+</div>
+</div>
+<time datetime="2020-11-07T05:22:25">发表于 2020年11月07日</time>
+<p rel="stats"style="color: #999; font-size: 0.9em;">15 👍 / 3 💬</p>
+</header>
+<article data-pagefind-body>
+
+<p data-pid="wrxRmOK6">原文：<a class="wrap external" href="https://supermemo.guru/wiki/Neurostatistical_Model_of_Memory" rel="nofollow noreferrer noopener" target="_blank">Neurostatistical Model of Memory</a></p><h2>概要</h2><p data-pid="yEW7EcvK">记忆的神经统计模型描述了长期记忆形成的基本过程。在该模型中，记忆由四个核心属性来描述：<a class="wrap external" href="https://supermemo.guru/wiki/Stability" rel="nofollow noreferrer noopener" target="_blank">稳定性</a>、<a class="wrap external" href="https://supermemo.guru/wiki/Coherence" rel="nofollow noreferrer noopener" target="_blank">连贯性</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="1" data-text="一致性与连贯性" data-url="https://zhuanlan.zhihu.com/p/264327134">[1]</sup>、<a class="wrap external" href="https://supermemo.guru/wiki/Retrievability" rel="nofollow noreferrer noopener" target="_blank">可提取性</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="2" data-text="记忆可提取性" data-url="https://zhuanlan.zhihu.com/p/559819340">[2]</sup>和<a class="wrap external" href="https://supermemo.guru/wiki/Complexity" rel="nofollow noreferrer noopener" target="_blank">复杂性</a>。</p><h2>由来</h2><p data-pid="kimhZLaP">记忆的神经统计模型是基于从<a class="wrap external" href="https://supermemo.guru/wiki/Algorithm_SM-17" rel="nofollow noreferrer noopener" target="_blank">不同间隔复习计划</a>的记忆效果中得出的长期记忆的统计特性。它将<a class="wrap external" href="https://supermemo.guru/wiki/Two_component_model_of_memory" rel="nofollow noreferrer noopener" target="_blank">记忆的双组分模型</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="3" data-text="记忆的两个组成成分" data-url="https://zhuanlan.zhihu.com/p/179076885">[3]</sup><sup data-draft-node="inline" data-draft-type="reference" data-numero="4" data-text="记忆的双组分模型" data-url="https://zhuanlan.zhihu.com/p/579476637">[4]</sup>扩展到分子解释之外，涉及到记忆的长期属性变化的结构和神经方面。该模型提供了大脑作为<a class="wrap external" href="https://supermemo.guru/wiki/Concept_network" rel="nofollow noreferrer noopener" target="_blank">概念网络</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="5" data-text="概念网络" data-url="https://zhuanlan.zhihu.com/p/266541480">[5]</sup>发挥作用所需的基本功能成分。</p><p data-pid="sfOKVLoM"><b>记忆的神经统计模型解决了可塑性-稳定性的难题。</b></p><h2>新概念<br/></h2><p data-pid="NCwFpHCh">除了<a class="wrap external" href="https://supermemo.guru/wiki/Two_component_model_of_memory" rel="nofollow noreferrer noopener" target="_blank">记忆的双组分模型</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="3" data-text="记忆的两个组成成分" data-url="https://zhuanlan.zhihu.com/p/179076885">[3]</sup>的骨架思想外，该模型的新贡献是：</p><ul><li data-pid="gHcXLkJE">基于神经网络<a class="wrap external" href="https://supermemo.guru/wiki/Interference" rel="nofollow noreferrer noopener" target="_blank">干扰</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="6" data-text="干扰" data-url="https://zhuanlan.zhihu.com/p/269974053">[6]</sup>的<a class="wrap external" href="https://supermemo.guru/wiki/Retrievability" rel="nofollow noreferrer noopener" target="_blank">可提取性</a>统计模型。</li><li data-pid="AsGSyl6g">基于 AMPA 受体的易位、树突棘的生长和睡眠中突触变化的<a class="wrap external" href="https://supermemo.guru/wiki/Stability" rel="nofollow noreferrer noopener" target="_blank">稳定性</a>模型（见：<a class="wrap external" href="https://supermemo.guru/wiki/Two-component_model_of_memory_stability" rel="nofollow noreferrer noopener" target="_blank">记忆稳定性的双组分模型</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="7" data-text="记忆稳定性的两个组成成分" data-url="https://zhuanlan.zhihu.com/p/268782211">[7]</sup>）。</li><li data-pid="Tlm4AXbN">基于清除树枝状丝状体的<a class="wrap external" href="https://supermemo.guru/wiki/Spacing_effect" rel="nofollow noreferrer noopener" target="_blank">间隔效应</a>假设模型（见：<a class="wrap external" href="https://supermemo.guru/wiki/Structural_and_molecular_mechanisms_of_the_spacing_effect" rel="nofollow noreferrer noopener" target="_blank">间隔效应的结构和分子机制</a>）<sup data-draft-node="inline" data-draft-type="reference" data-numero="8" data-text="间隔效应的结构与分子机理" data-url="https://zhuanlan.zhihu.com/p/288609114">[8]</sup>。</li><li data-pid="a1tPN6aF">记忆<a class="wrap external" href="https://supermemo.guru/wiki/Coherence" rel="nofollow noreferrer noopener" target="_blank">连贯性</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="1" data-text="一致性与连贯性" data-url="https://zhuanlan.zhihu.com/p/264327134">[1]</sup>模型(包括<a class="wrap external" href="https://supermemo.guru/wiki/Memory_optimization_in_sleep" rel="nofollow noreferrer noopener" target="_blank">睡眠中的记忆巩固</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="9" data-text="睡眠中的记忆优化" data-url="https://zhuanlan.zhihu.com/p/266856783">[9]</sup>)</li><li data-pid="yqdaGc5l">记忆<a class="wrap external" href="https://supermemo.guru/wiki/Complexity" rel="nofollow noreferrer noopener" target="_blank">复杂性</a>模型</li></ul><h2>学习</h2><p data-pid="zEeR8g-q">根据该模型，学习将导致树突棘标记，插入 <a class="wrap external" href="https://supermemo.guru/wiki/AMPA_receptors_stabilize_the_dendritic_branch" rel="nofollow noreferrer noopener" target="_blank">AMPA 受体</a>，并消除未标记的棘。反向标记可能被用来消除干扰连接。然后，学习将导致树突棘的净损失。此外，<a class="wrap external" href="https://supermemo.guru/wiki/Spacing_effect" rel="nofollow noreferrer noopener" target="_blank">间隔效应</a>可能来自于需要从<a class="wrap external" href="https://supermemo.guru/wiki/Stabilization" rel="nofollow noreferrer noopener" target="_blank">稳定化</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="10" data-text="稳定化" data-url="https://zhuanlan.zhihu.com/p/595158577">[10]</sup>的部位清除树枝状丝状体。丝状突起的探索性生长将是对突触后活动减少的反应。</p><h2>贡献者</h2><p data-pid="g_SC12TT"><a class="wrap external" href="https://supermemo.guru/wiki/Piotr_Wozniak" rel="nofollow noreferrer noopener" target="_blank">Piotr Wozniak</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="11" data-text="彼得 · 沃兹尼亚克" data-url="https://zhuanlan.zhihu.com/p/303204832">[11]</sup>，<a class="wrap external" href="https://supermemo.guru/wiki/George_Zonnios" rel="nofollow noreferrer noopener" target="_blank">George Zonnios</a>（间隔效应），<a class="wrap external" href="https://supermemo.guru/wiki/Darek_Murakowski" rel="nofollow noreferrer noopener" target="_blank">Darek Murakowski</a>，<a class="wrap external" href="https://supermemo.guru/wiki/Janusz_Murakowski" rel="nofollow noreferrer noopener" target="_blank">Janusz Murakowski</a>（记忆的双组分模型），<a class="wrap external" href="https://supermemo.guru/wiki/Edward_Gorzelanczyk" rel="nofollow noreferrer noopener" target="_blank">Edward Gorzelanczyk</a>（分子记忆）。</p>
+<aside class="backlinks" id="backlinks" data-pagefind-ignore><h2>引用本文的内容 <span>20</span></h2><div class="backlink-grid"><a class="backlink" href="./2025182281086576504.html" data-title="31 睡眠中的神经优化" data-author="Jarrett Ye" data-votes="13" data-minutes="36" data-excerpt="更多内容见：记忆的神经统计模型"><div><strong>31 睡眠中的神经优化</strong></div><span>更多内容见：记忆的神经统计模型</span></a><a class="backlink" href="./719375522.html" data-title="特殊教育存在的问题" data-author="Thoughts Memo" data-votes="21" data-minutes="6" data-excerpt="…源于我独特的研究背景。我对教育的兴趣始于 20 世纪 80 年代，那时我在试图提升自己的学习能力（见间隔重复的历史）。这项研究最终催生了长期记忆的双组分模型，以及其更为全面的升级版：记忆的神经统计模型。"><div><strong>特殊教育存在的问题</strong></div><span>…源于我独特的研究背景。我对教育的兴趣始于 20 世纪 80 年代，那时我在试图提升自己的学习能力（见间隔重复的历史）。这项研究最终催生了长期记忆的双组分模型，以及其更为全面的升级版：记忆的神经统计模型。</span></a><a class="backlink" href="./708235908.html" data-title="《糟糕的学习理论：“少教不教”》，作者 Kirschner, Clark 和 Sweller" data-author="Thoughts Memo" data-votes="47" data-minutes="10" data-excerpt="…在机制前，他已经认识到知识本身就是最佳奖励。如今，随着我们对学习内驱力和记忆工作方式的理解，所有的疑虑都烟消云散了。Bruner 的所谓「错误」，难道只因他生活在一个信息闭塞的时代而被「原谅」吗？2016…"><div><strong>《糟糕的学习理论：“少教不教”》，作者 Kirschner, Clark 和 Sweller</strong></div><span>…在机制前，他已经认识到知识本身就是最佳奖励。如今，随着我们对学习内驱力和记忆工作方式的理解，所有的疑虑都烟消云散了。Bruner 的所谓「错误」，难道只因他生活在一个信息闭塞的时代而被「原谅」吗？2016…</span></a><a class="backlink" href="./3213802027.html" data-title="中医终于编入中小学教材了，各位怎么看？" data-author="Thoughts Memo" data-votes="257" data-minutes="10" data-excerpt="诚然，早期学习在人的整个知识谱系内留下深刻的印记。这一事实可以从记忆的神经统计学模型中得出，特别是记忆稳定性的双组分模型。我们在童年时学到的东西通常可以通过塑造在皮层中路由信息的神经图，而真正地铭刻在大脑结构…"><div><strong>中医终于编入中小学教材了，各位怎么看？</strong></div><span>诚然，早期学习在人的整个知识谱系内留下深刻的印记。这一事实可以从记忆的神经统计学模型中得出，特别是记忆稳定性的双组分模型。我们在童年时学到的东西通常可以通过塑造在皮层中路由信息的神经图，而真正地铭刻在大脑结构…</span></a><a class="backlink" href="./642738616.html" data-title="学校课程的政治本质" data-author="Thoughts Memo" data-votes="88" data-minutes="9" data-excerpt="诚然，早期学习在人的整个知识谱系内留下深刻的印记。这一事实可以从记忆的神经统计学模型中得出，特别是记忆稳定性的双组分模型。我们在童年时学到的东西通常可以通过塑造在皮层中路由信息的神经图，而真正地铭刻在大脑结构…"><div><strong>学校课程的政治本质</strong></div><span>诚然，早期学习在人的整个知识谱系内留下深刻的印记。这一事实可以从记忆的神经统计学模型中得出，特别是记忆稳定性的双组分模型。我们在童年时学到的东西通常可以通过塑造在皮层中路由信息的神经图，而真正地铭刻在大脑结构…</span></a><a class="backlink" href="./3094580151.html" data-title="我国拟制定「爱国主义教育法」，包括利用各类资源、设施及平台等开展爱国主义教育等，哪些信息值得关注？" data-author="Thoughts Memo" data-votes="58" data-minutes="11" data-excerpt="诚然，早期学习在人的整个知识谱系內留下深刻的印记。这一事实可以从记忆的神经统计学模型中得出，特别是记忆稳定性的双组分模型。我们在童年时学到的东西通常可以通过塑造在皮层中路由信息的神经图，而真正地铭刻在大脑结构…"><div><strong>我国拟制定「爱国主义教育法」，包括利用各类资源、设施及平台等开展爱国主义教育等，哪些信息值得关注？</strong></div><span>诚然，早期学习在人的整个知识谱系內留下深刻的印记。这一事实可以从记忆的神经统计学模型中得出，特别是记忆稳定性的双组分模型。我们在童年时学到的东西通常可以通过塑造在皮层中路由信息的神经图，而真正地铭刻在大脑结构…</span></a></div><details><summary>其余 14 篇</summary><div class="backlink-grid"><a class="backlink" href="./2969797619.html" data-title="教育应该带有政治属性吗？" data-author="Thoughts Memo" data-votes="48" data-minutes="9" data-excerpt="诚然，早期学习在人的整个知识谱系內留下深刻的印记。这一事实可以从记忆的神经统计学模型中得出，特别是记忆稳定性的双组分模型。我们在童年时学到的东西通常可以通过塑造在皮层中路由信息的神经图，而真正地铭刻在大脑结构…"><div><strong>教育应该带有政治属性吗？</strong></div><span>诚然，早期学习在人的整个知识谱系內留下深刻的印记。这一事实可以从记忆的神经统计学模型中得出，特别是记忆稳定性的双组分模型。我们在童年时学到的东西通常可以通过塑造在皮层中路由信息的神经图，而真正地铭刻在大脑结构…</span></a><a class="backlink" href="./590139877.html" data-title="学校课程本质上是政治性的" data-author="Thoughts Memo" data-votes="1116" data-minutes="11" data-excerpt="诚然，早期学习在人的整个知识谱系內留下深刻的印记。这一事实可以从记忆的神经统计学模型中得出，特别是记忆稳定性的双组分模型。我们在童年时学到的东西通常可以通过塑造在皮层中路由信息的神经图，而真正地铭刻在大脑结构…"><div><strong>学校课程本质上是政治性的</strong></div><span>诚然，早期学习在人的整个知识谱系內留下深刻的印记。这一事实可以从记忆的神经统计学模型中得出，特别是记忆稳定性的双组分模型。我们在童年时学到的东西通常可以通过塑造在皮层中路由信息的神经图，而真正地铭刻在大脑结构…</span></a><a class="backlink" href="./558542113.html" data-title="遗忘" data-author="Jarrett Ye" data-votes="11" data-minutes="1" data-excerpt="记忆的神经统计学模型"><div><strong>遗忘</strong></div><span>记忆的神经统计学模型</span></a><a class="backlink" href="./471760789.html" data-title="13 2005：稳定性增长函数" data-author="Thoughts Memo" data-votes="12" data-minutes="28" data-excerpt="…忆复习的公式。Georgios Zonnios 曾经是一个好奇的 SuperMemo 青少年用户。今天，他是一位教育创新者，也是 SuperMemo 背后的许多创意（包括记忆神经统计模型）的丰富贡献者。他注意到："><div><strong>13 2005：稳定性增长函数</strong></div><span>…忆复习的公式。Georgios Zonnios 曾经是一个好奇的 SuperMemo 青少年用户。今天，他是一位教育创新者，也是 SuperMemo 背后的许多创意（包括记忆神经统计模型）的丰富贡献者。他注意到：</span></a><a class="backlink" href="./456205621.html" data-title="11 1997：启用神经网络" data-author="Thoughts Memo" data-votes="17" data-minutes="34" data-excerpt="…World 开发。沃兹尼亚克在开发最新版本的算法（算法 SM-8）时使用的记忆模型不能被视为对人类长期记忆的最终代数描述。最值得注意的是，突触模式的复杂性和项目难度之间的关系还不太了解。一旦采用神经网络来…"><div><strong>11 1997：启用神经网络</strong></div><span>…World 开发。沃兹尼亚克在开发最新版本的算法（算法 SM-8）时使用的记忆模型不能被视为对人类长期记忆的最终代数描述。最值得注意的是，突触模式的复杂性和项目难度之间的关系还不太了解。一旦采用神经网络来…</span></a><a class="backlink" href="./441532847.html" data-title="08 1991：启用遗忘曲线" data-author="Thoughts Memo" data-votes="16" data-minutes="15" data-excerpt="…alak 梦想研究人工智能，Murakowski 渴望参透量子物理，而我想破解分子层面记忆的秘密。现在回想起来，只要有可喜的成绩单，优秀的标准化考试成绩，以及背景厚实的推荐信，来自东欧国家的研究生在美国是相当受欢迎…"><div><strong>08 1991：启用遗忘曲线</strong></div><span>…alak 梦想研究人工智能，Murakowski 渴望参透量子物理，而我想破解分子层面记忆的秘密。现在回想起来，只要有可喜的成绩单，优秀的标准化考试成绩，以及背景厚实的推荐信，来自东欧国家的研究生在美国是相当受欢迎…</span></a><a class="backlink" href="./310377557.html" data-title="谬误：每个人的遗忘速度相同" data-author="Thoughts Memo" data-votes="22" data-minutes="1" data-excerpt="谬误人们的学习速度不同，但他们的遗忘速度都是一样的。 事实虽然有一些突变可能会影响遗忘率，但在突触层面，遗忘的速度确实基本相同（与你有多聪明无关）。然而，同样是让人学得更快的东西，也能帮助他们忘得更慢。学习和缓慢遗忘的关"><div><strong>谬误：每个人的遗忘速度相同</strong></div><span>谬误人们的学习速度不同，但他们的遗忘速度都是一样的。 事实虽然有一些突变可能会影响遗忘率，但在突触层面，遗忘的速度确实基本相同（与你有多聪明无关）。然而，同样是让人学得更快的东西，也能帮助他们忘得更慢。学习和缓慢遗忘的关</span></a><a class="backlink" href="./1582343122.html" data-title="如何可以快速的记忆自己需要记住的内容？" data-author="Thoughts Memo" data-votes="26" data-minutes="6" data-excerpt="定义学习：将知识投入到记忆中 理解：将知识表现为简单的 连贯模型 引入想要快速记忆，就需要改正记忆习惯，克服对死记硬背的依赖，通过理解和建立联系来加速记忆知识。 另外，可以通过一些工具来辅助，比如 Anki 、Super"><div><strong>如何可以快速的记忆自己需要记住的内容？</strong></div><span>定义学习：将知识投入到记忆中 理解：将知识表现为简单的 连贯模型 引入想要快速记忆，就需要改正记忆习惯，克服对死记硬背的依赖，通过理解和建立联系来加速记忆知识。 另外，可以通过一些工具来辅助，比如 Anki 、Super</span></a><a class="backlink" href="./288609114.html" data-title="间隔效应的结构与分子机理" data-author="Thoughts Memo" data-votes="14" data-minutes="18" data-excerpt="上述推理来自于《记忆的神经统计模型》中所描述的记忆的统计特性。这些数据主要是采用间隔重复算法获得的。记忆的统计特性使我们有可能对大脑概念网络在发育和学习过程中布线时发生的各个分子、细胞和神经现象的相互作用进…"><div><strong>间隔效应的结构与分子机理</strong></div><span>上述推理来自于《记忆的神经统计模型》中所描述的记忆的统计特性。这些数据主要是采用间隔重复算法获得的。记忆的统计特性使我们有可能对大脑概念网络在发育和学习过程中布线时发生的各个分子、细胞和神经现象的相互作用进…</span></a><a class="backlink" href="./269974053.html" data-title="干扰" data-author="Thoughts Memo" data-votes="28" data-minutes="1" data-excerpt="…题之一是过大的容量和过快的速度，导致了一种漏水的学习方法：在这个过程中，新的知识很容易取代旧的知识，从而使学习的效果降到最低。减少干扰可能是建立记忆稳定性的一个重要组成部分，正如记忆的神经统计模型所预测的那样"><div><strong>干扰</strong></div><span>…题之一是过大的容量和过快的速度，导致了一种漏水的学习方法：在这个过程中，新的知识很容易取代旧的知识，从而使学习的效果降到最低。减少干扰可能是建立记忆稳定性的一个重要组成部分，正如记忆的神经统计模型所预测的那样</span></a><a class="backlink" href="./268782211.html" data-title="记忆稳定性的两个组成成分" data-author="Thoughts Memo" data-votes="10" data-minutes="3" data-excerpt="记忆的神经统计模型：结构连接性如何影响长期记忆"><div><strong>记忆稳定性的两个组成成分</strong></div><span>记忆的神经统计模型：结构连接性如何影响长期记忆</span></a><a class="backlink" href="./266541480.html" data-title="概念网络" data-author="Thoughts Memo" data-votes="43" data-minutes="9" data-excerpt="对活动作出反应的记忆稳定化（见：记忆的神经统计模型）"><div><strong>概念网络</strong></div><span>对活动作出反应的记忆稳定化（见：记忆的神经统计模型）</span></a><a class="backlink" href="./265081034.html" data-title="遗忘机制" data-author="Thoughts Memo" data-votes="60" data-minutes="8" data-excerpt="在记忆的神经统计学模型中，我们假设记忆的稳定化和间隔效应都依赖于树突丝状伪足和树突棘的不间断的生命周期。在快速思维过程中经常使用一个有用的概念记忆，可以抑制其树突丝状伪足的生长，使信号流畅…"><div><strong>遗忘机制</strong></div><span>在记忆的神经统计学模型中，我们假设记忆的稳定化和间隔效应都依赖于树突丝状伪足和树突棘的不间断的生命周期。在快速思维过程中经常使用一个有用的概念记忆，可以抑制其树突丝状伪足的生长，使信号流畅…</span></a><a class="backlink" href="./264327134.html" data-title="一致性与连贯性" data-author="Thoughts Memo" data-votes="60" data-minutes="2" data-excerpt="…倾向于有证据支持的知识，而知识本身可能来自不正确的一致模型。高一致性影响稳定性仅仅是因为它最大限度地减少了干扰。根据记忆的神经统计学模型，影响记忆稳定性的主要是记忆连贯性（例如通过睡眠中的巩固）。"><div><strong>一致性与连贯性</strong></div><span>…倾向于有证据支持的知识，而知识本身可能来自不正确的一致模型。高一致性影响稳定性仅仅是因为它最大限度地减少了干扰。根据记忆的神经统计学模型，影响记忆稳定性的主要是记忆连贯性（例如通过睡眠中的巩固）。</span></a></div></details></aside>
+<hr><section data-pagefind-ignore><h2>参考</h2><span id="ref-1">1. 一致性与连贯性 <a href="./264327134.html" target="_blank" rel="noopener noreferrer" data-title="一致性与连贯性" data-author="Thoughts Memo" data-votes="60" data-minutes="2" data-excerpt="一致性（ Consistency ） 记忆一致性 表示记忆中的知识的低矛盾性。不一致性可以通过 干扰 [1]来消除。高 连贯性 有利于一致性。一致性的增加并不一定会导致 真实性 [2]的增加（事实正确性）。 泛化 [3]的定律倾向于有证据支持的知识，而知识本身可能来自不正确的一致 …">站内阅读 ↗</a></span><br><span id="ref-2">2. 记忆可提取性 <a href="./559819340.html" target="_blank" rel="noopener noreferrer" data-title="记忆可提取性" data-author="Jarrett Ye" data-votes="9" data-minutes="2" data-excerpt="记忆可提取性 是对应「记忆时钟」的长期记忆变量。其表示在给定时间 间隔 下的 回忆 [1]概率。在大脑内部，可提取性可能通过再活化过程决定 记忆稳定性 [2]的增长（参见： 间隔效应 [3]）。从表面上看，「记忆时钟」将表现为回忆概率的下降。距离上次复习的时间越长…">站内阅读 ↗</a></span><br><span id="ref-3">3. 记忆的两个组成成分 <a href="./179076885.html" target="_blank" rel="noopener noreferrer" data-title="记忆的两个组成成分|浓缩通俗版" data-author="Thoughts Memo" data-votes="75" data-minutes="3" data-excerpt="完整翻译： 05 1988：记忆的两个组成成分 记忆的两个组成成分多年来，研究者使用记忆强度来反映对信息记忆得有多好，然而一个变量并不足以描述长期记忆的状态。 遗忘是一个概率问题，我们需要用一个变量来衡量记忆后不同时间能够回忆起的概率。 有了回忆概率…">站内阅读 ↗</a></span><br><span id="ref-4">4. 记忆的双组分模型 <a href="./579476637.html" target="_blank" rel="noopener noreferrer" data-title="记忆的双组分模型" data-author="Jarrett Ye" data-votes="9" data-minutes="3" data-excerpt="模型概述长期记忆的双组分模型断言，两个相互独立的变量足以描述人类大脑中 原子记忆 [1]的状态。 稳定性 [2]（S）决定了在未被干扰和未被提取的情况下，记忆可以保持多长时间 可提取性 [3]（R）决定了在给定时刻，记忆可以被提取的概率 生物学功能我们相信，该…">站内阅读 ↗</a></span><br><span id="ref-5">5. 概念网络 <a href="./266541480.html" target="_blank" rel="noopener noreferrer" data-title="概念网络" data-author="Thoughts Memo" data-votes="43" data-minutes="9" data-excerpt="原文： Concept network - supermemo.guru 定义 概念网络 是大脑中的知识网络。网络映射到神经连接。它也映射到大脑中平行、活跃的思想网络。 概念网络 为大脑如何工作提供了一个简单的例子。它们还展示了未来 人工智能 的构建方式。许多科学分支提供了他们自己的…">站内阅读 ↗</a></span><br><span id="ref-6">6. 干扰 <a href="./269974053.html" target="_blank" rel="noopener noreferrer" data-title="干扰" data-author="Thoughts Memo" data-votes="28" data-minutes="1" data-excerpt="干扰是用新的记忆覆盖旧的记忆的过程（追溯性干扰）。它发生在大脑的神经网络中。当旧记忆的 稳定性 较高时，干扰也会导致新记忆难以形成（主动干扰）。干扰是 遗忘 [1][2]的首要原因，也解释了它的 指数性质 。 学校教育 [3][4]的主要问题之一是过大的容量和过快…">站内阅读 ↗</a></span><br><span id="ref-7">7. 记忆稳定性的两个组成成分 <a href="./268782211.html" target="_blank" rel="noopener noreferrer" data-title="记忆稳定性的两个组成成分" data-author="Thoughts Memo" data-votes="10" data-minutes="3" data-excerpt="原文： https:// supermemo.guru/wiki/Two -component_model_of_memory_stability 译者注：本文是记忆的两个组成成分中的记忆稳定性的深入研究，需要前置知识： 叶峻峣：记忆的两个组成成分|浓缩通俗版 记忆的双组分模型长期记忆有两个基本变量： 稳定性 和 可提取性 [1](见: 长期记忆的双组分模…">站内阅读 ↗</a></span><br><span id="ref-8">8. 间隔效应的结构与分子机理 <a href="./288609114.html" target="_blank" rel="noopener noreferrer" data-title="间隔效应的结构与分子机理" data-author="Thoughts Memo" data-votes="14" data-minutes="18" data-excerpt="原文： Structural and molecular mechanisms of the spacing effect Outline New memories form as new synaptic connections. When memories are in use, they may undergo stabilization [1] b…">站内阅读 ↗</a></span><br><span id="ref-9">9. 睡眠中的记忆优化 <a href="./266856783.html" target="_blank" rel="noopener noreferrer" data-title="睡眠中的记忆优化" data-author="Thoughts Memo" data-votes="51" data-minutes="1" data-excerpt="在夜晚的睡眠过程中，记忆会被削弱、强化、形成、删除或移动。这些过程有助于提高记忆的质量。记忆应该变得更简单，更持久(即不容易受到 干扰 [1])，适用于更多的情况(即变得更普适)，或被遗忘(如果不是太相关)。学习、创造力和记忆优化的过程与 自然创造力周期 …">站内阅读 ↗</a></span><br><span id="ref-10">10. 稳定化 <a href="./595158577.html" target="_blank" rel="noopener noreferrer" data-title="稳定化" data-author="Jarrett Ye" data-votes="8" data-minutes="6" data-excerpt="记忆稳定化 （缩写为 SInc ，即 stability increase ）是指由记忆提取（例如， 复习 [1]）引起的 记忆稳定性 [2]增长。 稳定化 可能也是睡眠 记忆优化 [3]的结果。 稳定性 [2]越高， 复习 [1]时的 稳定性增长 越慢（参见： 稳定化衰减 ）。顾名思义，记忆会在长期贮存中趋于「…">站内阅读 ↗</a></span><br><span id="ref-11">11. 彼得 · 沃兹尼亚克 <a href="./303204832.html" target="_blank" rel="noopener noreferrer" data-title="彼得 · 沃兹尼亚克" data-author="Thoughts Memo" data-votes="70" data-minutes="8" data-excerpt="原文： Piotr Wozniak - supermemo.guru 联系方式电子邮件地址：woz2020@supermemo.org (见：道歉) 如果你看到 我的文字 有错误，请告诉我。目前的研究兴趣 长期记忆的双组分模型 [1]的分子和神经相关性 在学习和 遗忘 [2]的过程中建立记忆的 稳定性 [3]和 可提取性 [4…">站内阅读 ↗</a></span></section>
+<hr>
+<div class="column" style="margin: 1em 0; padding: 0.5em 1em; border: 2px solid #999; border-radius: 5px;" data-pagefind-ignore>
+<h2>专栏：间隔重复 &amp; 注意力管理</h2>
+<p></p>
+</div>
+<hr>
+<p data-pagefind-ignore><a href="./">← 返回目录</a></p>
+</article>
+<footer>
+<p style="color: #999; font-size: 0.85em; text-align: center; margin-top: 2em;">
+本页面由 <a href="https://github.com/L-M-Sherlock/ZhiHuArchive" target="_blank" rel="noopener noreferrer">ZhiHuArchive</a> 渲染，模板参考 <a href="https://github.com/frostming/fxzhihu" target="_blank" rel="noopener noreferrer">FxZhihu</a>。
+</p>
+</footer>
+<script src="https://giscus.app/client.js"
+data-repo="L-M-Sherlock/ZhiHuArchive"
+data-repo-id="MDEwOlJlcG9zaXRvcnkzNDk5NDE0MzM="
+data-category="Announcements"
+data-category-id="DIC_kwDOFNuuuc4Ck92x"
+data-mapping="title"
+data-strict="0"
+data-reactions-enabled="1"
+data-emit-metadata="0"
+data-input-position="top"
+data-theme="preferred_color_scheme"
+data-lang="zh-CN"
+data-loading="lazy"
+crossorigin="anonymous"
+async>
+</script>
+</div></div>
+</body>
+</html>

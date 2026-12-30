@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<title>Anki 制卡对复习记忆效率的影响分析 | ZhiHu Archive</title>
+<meta charset="UTF-8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Anki 制卡对复习记忆效率的影响分析 | ZhiHu Archive">
+<meta property="og:site_name" content="ZhiHu Archive for Thoughts Memo">
+<meta property="og:url" content="https://l-m-sherlock.github.io/ZhiHuArchive/346463057.html">
+<meta property="og:image" content="https://pica.zhimg.com/v2-57bbe8c427bb90bbe81876c1451dc090_720w.jpg?source=172ae18b">
+<meta property="og:description" content="要简单地解释 Anki 中制卡与复习之间的关系，可以将制卡看作编码记忆的过程。编码越精细，后续的复习就会越轻松 [1]。当然，长期以来，我们并没有对这一影响做详尽的分析。本期我们将引入之前所提及的记忆模型，将制卡对复习的影响量化，让大家直观地感受到…">
+<meta name="description" content="要简单地解释 Anki 中制卡与复习之间的关系，可以将制卡看作编码记忆的过程。编码越精细，后续的复习就会越轻松 [1]。当然，长期以来，我们并没有对这一影响做详尽的分析。本期我们将引入之前所提及的记忆模型，将制卡对复习的影响量化，让大家直观地感受到…">
+<meta data-pagefind-meta="title" content="Anki 制卡对复习记忆效率的影响分析">
+<meta data-pagefind-meta="image" content="https://pica.zhimg.com/v2-57bbe8c427bb90bbe81876c1451dc090_720w.jpg?source=172ae18b">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Anki 制卡对复习记忆效率的影响分析 | ZhiHu Archive">
+<meta name="twitter:description" content="要简单地解释 Anki 中制卡与复习之间的关系，可以将制卡看作编码记忆的过程。编码越精细，后续的复习就会越轻松 [1]。当然，长期以来，我们并没有对这一影响做详尽的分析。本期我们将引入之前所提及的记忆模型，将制卡对复习的影响量化，让大家直观地感受到…">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+<meta name="google-site-verification" content="U7ZAFUgGNK60mmMqaRygg5vy-k8pwbPbDFXNjDCu7Xk" />
+<link rel="canonical" href="https://l-m-sherlock.github.io/ZhiHuArchive/346463057.html">
+<link rel="alternate" type="application/rss+xml" title="ZhiHu Archive for Thoughts Memo" href="https://l-m-sherlock.github.io/ZhiHuArchive/feed.xml">
+<link rel="stylesheet" href="https://gcore.jsdelivr.net/npm/yue.css@0.4.0/yue.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Anki 制卡对复习记忆效率的影响分析","description":"要简单地解释 Anki 中制卡与复习之间的关系，可以将制卡看作编码记忆的过程。编码越精细，后续的复习就会越轻松 [1]。当然，长期以来，我们并没有对这一影响做详尽的分析。本期我们将引入之前所提及的记忆模型，将制卡对复习的影响量化，让大家直观地感受到…","author":{"@type":"Person","name":"Thoughts Memo","url":"https://www.zhihu.com/people/L.M.Sherlock"},"datePublished":"2021-01-23T15:50:06+08:00","dateModified":"2021-01-23T15:50:06+08:00","mainEntityOfPage":{"@type":"WebPage","@id":"https://l-m-sherlock.github.io/ZhiHuArchive/346463057.html"},"url":"https://l-m-sherlock.github.io/ZhiHuArchive/346463057.html","isPartOf":{"@type":"WebSite","name":"ZhiHu Archive for Thoughts Memo","url":"https://l-m-sherlock.github.io/ZhiHuArchive/"},"image":["https://pica.zhimg.com/v2-57bbe8c427bb90bbe81876c1451dc090_720w.jpg?source=172ae18b"]}</script>
+<script>
+const redirect = false;
+if (redirect) {
+window.location.replace("https://zhuanlan.zhihu.com/p/346463057");
+}
+</script>
+<style>
+.origin_image {
+width: 100%;
+}
+figure {
+margin: 1.4em 0;
+}
+figure img {
+width: 100%;
+}
+img {
+vertical-align: middle;
+}
+.author {
+display: flex;
+gap: 1em;
+align-items: center;
+}
+#avatar {
+width: 100px;
+height: 100px;
+}
+.author > div {
+flex: 1;
+}
+a {
+color: #2563eb;
+text-decoration: none;
+border-bottom: 1px solid rgba(37, 99, 235, 0.3);
+border-radius: 4px;
+padding: 0 0.1em;
+transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+a:hover,
+a:focus-visible {
+color: #1d4ed8;
+border-bottom-color: rgba(29, 78, 216, 0.6);
+background-color: rgba(37, 99, 235, 0.08);
+}
+a:focus-visible {
+outline: none;
+box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25);
+}
+a[data-draft-type="link-card"] {
+display: block;
+border-bottom: none;
+text-decoration: underline;
+text-decoration-color: rgba(37, 99, 235, 0.3);
+padding: 0;
+background: none;
+}
+.references {
+font-size: 0.85em;
+}
+.formula-display {
+display: block;
+text-align: center;
+}
+.archive-restoration-notice {
+margin: 1.25em 0;
+padding: 0.75em 1em;
+border-left: 4px solid #ea580c;
+background: #fff7ed;
+color: #7c2d12;
+}
+.archive-restoration-notice p {
+margin: 0.35em 0 0;
+}
+.archive-restored-content {
+padding-left: 0.85em;
+border-left: 4px solid #f97316;
+background: #fff7ed;
+}
+</style>
+<script>(function(){var k='zhihu-archive-theme',p='auto';try{var s=localStorage.getItem(k);if(s==='light'||s==='dark'||s==='auto')p=s;}catch(e){}var d=p==='dark'||(p==='auto'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);var r=document.documentElement;r.dataset.theme=d?'dark':'light';r.dataset.themePref=p;})();</script>
+<link rel="stylesheet" href="./theme.css">
+<script src="./theme.js" defer></script><link rel="stylesheet" href="./references.css?v=63aec40cd002"><script src="./references.js?v=99618d829422" defer></script>
+</head>
+<body style="max-width: 1000px; margin: 0 auto; padding: 0 1em 0 1em;" class="yue">
+<div class="ref-track"><div class="ref-source">
+<div class="top-bar" data-pagefind-ignore>
+<p class="top-bar-link"><a href="./">← 返回目录</a></p>
+<div class="theme-switcher" role="group" aria-label="主题模式" data-pagefind-ignore><button type="button" class="theme-btn" data-theme-option="auto" aria-pressed="false" title="跟随系统主题">自动</button><button type="button" class="theme-btn" data-theme-option="light" aria-pressed="false" title="浅色模式">浅色</button><button type="button" class="theme-btn" data-theme-option="dark" aria-pressed="false" title="深色模式">深色</button></div>
+</div>
+<hr>
+<header>
+<img class="origin_image" src="https://pica.zhimg.com/v2-57bbe8c427bb90bbe81876c1451dc090_720w.jpg?source=172ae18b"/>
+<h1><a href="https://zhuanlan.zhihu.com/p/346463057" target="_blank" rel="noopener noreferrer">Anki 制卡对复习记忆效率的影响分析</a></h1>
+<div class="author">
+<img class="avatar" id="avatar" src="https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=172ae18b" />
+<div>
+<h2 rel="author">
+<a href="https://www.zhihu.com/people/L.M.Sherlock" target="_blank" rel="noopener noreferrer">@Thoughts Memo</a>
+</h2>
+<p>学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本</p>
+</div>
+</div>
+<time datetime="2021-01-23T07:50:06">发表于 2021年01月23日</time>
+<p rel="stats"style="color: #999; font-size: 0.9em;">45 👍 / 5 💬</p>
+</header>
+<article data-pagefind-body>
+
+<p data-pid="ovFeCAGG">要简单地解释 Anki 中制卡与复习之间的关系，可以将制卡看作编码记忆的过程。编码越精细，后续的复习就会越轻松<sup data-draft-node="inline" data-draft-type="reference" data-numero="1" data-text="记忆研究者反复发现对记忆的编码越精细，记忆也就会更持久。精细的编码本身就相当于你构造的联系的丰富程度。" data-url="https://zhuanlan.zhihu.com/p/65131722">[1]</sup>。当然，长期以来，我们并没有对这一影响做详尽的分析。本期我们将引入之前所提及的记忆模型，将制卡对复习的影响量化，让大家直观地感受到制卡的重要性。</p><p data-pid="E1K5iW43">为了让大家更清楚地看到制卡与复习效率的关系，我用 Python 编写了一个简单的复习模拟器，输出一些模拟结果的可视化图像供大家参考。</p><p data-pid="B_MfoPSI">模拟脚本地址：</p><a class="external" data-draft-node="block" data-draft-type="link-card" href="https://github.com/L-M-Sherlock/space_repetition_simulators" rel="nofollow noreferrer noopener" target="_blank"><span class="invisible">https://</span><span class="visible">github.com/L-M-Sherlock</span><span class="invisible">/space_repetition_simulators</span><span class="ellipsis"></span></a><h2>模拟条件</h2><ul><li data-pid="JzNHrXi3">间隔系数：2.5</li><li data-pid="cIupxEJR">保留率：0.9</li><li data-pid="4KBLlXK0">初始间隔：1</li><li data-pid="fNYRj6UK">新卡片总量：10000</li><li data-pid="69DUdpLN">每日新卡片上限：50</li><li data-pid="OLcipbpG">每日复习上限：不限</li><li data-pid="RRulyJ_N">模拟周期：300 天</li></ul><h2>基准情况</h2><p data-pid="l-e_o9MF">我们先以 Anki 算法的默认参数作为基准，假设一个人的制卡水平一般，那么他的复习过程会近似于 Anki 默认的复习规划。</p><p data-pid="pi42nfNB">每日的复习量模拟如下：</p><figure data-size="normal"><img class="origin_image zh-lightbox-thumb" data-caption="" data-original="https://pic2.zhimg.com/v2-325583b6332e11569dc9bd5b1bcdcb55_r.jpg" data-original-token="v2-9a052aaebabf967448818bd1fc8e6c19" data-rawheight="480" data-rawwidth="640" data-size="normal" src="https://pic2.zhimg.com/v2-325583b6332e11569dc9bd5b1bcdcb55_1440w.jpg" width="640"/></figure><ul><li data-pid="Bw99ZWCl">总重复次数：88515</li><li data-pid="W0JCVFlh">平均每日重复次数：295</li></ul><h2>制卡水平</h2><p data-pid="l1QxOfrU">以上图为基准，我们就可以根据制卡水平来调整模拟参数，从而对比不同学习者的复习效率。</p><p data-pid="6cGtFEm1">什么？怎么判断制卡水平？这个看起来很难量化，但是只要我们从复习行为的角度来看，就能将制卡水平转换为记忆稳定性的初始值<sup data-draft-node="inline" data-draft-type="reference" data-numero="2" data-text="记忆稳定性是指一批记忆在一次复习后遗忘率达到 10% 所需的时间。" data-url="https://zhuanlan.zhihu.com/p/343115387">[2]</sup><sup data-draft-node="inline" data-draft-type="reference" data-numero="3" data-text="值得注意的是，随着复习的早期进行，稳定性往往急剧增加，并且在几十年后接近极低的稳定性增长水平。这可以解释为这样一个事实，即记忆在个体的整体知识结构中找到了自己的位置，获得了高度的稳定性" data-url="https://zhuanlan.zhihu.com/p/268782211">[3]</sup>。</p><p data-pid="oveC8VXp">怎么理解呢？这里就需要看看 SuperMemo 的做法了。SuperMemo 会根据学习者的复习反馈，逐步调整间隔，保证每次复习都是发生在回忆概率为 90% 的时刻。那么只要我们看看第一个间隔的长度，就能知道记忆稳定性的初始值。而我们不断复习的目标，实际上就是不断提高记忆稳定性。记忆稳定性的初始值高，就相当于领先在起跑线上。</p><p data-pid="r1kErf52">好了，废话不多说，先看看我自己用 SuperMemo 这几个月来，SuperMemo 算法估计的第一个间隔长度吧：</p><figure data-size="normal"><img class="origin_image zh-lightbox-thumb" data-caption="" data-original="https://picx.zhimg.com/v2-965ccc82ff6902a0024bdabce601c319_r.jpg" data-original-token="v2-4747cd51cff9d9854a6bcdb51af40175" data-rawheight="972" data-rawwidth="1512" data-size="normal" src="https://picx.zhimg.com/v2-965ccc82ff6902a0024bdabce601c319_1440w.jpg" width="1512"/></figure><p data-pid="1qXx1lpT">8.2 约等于 8，也就是说我复习的第一个间隔是 8 天。如果在 Anki 中，新卡片的毕业间隔是 1 天，即使是简单间隔也有 3 天<sup data-draft-node="inline" data-draft-type="reference" data-numero="4" data-text="毕业间隔：学习新卡片后连续选择【一般】的间隔；  简单间隔：学习新卡片后选择【简单】的间隔；" data-url="https://zhuanlan.zhihu.com/p/42921090">[4]</sup>。让我们看看如果记忆稳定的初值为 8，模拟的结果如何：</p><figure data-size="normal"><img class="origin_image zh-lightbox-thumb" data-caption="" data-original="https://pic4.zhimg.com/v2-99bca30459e11587008258b2514c7101_r.jpg" data-original-token="v2-2c53304a6e77d7c00bb68f7375dab25b" data-rawheight="480" data-rawwidth="640" data-size="normal" src="https://pic4.zhimg.com/v2-99bca30459e11587008258b2514c7101_1440w.jpg" width="640"/></figure><ul><li data-pid="kosudJcl">总重复次数：62130</li><li data-pid="vb-Y6fvA">平均每日重复次数：207</li></ul><p data-pid="7daRVtfm">比基准情况整整少了 1/3，而基准情况其实已经比一些批量制卡要好上不少了。</p><p data-pid="w0kOfcS-">如果卡片做的差一点（大段文字直接糊上去、批量制卡等等），每天的保留率都达不到 90%，那么模拟的结果可能是：</p><figure data-size="normal"><img class="origin_image zh-lightbox-thumb" data-caption="" data-original="https://pic1.zhimg.com/v2-991ab38986dc0c6fba0c2e94b8b866b2_r.jpg" data-original-token="v2-d712ce84a482ac3bbd1505313680581b" data-rawheight="480" data-rawwidth="640" data-size="normal" src="https://pic1.zhimg.com/v2-991ab38986dc0c6fba0c2e94b8b866b2_1440w.jpg" width="640"/></figure><ul><li data-pid="SYKfnxBA">总重复次数：120123</li><li data-pid="aOTLGmL5">平均每日重复次数：400</li></ul><p data-pid="hcjvbwax">比基准情况多了 1/3，更是比我的模拟结果多了整整一倍。由此可见，不同的制卡习惯所造成复习过程的差异可能会很大。</p><p data-pid="ixN4rb0Z">另外，本模拟没有考虑每次复习的回忆时间。从直觉上来说，下功夫做的卡片回忆起来更快，那么好好制卡的效率就更高了。</p><h2>进一步阅读</h2><p data-pid="tKu_O12C">本期重点论述了制卡对复习效率的重要影响，建议大家制卡时多下功夫。关于如何制卡，以前写过/翻译过很多相关文章，我整理了一个收藏夹，方便大家查阅：<a class="internal" href="https://www.zhihu.com/collection/614280525" rel="noopener noreferrer" target="_blank">制卡原则与知识表述</a>本期重点论述了制卡对复习效率的重要影响，建议大家制卡时多下功夫。关于如何制卡，以前写过/翻译过很多相关文章，我整理了一个收藏夹，方便大家查阅：</p><a class="internal" data-draft-node="block" data-draft-type="link-card" href="https://www.zhihu.com/collection/614280525" rel="noopener noreferrer" target="_blank">制卡原则与知识表述</a><p></p>
+<aside class="backlinks" id="backlinks" data-pagefind-ignore><h2>引用本文的内容 <span>10</span></h2><div class="backlink-grid"><a class="backlink" href="./2016796179850085860.html" data-title="如何在一到两年之内成为某个领域的专家？" data-author="Thoughts Memo" data-votes="2617" data-minutes="20" data-excerpt="…2021 年年初编写了间隔重复模拟器，然后模拟各种策略的记忆情况，验证策略的效果。首先我对复习过程做了诸多约束，比如固定每天的记忆总量，固定模拟时间跨度等等。然后以模拟结束后的记忆总量来衡量策略的效果。…"><div><strong>如何在一到两年之内成为某个领域的专家？</strong></div><span>…2021 年年初编写了间隔重复模拟器，然后模拟各种策略的记忆情况，验证策略的效果。首先我对复习过程做了诸多约束，比如固定每天的记忆总量，固定模拟时间跨度等等。然后以模拟结束后的记忆总量来衡量策略的效果。…</span></a><a class="backlink" href="./7848446713.html" data-title="如何找到愿意为之付出一生的研究事业？" data-author="Thoughts Memo" data-votes="806" data-minutes="18" data-excerpt="…2021 年年初编写了间隔重复模拟器，然后模拟各种策略的记忆情况，验证策略的效果。首先我对复习过程做了诸多约束，比如固定每天的记忆总量，固定模拟时间跨度等等。然后以模拟结束后的记忆总量来衡量策略的效果。…"><div><strong>如何找到愿意为之付出一生的研究事业？</strong></div><span>…2021 年年初编写了间隔重复模拟器，然后模拟各种策略的记忆情况，验证策略的效果。首先我对复习过程做了诸多约束，比如固定每天的记忆总量，固定模拟时间跨度等等。然后以模拟结束后的记忆总量来衡量策略的效果。…</span></a><a class="backlink" href="./3179996157.html" data-title="心理学是如何研究记忆的？" data-author="Thoughts Memo" data-votes="88" data-minutes="17" data-excerpt="…在 2021 年年初编写了间隔重复模拟器，然后模拟各种策略的记忆情况，验证策略的效果。首先我对复习过程做了诸多约束，比如固定每天的记忆总量，固定模拟时间跨度等等。然后以模拟结束后的记忆总量来衡量策略的效果。其…"><div><strong>心理学是如何研究记忆的？</strong></div><span>…在 2021 年年初编写了间隔重复模拟器，然后模拟各种策略的记忆情况，验证策略的效果。首先我对复习过程做了诸多约束，比如固定每天的记忆总量，固定模拟时间跨度等等。然后以模拟结束后的记忆总量来衡量策略的效果。其…</span></a><a class="backlink" href="./2766306560.html" data-title="为什么有的计算机本科生就能发表顶会，但是许多博士生还是一篇都没有？" data-author="Thoughts Memo" data-votes="3810" data-minutes="18" data-excerpt="…2021 年年初编写了间隔重复模拟器，然后模拟各种策略的记忆情况，验证策略的效果。首先我对复习过程做了诸多约束，比如固定每天的记忆总量，固定模拟时间跨度等等。然后以模拟结束后的记忆总量来衡量策略的效果。…"><div><strong>为什么有的计算机本科生就能发表顶会，但是许多博士生还是一篇都没有？</strong></div><span>…2021 年年初编写了间隔重复模拟器，然后模拟各种策略的记忆情况，验证策略的效果。首先我对复习过程做了诸多约束，比如固定每天的记忆总量，固定模拟时间跨度等等。然后以模拟结束后的记忆总量来衡量策略的效果。…</span></a><a class="backlink" href="./561539418.html" data-title="间隔重复记忆算法研究资源汇总" data-author="Thoughts Memo" data-votes="131" data-minutes="7" data-excerpt="离上次写间隔重复记忆算法研究的入门教程《 间隔重复记忆算法：e 天内，从入门到入土。 》已经过去半个多月了，不知道读者朋友们入门间隔重复记忆算法了吗？这次就主要分享一下我在研究过程[1]中用到的资源和阅读过的文献，帮助这"><div><strong>间隔重复记忆算法研究资源汇总</strong></div><span>离上次写间隔重复记忆算法研究的入门教程《 间隔重复记忆算法：e 天内，从入门到入土。 》已经过去半个多月了，不知道读者朋友们入门间隔重复记忆算法了吗？这次就主要分享一下我在研究过程[1]中用到的资源和阅读过的文献，帮助这</span></a><a class="backlink" href="./543325359.html" data-title="我是如何在本科期间发表顶会论文的？（内含开源代码和数据集）" data-author="Thoughts Memo" data-votes="2484" data-minutes="19" data-excerpt="…在 2021 年年初编写了间隔重复模拟器，然后模拟各种策略的记忆情况，验证策略的效果。首先我对复习过程做了诸多约束，比如固定每天的记忆总量，固定模拟时间跨度等等。然后以模拟结束后的记忆总量来衡量策略的效果。其…"><div><strong>我是如何在本科期间发表顶会论文的？（内含开源代码和数据集）</strong></div><span>…在 2021 年年初编写了间隔重复模拟器，然后模拟各种策略的记忆情况，验证策略的效果。首先我对复习过程做了诸多约束，比如固定每天的记忆总量，固定模拟时间跨度等等。然后以模拟结束后的记忆总量来衡量策略的效果。其…</span></a></div><details><summary>其余 4 篇</summary><div class="backlink-grid"><a class="backlink" href="./2305757720.html" data-title="软件anki默认安排的遗忘曲线学习时间正确吗？时间会不会跳的太快了？" data-author="Thoughts Memo" data-votes="25" data-minutes="1" data-excerpt="Anki 的算法是基于 SM-2 修改的，其详细介绍可以参考： [文章: 04 1987 SuperMemo 1.0: 日志] 其中，SM-2 的第二个间隔是 6 天，是 Anki 3 天的两倍。而且 SM-2 算法不是"><div><strong>软件anki默认安排的遗忘曲线学习时间正确吗？时间会不会跳的太快了？</strong></div><span>Anki 的算法是基于 SM-2 修改的，其详细介绍可以参考： [文章: 04 1987 SuperMemo 1.0: 日志] 其中，SM-2 的第二个间隔是 6 天，是 Anki 3 天的两倍。而且 SM-2 算法不是</span></a><a class="backlink" href="./2274688121.html" data-title="Anki 版本 ⁨2.1.49  怎么设置卡牌组的【选项】？" data-author="Thoughts Memo" data-votes="6" data-minutes="1" data-excerpt="唉，Anki 参数越来越复杂了，挺头秃的。但是题主你有认真看每个参数的介绍么？这个介绍是我翻译的，应该还算清楚： [图片] 具体如何设置，有两种思路： 算法调参派：追求最完美的参数，将记忆效率最大化筛选牌组派：管它什么参"><div><strong>Anki 版本 ⁨2.1.49  怎么设置卡牌组的【选项】？</strong></div><span>唉，Anki 参数越来越复杂了，挺头秃的。但是题主你有认真看每个参数的介绍么？这个介绍是我翻译的，应该还算清楚： [图片] 具体如何设置，有两种思路： 算法调参派：追求最完美的参数，将记忆效率最大化筛选牌组派：管它什么参</span></a><a class="backlink" href="./2263327099.html" data-title="anki。如果有500道题要背，30天后考试，请问学习设置每天新卡和复习卡该设置什么数量比较合适？" data-author="Thoughts Memo" data-votes="13" data-minutes="1" data-excerpt="虽然我真的很想给你一个具体设置，但是没有一个设置是适合所有人、所有材料的。 假如你按照 Anki 的算法复习，遗忘率只有 10%，你每天学 50 张新卡，一共学 500 张，并且 Anki 安排多少复习你就复习多少，那么"><div><strong>anki。如果有500道题要背，30天后考试，请问学习设置每天新卡和复习卡该设置什么数量比较合适？</strong></div><span>虽然我真的很想给你一个具体设置，但是没有一个设置是适合所有人、所有材料的。 假如你按照 Anki 的算法复习，遗忘率只有 10%，你每天学 50 张新卡，一共学 500 张，并且 Anki 安排多少复习你就复习多少，那么</span></a><a class="backlink" href="./1788784366.html" data-title="Anki。iOS 手机端使用?" data-author="Thoughts Memo" data-votes="8" data-minutes="1" data-excerpt="想要改算法参数，首先你得先知道你在改什么： [文章: Anki 算法与术语浅谈] 另外，看到题主一张卡片内容如此之处，我觉得可能算法调得再好也没有用。建议题主了解一下怎样做出容易记忆的卡片： [文章: Anki高考的20"><div><strong>Anki。iOS 手机端使用?</strong></div><span>想要改算法参数，首先你得先知道你在改什么： [文章: Anki 算法与术语浅谈] 另外，看到题主一张卡片内容如此之处，我觉得可能算法调得再好也没有用。建议题主了解一下怎样做出容易记忆的卡片： [文章: Anki高考的20</span></a></div></details></aside>
+<hr><section data-pagefind-ignore><h2>参考</h2><span id="ref-1">1. 记忆研究者反复发现对记忆的编码越精细，记忆也就会更持久。精细的编码本身就相当于你构造的联系的丰富程度。 <a href="https://zhuanlan.zhihu.com/p/65131722" target="_blank" rel="noopener noreferrer">https://zhuanlan.zhihu.com/p/65131722</a></span><br><span id="ref-2">2. 记忆稳定性是指一批记忆在一次复习后遗忘率达到 10% 所需的时间。 <a href="./343115387.html" target="_blank" rel="noopener noreferrer" data-title="从一个记忆伪概念，到记忆研究的难题。" data-author="Thoughts Memo" data-votes="32" data-minutes="5" data-excerpt="引入读者朋友们，我回来啦！最近整理记忆研究和相关产品，有了一些思考，想要分享给大家。 本来想要系统地介绍一下记忆研究，但是由于内容过于枯燥，还有不少数学公式，大家可能不会喜欢。 所以，本文就从一个常见的记忆「伪概念」说起，把记忆研究的相关内…">站内阅读 ↗</a></span><br><span id="ref-3">3. 值得注意的是，随着复习的早期进行，稳定性往往急剧增加，并且在几十年后接近极低的稳定性增长水平。这可以解释为这样一个事实，即记忆在个体的整体知识结构中找到了自己的位置，获得了高度的稳定性 <a href="./268782211.html" target="_blank" rel="noopener noreferrer" data-title="记忆稳定性的两个组成成分" data-author="Thoughts Memo" data-votes="10" data-minutes="3" data-excerpt="原文： https:// supermemo.guru/wiki/Two -component_model_of_memory_stability 译者注：本文是记忆的两个组成成分中的记忆稳定性的深入研究，需要前置知识： 叶峻峣：记忆的两个组成成分|浓缩通俗版 记忆的双组分模型长期记忆有两个基本变量： 稳定性 和 可提取性 [1](见: 长期记忆的双组分模…">站内阅读 ↗</a></span><br><span id="ref-4">4. 毕业间隔：学习新卡片后连续选择【一般】的间隔；  简单间隔：学习新卡片后选择【简单】的间隔； <a href="./42921090.html" target="_blank" rel="noopener noreferrer" data-title="Anki 算法与术语浅谈" data-author="Thoughts Memo" data-votes="203" data-minutes="3" data-excerpt="已收录于 「一周年」专栏整理 直奔主题！先拿三个图来展示一下 19/08/19 补充：新卡片-步伐：第一个数字是学习新卡片选择【重来】的间隔，1 表示重来的间隔是 1 分钟，即一分钟后会重新出现。后面的数字是学习新卡片时选择【一般】的间隔， 5 10 表示第一次间…">站内阅读 ↗</a></span></section>
+<hr>
+<div class="column" style="margin: 1em 0; padding: 0.5em 1em; border: 2px solid #999; border-radius: 5px;" data-pagefind-ignore>
+<h2>专栏：学委叶哥的随笔</h2>
+<p></p>
+</div>
+<hr>
+<p data-pagefind-ignore><a href="./">← 返回目录</a></p>
+</article>
+<footer>
+<p style="color: #999; font-size: 0.85em; text-align: center; margin-top: 2em;">
+本页面由 <a href="https://github.com/L-M-Sherlock/ZhiHuArchive" target="_blank" rel="noopener noreferrer">ZhiHuArchive</a> 渲染，模板参考 <a href="https://github.com/frostming/fxzhihu" target="_blank" rel="noopener noreferrer">FxZhihu</a>。
+</p>
+</footer>
+<script src="https://giscus.app/client.js"
+data-repo="L-M-Sherlock/ZhiHuArchive"
+data-repo-id="MDEwOlJlcG9zaXRvcnkzNDk5NDE0MzM="
+data-category="Announcements"
+data-category-id="DIC_kwDOFNuuuc4Ck92x"
+data-mapping="title"
+data-strict="0"
+data-reactions-enabled="1"
+data-emit-metadata="0"
+data-input-position="top"
+data-theme="preferred_color_scheme"
+data-lang="zh-CN"
+data-loading="lazy"
+crossorigin="anonymous"
+async>
+</script>
+</div></div>
+</body>
+</html>

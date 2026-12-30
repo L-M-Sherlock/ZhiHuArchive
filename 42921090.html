@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<title>Anki 算法与术语浅谈 | ZhiHu Archive</title>
+<meta charset="UTF-8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Anki 算法与术语浅谈 | ZhiHu Archive">
+<meta property="og:site_name" content="ZhiHu Archive for Thoughts Memo">
+<meta property="og:url" content="https://l-m-sherlock.github.io/ZhiHuArchive/42921090.html">
+<meta property="og:image" content="https://picx.zhimg.com/v2-75cbe90ad0adb828b95624e2460d273f_720w.jpg?source=172ae18b">
+<meta property="og:description" content="已收录于 「一周年」专栏整理 直奔主题！先拿三个图来展示一下 19/08/19 补充：新卡片-步伐：第一个数字是学习新卡片选择【重来】的间隔，1 表示重来的间隔是 1 分钟，即一分钟后会重新出现。后面的数字是学习新卡片时选择【一般】的间隔， 5 10 表示第一次间…">
+<meta name="description" content="已收录于 「一周年」专栏整理 直奔主题！先拿三个图来展示一下 19/08/19 补充：新卡片-步伐：第一个数字是学习新卡片选择【重来】的间隔，1 表示重来的间隔是 1 分钟，即一分钟后会重新出现。后面的数字是学习新卡片时选择【一般】的间隔， 5 10 表示第一次间…">
+<meta data-pagefind-meta="title" content="Anki 算法与术语浅谈">
+<meta data-pagefind-meta="image" content="https://picx.zhimg.com/v2-75cbe90ad0adb828b95624e2460d273f_720w.jpg?source=172ae18b">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Anki 算法与术语浅谈 | ZhiHu Archive">
+<meta name="twitter:description" content="已收录于 「一周年」专栏整理 直奔主题！先拿三个图来展示一下 19/08/19 补充：新卡片-步伐：第一个数字是学习新卡片选择【重来】的间隔，1 表示重来的间隔是 1 分钟，即一分钟后会重新出现。后面的数字是学习新卡片时选择【一般】的间隔， 5 10 表示第一次间…">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+<meta name="google-site-verification" content="U7ZAFUgGNK60mmMqaRygg5vy-k8pwbPbDFXNjDCu7Xk" />
+<link rel="canonical" href="https://l-m-sherlock.github.io/ZhiHuArchive/42921090.html">
+<link rel="alternate" type="application/rss+xml" title="ZhiHu Archive for Thoughts Memo" href="https://l-m-sherlock.github.io/ZhiHuArchive/feed.xml">
+<link rel="stylesheet" href="https://gcore.jsdelivr.net/npm/yue.css@0.4.0/yue.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Anki 算法与术语浅谈","description":"已收录于 「一周年」专栏整理 直奔主题！先拿三个图来展示一下 19/08/19 补充：新卡片-步伐：第一个数字是学习新卡片选择【重来】的间隔，1 表示重来的间隔是 1 分钟，即一分钟后会重新出现。后面的数字是学习新卡片时选择【一般】的间隔， 5 10 表示第一次间…","author":{"@type":"Person","name":"Thoughts Memo","url":"https://www.zhihu.com/people/L.M.Sherlock"},"datePublished":"2018-08-26T01:42:42+08:00","dateModified":"2019-08-19T10:57:08+08:00","mainEntityOfPage":{"@type":"WebPage","@id":"https://l-m-sherlock.github.io/ZhiHuArchive/42921090.html"},"url":"https://l-m-sherlock.github.io/ZhiHuArchive/42921090.html","isPartOf":{"@type":"WebSite","name":"ZhiHu Archive for Thoughts Memo","url":"https://l-m-sherlock.github.io/ZhiHuArchive/"},"image":["https://picx.zhimg.com/v2-75cbe90ad0adb828b95624e2460d273f_720w.jpg?source=172ae18b"]}</script>
+<script>
+const redirect = false;
+if (redirect) {
+window.location.replace("https://zhuanlan.zhihu.com/p/42921090");
+}
+</script>
+<style>
+.origin_image {
+width: 100%;
+}
+figure {
+margin: 1.4em 0;
+}
+figure img {
+width: 100%;
+}
+img {
+vertical-align: middle;
+}
+.author {
+display: flex;
+gap: 1em;
+align-items: center;
+}
+#avatar {
+width: 100px;
+height: 100px;
+}
+.author > div {
+flex: 1;
+}
+a {
+color: #2563eb;
+text-decoration: none;
+border-bottom: 1px solid rgba(37, 99, 235, 0.3);
+border-radius: 4px;
+padding: 0 0.1em;
+transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+a:hover,
+a:focus-visible {
+color: #1d4ed8;
+border-bottom-color: rgba(29, 78, 216, 0.6);
+background-color: rgba(37, 99, 235, 0.08);
+}
+a:focus-visible {
+outline: none;
+box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25);
+}
+a[data-draft-type="link-card"] {
+display: block;
+border-bottom: none;
+text-decoration: underline;
+text-decoration-color: rgba(37, 99, 235, 0.3);
+padding: 0;
+background: none;
+}
+.references {
+font-size: 0.85em;
+}
+.formula-display {
+display: block;
+text-align: center;
+}
+.archive-restoration-notice {
+margin: 1.25em 0;
+padding: 0.75em 1em;
+border-left: 4px solid #ea580c;
+background: #fff7ed;
+color: #7c2d12;
+}
+.archive-restoration-notice p {
+margin: 0.35em 0 0;
+}
+.archive-restored-content {
+padding-left: 0.85em;
+border-left: 4px solid #f97316;
+background: #fff7ed;
+}
+</style>
+<script>(function(){var k='zhihu-archive-theme',p='auto';try{var s=localStorage.getItem(k);if(s==='light'||s==='dark'||s==='auto')p=s;}catch(e){}var d=p==='dark'||(p==='auto'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);var r=document.documentElement;r.dataset.theme=d?'dark':'light';r.dataset.themePref=p;})();</script>
+<link rel="stylesheet" href="./theme.css">
+<script src="./theme.js" defer></script><link rel="stylesheet" href="./references.css?v=63aec40cd002"><script src="./references.js?v=99618d829422" defer></script>
+</head>
+<body style="max-width: 1000px; margin: 0 auto; padding: 0 1em 0 1em;" class="yue">
+<div class="ref-track"><div class="ref-source">
+<div class="top-bar" data-pagefind-ignore>
+<p class="top-bar-link"><a href="./">← 返回目录</a></p>
+<div class="theme-switcher" role="group" aria-label="主题模式" data-pagefind-ignore><button type="button" class="theme-btn" data-theme-option="auto" aria-pressed="false" title="跟随系统主题">自动</button><button type="button" class="theme-btn" data-theme-option="light" aria-pressed="false" title="浅色模式">浅色</button><button type="button" class="theme-btn" data-theme-option="dark" aria-pressed="false" title="深色模式">深色</button></div>
+</div>
+<hr>
+<header>
+<img class="origin_image" src="https://picx.zhimg.com/v2-75cbe90ad0adb828b95624e2460d273f_720w.jpg?source=172ae18b"/>
+<h1><a href="https://zhuanlan.zhihu.com/p/42921090" target="_blank" rel="noopener noreferrer">Anki 算法与术语浅谈</a></h1>
+<div class="author">
+<img class="avatar" id="avatar" src="https://picx.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=172ae18b" />
+<div>
+<h2 rel="author">
+<a href="https://www.zhihu.com/people/L.M.Sherlock" target="_blank" rel="noopener noreferrer">@Thoughts Memo</a>
+</h2>
+<p>学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本</p>
+</div>
+</div>
+<time datetime="2018-08-25T17:42:42">发表于 2018年08月25日</time>
+<p rel="stats"style="color: #999; font-size: 0.9em;">203 👍 / 36 💬</p>
+</header>
+<article data-pagefind-body>
+
+<blockquote data-pid="QIrDHIX8">已收录于<a class="internal" href="./57637220.html" rel="noopener noreferrer" target="_blank">「一周年」专栏整理</a></blockquote><p data-pid="_W5fP-cF">直奔主题！先拿三个图来展示一下</p><figure data-size="normal"><img class="origin_image zh-lightbox-thumb" data-caption="" data-original="https://pic2.zhimg.com/v2-a849d28c0d50d77ad9178f0414830c85_r.jpg" data-original-token="v2-a6fd216f3753637f633893c20751d0de" data-rawheight="523" data-rawwidth="506" data-size="normal" src="https://pic2.zhimg.com/v2-a849d28c0d50d77ad9178f0414830c85_1440w.jpg" width="506"/></figure><figure data-size="normal"><img class="origin_image zh-lightbox-thumb" data-caption="" data-original="https://pic3.zhimg.com/v2-4c622858a8627e3e5bb77893ea62f00c_r.jpg" data-original-token="v2-b892c467a48b81633b4b9b4c0908adbe" data-rawheight="523" data-rawwidth="506" data-size="normal" src="https://pic3.zhimg.com/v2-4c622858a8627e3e5bb77893ea62f00c_1440w.jpg" width="506"/></figure><blockquote data-pid="sGCTyIHu">19/08/19 补充：</blockquote><figure data-size="small"><img class="origin_image zh-lightbox-thumb" data-caption="" data-original="https://pica.zhimg.com/v2-7bc6005238cfabdbc56c8422aedda6b0_r.jpg" data-original-token="v2-f83ab303b483902a59087daa1d9bdc61" data-rawheight="636" data-rawwidth="840" data-size="small" src="https://pica.zhimg.com/v2-7bc6005238cfabdbc56c8422aedda6b0_1440w.jpg" width="840"/></figure><p data-pid="I2jkBGdx">新卡片-步伐：第一个数字是学习新卡片选择【重来】的间隔，1 表示重来的间隔是 1 分钟，即一分钟后会重新出现。后面的数字是学习新卡片时选择【一般】的间隔， 5 10 表示第一次间隔 5 分钟，第二次间隔 10 分钟；</p><p data-pid="ArJezrY4">毕业间隔：学习新卡片后连续选择【一般】的间隔；</p><p data-pid="Ln1mP6ii">简单间隔：学习新卡片后选择【简单】的间隔；</p><p data-pid="0ZvM7QEB">开始简化：其实英文是 starting ease ，即初始简易度，这个决定了每次间隔之间的倍数；</p><p data-pid="ZaYgx2_V">简单奖励：与选择【简单】的间隔有关；</p><p data-pid="aykiAnVc">间隔修饰符：与所有复习间隔有关；</p><p data-pid="nbqRmkPD">失误次数-步伐：复习卡片选择【重来】的间隔；</p><p data-pid="sjyXVB3D">新间隔：重来卡片连续选择一般/简单后，下次复习的【间隔】= 之前复习的间隔 * 【新间隔】，默认为 0；</p><p data-pid="xiOpDIRp">最小间隔：因为新间隔算出来可能很小，如果小于最小间隔，就用最小间隔来替代下次复习的【间隔】；</p><p data-pid="r3guUXzc">难点阈值：设置难点阈值，即累计失误次数；</p><p data-pid="8VE4Ocds">记忆难点动作：如果一张卡片的失误次数超过难点阈值，就会【暂停卡片】或者【仅标记】。</p><p data-pid="BO6_HfmB">以上是所有与算法相关的术语，接下来就简单的说说算法吧！</p><p class="ztext-empty-paragraph"><br/></p><p data-pid="sb3ssPq3">首先，每张卡片的复习间隔都与卡片本身的<b>简易度</b>、<b>上一次的间隔</b>和此次的<b>选项</b>有关</p><p class="ztext-empty-paragraph"><br/></p><p data-pid="iIBEzN4g">如果你按下了。。。</p><p data-pid="Eyiity8n">【重来】</p><p data-pid="kRG5WzvZ">卡片进入重新学习队列，简易度减少 20 个百分点（比如，原来的简易度是 250%，现在变成 230%）</p><blockquote data-pid="j4NJ4n9A">19/08/19 补充：在重新学习队列中连续正确即可恢复成复习卡片，第一次复习的间隔为【上次复习间隔】* 【新间隔】和【最小间隔】中较大的间隔</blockquote><p class="ztext-empty-paragraph"><br/></p><p data-pid="CBiai4Gt">【困难】</p><p data-pid="s9ItvuuR">卡片的简易度减少 15% ，当前的间隔乘以 1.2。</p><p class="ztext-empty-paragraph"><br/></p><p data-pid="7GV6eHdB">【一般】</p><p data-pid="2_FQAWs-">当前间隔乘以当前简易度，简易度不变。（比如上一次的间隔是 10 天，简易度是 250%，那么下一次的间隔就是 10 * 250% = 25(天)）。</p><p class="ztext-empty-paragraph"><br/></p><p data-pid="CKjY_elj">【容易】</p><p data-pid="pE2yA7bb">当前间隔乘以当前简易度再乘以简单奖励，简易度增加 15 个百分点。（比如上一次的间隔是10天，简易度是250%，那么下一次的间隔就是 10 * 250% * 130% = 32.5 ≈ 33(天)，简易度为 250% + 15% = 265%）。</p><p class="ztext-empty-paragraph"><br/></p><p data-pid="uZq03Zs1">So？间隔修饰符呢？由于初始为 100%，所以任何间隔都乘以 100%，即不变。如果你想缩短任何间隔，就把它调整到小于 100% 吧。</p><p class="ztext-empty-paragraph"><br/></p><p data-pid="wMi75JYI">PS：简易度最低为 130%，算法默认重来 8 次就会暂停这张卡片，免得气到你，233。</p><p data-pid="kmvCgymc">PPS：研究算法我还发现，算法调用了随机算法，所以同样进度的卡片在同样的选项下可能会有不同的间隔，可以错开复习时机。</p><p data-pid="zexFPHr8">PPPS：题图是我最近在练盲打。</p>
+<aside class="backlinks" id="backlinks" data-pagefind-ignore><h2>引用本文的内容 <span>35</span></h2><div class="backlink-grid"><a class="backlink" href="./2016796179850085860.html" data-title="如何在一到两年之内成为某个领域的专家？" data-author="Thoughts Memo" data-votes="2617" data-minutes="20" data-excerpt="…复、间隔效应、测试效应等一系列认知心理学相关的知识。正好 Anki 是开源软件，我又正好刷到知乎上 Anki 算法相关的问题，于是就去阅读了 Anki 的源码，写了相关文章。那个时候差不多是 2018 年 8 月。"><div><strong>如何在一到两年之内成为某个领域的专家？</strong></div><span>…复、间隔效应、测试效应等一系列认知心理学相关的知识。正好 Anki 是开源软件，我又正好刷到知乎上 Anki 算法相关的问题，于是就去阅读了 Anki 的源码，写了相关文章。那个时候差不多是 2018 年 8 月。</span></a><a class="backlink" href="./7848446713.html" data-title="如何找到愿意为之付出一生的研究事业？" data-author="Thoughts Memo" data-votes="806" data-minutes="18" data-excerpt="…复、间隔效应、测试效应等一系列认知心理学相关的知识。正好 Anki 是开源软件，我又正好刷到知乎上 Anki 算法相关的问题，于是就去阅读了 Anki 的源码，写了相关文章。那个时候差不多是 2018 年 8 月。"><div><strong>如何找到愿意为之付出一生的研究事业？</strong></div><span>…复、间隔效应、测试效应等一系列认知心理学相关的知识。正好 Anki 是开源软件，我又正好刷到知乎上 Anki 算法相关的问题，于是就去阅读了 Anki 的源码，写了相关文章。那个时候差不多是 2018 年 8 月。</span></a><a class="backlink" href="./3179996157.html" data-title="心理学是如何研究记忆的？" data-author="Thoughts Memo" data-votes="88" data-minutes="17" data-excerpt="…复、间隔效应、测试效应等一系列认知心理学相关的知识。正好 Anki 是开源软件，我又正好刷到知乎上 Anki 算法相关的问题，于是就去阅读了 Anki 的源码，写了相关文章。那个时候差不多是 2018 年 8 月。"><div><strong>心理学是如何研究记忆的？</strong></div><span>…复、间隔效应、测试效应等一系列认知心理学相关的知识。正好 Anki 是开源软件，我又正好刷到知乎上 Anki 算法相关的问题，于是就去阅读了 Anki 的源码，写了相关文章。那个时候差不多是 2018 年 8 月。</span></a><a class="backlink" href="./2766306560.html" data-title="为什么有的计算机本科生就能发表顶会，但是许多博士生还是一篇都没有？" data-author="Thoughts Memo" data-votes="3810" data-minutes="18" data-excerpt="…复、间隔效应、测试效应等一系列认知心理学相关的知识。正好 Anki 是开源软件，我又正好刷到知乎上 Anki 算法相关的问题，于是就去阅读了 Anki 的源码，写了相关文章。那个时候差不多是 2018 年 8 月。"><div><strong>为什么有的计算机本科生就能发表顶会，但是许多博士生还是一篇都没有？</strong></div><span>…复、间隔效应、测试效应等一系列认知心理学相关的知识。正好 Anki 是开源软件，我又正好刷到知乎上 Anki 算法相关的问题，于是就去阅读了 Anki 的源码，写了相关文章。那个时候差不多是 2018 年 8 月。</span></a><a class="backlink" href="./543325359.html" data-title="我是如何在本科期间发表顶会论文的？（内含开源代码和数据集）" data-author="Thoughts Memo" data-votes="2484" data-minutes="19" data-excerpt="…复、间隔效应、测试效应等一系列认知心理学相关的知识。正好 Anki 是开源软件，我又正好刷到知乎上 Anki 算法相关的问题，于是就去阅读了 Anki 的源码，写了相关文章。那个时候差不多是 2018 年 8 月。"><div><strong>我是如何在本科期间发表顶会论文的？（内含开源代码和数据集）</strong></div><span>…复、间隔效应、测试效应等一系列认知心理学相关的知识。正好 Anki 是开源软件，我又正好刷到知乎上 Anki 算法相关的问题，于是就去阅读了 Anki 的源码，写了相关文章。那个时候差不多是 2018 年 8 月。</span></a><a class="backlink" href="./2431610667.html" data-title="anki的困难乘数是什么意思？" data-author="Thoughts Memo" data-votes="5" data-minutes="1" data-excerpt="把鼠标停留在旁边的 i 上，会出解释的。。。 [图片] 简单来说，假设目前这张卡片上次复习时，Anki 安排了 10 天的间隔，这一次你在复习时，点了困难按钮，下一次的复习间隔就是 10 * 1.2（困难乘数）* 0.5"><div><strong>anki的困难乘数是什么意思？</strong></div><span>把鼠标停留在旁边的 i 上，会出解释的。。。 [图片] 简单来说，假设目前这张卡片上次复习时，Anki 安排了 10 天的间隔，这一次你在复习时，点了困难按钮，下一次的复习间隔就是 10 * 1.2（困难乘数）* 0.5</span></a></div><details><summary>其余 29 篇</summary><div class="backlink-grid"><a class="backlink" href="./1847718575.html" data-title="SuperMemo 算法原理是怎么样的，代码如何实现的？" data-author="Thoughts Memo" data-votes="23" data-minutes="1" data-excerpt="SM-2 [文章: 04 1987 SuperMemo 1.0: 日志] SM-5 [文章: 06 1989: SuperMemo 适应用户记忆(上)] [文章: 06 1989: SuperMemo 适应用户记忆(中)"><div><strong>SuperMemo 算法原理是怎么样的，代码如何实现的？</strong></div><span>SM-2 [文章: 04 1987 SuperMemo 1.0: 日志] SM-5 [文章: 06 1989: SuperMemo 适应用户记忆(上)] [文章: 06 1989: SuperMemo 适应用户记忆(中)</span></a><a class="backlink" href="./1836330509.html" data-title="苹果 Anki 备忘录初始难度系数 250% 什么意思？" data-author="Thoughts Memo" data-votes="12" data-minutes="1" data-excerpt="前排提示：Anki备忘录不是官方版，以下内容可能不适用！难度系数（英文为 Ease，现已被翻译为简易度，下面采用简易度来指代）是 Anki 算法中的一个概念，关于 Anki 算法的介绍，可以阅读： [文章: Anki 算"><div><strong>苹果 Anki 备忘录初始难度系数 250% 什么意思？</strong></div><span>前排提示：Anki备忘录不是官方版，以下内容可能不适用！难度系数（英文为 Ease，现已被翻译为简易度，下面采用简易度来指代）是 Anki 算法中的一个概念，关于 Anki 算法的介绍，可以阅读： [文章: Anki 算</span></a><a class="backlink" href="./1810308232.html" data-title="Anki 志愿版的这个是什么意思呀？" data-author="Thoughts Memo" data-votes="5" data-minutes="1" data-excerpt="这个就是这张卡片下一次复习的间隔。 比如选重来，那么这张卡片在十分钟以内就会重新出现，让学习者复习一次。 选困难/一般/简单，则这张卡片就会在2/3/4天之后出现，让学习者复习。 关于间隔选择标准，我以前写过的教程中有简"><div><strong>Anki 志愿版的这个是什么意思呀？</strong></div><span>这个就是这张卡片下一次复习的间隔。 比如选重来，那么这张卡片在十分钟以内就会重新出现，让学习者复习一次。 选困难/一般/简单，则这张卡片就会在2/3/4天之后出现，让学习者复习。 关于间隔选择标准，我以前写过的教程中有简</span></a><a class="backlink" href="./1806471739.html" data-title="有哪些科学的记忆方法可以提升学习成绩呢？" data-author="Thoughts Memo" data-votes="19" data-minutes="1" data-excerpt="Anki 通过其安排算法，能够适应使用者对不同材料的记忆情况，调整复习间隔："><div><strong>有哪些科学的记忆方法可以提升学习成绩呢？</strong></div><span>Anki 通过其安排算法，能够适应使用者对不同材料的记忆情况，调整复习间隔：</span></a><a class="backlink" href="./1788784366.html" data-title="Anki。iOS 手机端使用?" data-author="Thoughts Memo" data-votes="8" data-minutes="1" data-excerpt="想要改算法参数，首先你得先知道你在改什么： [文章: Anki 算法与术语浅谈] 另外，看到题主一张卡片内容如此之处，我觉得可能算法调得再好也没有用。建议题主了解一下怎样做出容易记忆的卡片： [文章: Anki高考的20"><div><strong>Anki。iOS 手机端使用?</strong></div><span>想要改算法参数，首先你得先知道你在改什么： [文章: Anki 算法与术语浅谈] 另外，看到题主一张卡片内容如此之处，我觉得可能算法调得再好也没有用。建议题主了解一下怎样做出容易记忆的卡片： [文章: Anki高考的20</span></a><a class="backlink" href="./346463057.html" data-title="Anki 制卡对复习记忆效率的影响分析" data-author="Thoughts Memo" data-votes="45" data-minutes="3" data-excerpt="8.2 约等于 8，也就是说我复习的第一个间隔是 8 天。如果在 Anki 中，新卡片的毕业间隔是 1 天，即使是简单间隔也有 3 天。让我们看看如果记忆稳定的初值为 8，模拟的结果如何："><div><strong>Anki 制卡对复习记忆效率的影响分析</strong></div><span>8.2 约等于 8，也就是说我复习的第一个间隔是 8 天。如果在 Anki 中，新卡片的毕业间隔是 1 天，即使是简单间隔也有 3 天。让我们看看如果记忆稳定的初值为 8，模拟的结果如何：</span></a><a class="backlink" href="./279553703.html" data-title="在 Anki 制作 2.9 万张卡片，复习 33 万次之后，我转用了 SuperMemo" data-author="Thoughts Memo" data-votes="2916" data-minutes="15" data-excerpt="为了调整参数，我去阅读 Anki 的算法，去查看记忆相关的论文，去使用 Anki 参数模拟器，去研究别的用户提供的参数调整……似乎这些内容很有帮助，但是"><div><strong>在 Anki 制作 2.9 万张卡片，复习 33 万次之后，我转用了 SuperMemo</strong></div><span>为了调整参数，我去阅读 Anki 的算法，去查看记忆相关的论文，去使用 Anki 参数模拟器，去研究别的用户提供的参数调整……似乎这些内容很有帮助，但是</span></a><a class="backlink" href="./1564939676.html" data-title="如何设置anki复习间隔最合理？" data-author="Thoughts Memo" data-votes="57" data-minutes="1" data-excerpt="Anki 还久吗 2333，不要被艾宾浩斯给带歪了。 艾宾浩斯使用的是无意义的音节来做实验，会比现实生活中要记忆的知识难记得多。 Anki 的参数默认就好，除非你知道你在改什么。 关于 Anki 参数和算法的介绍，可以看"><div><strong>如何设置anki复习间隔最合理？</strong></div><span>Anki 还久吗 2333，不要被艾宾浩斯给带歪了。 艾宾浩斯使用的是无意义的音节来做实验，会比现实生活中要记忆的知识难记得多。 Anki 的参数默认就好，除非你知道你在改什么。 关于 Anki 参数和算法的介绍，可以看</span></a><a class="backlink" href="./1555695845.html" data-title="ankidroid选项里面的复习怎么设置？" data-author="Thoughts Memo" data-votes="13" data-minutes="1" data-excerpt="关于算法和参数的介绍都在这篇文章里了 [文章: Anki 算法与术语浅谈] 希望在一个月里不断循环复习，只需要把最大间隔改成 1 天，就会每天复习。改成 7 天，那么最长的复习间隔不会超过 7 天，以此类推。 [图片] "><div><strong>ankidroid选项里面的复习怎么设置？</strong></div><span>关于算法和参数的介绍都在这篇文章里了 [文章: Anki 算法与术语浅谈] 希望在一个月里不断循环复习，只需要把最大间隔改成 1 天，就会每天复习。改成 7 天，那么最长的复习间隔不会超过 7 天，以此类推。 [图片] </span></a><a class="backlink" href="./1542698928.html" data-title="高三有哪些复习各科的高效学习方法？" data-author="Thoughts Memo" data-votes="46" data-minutes="4" data-excerpt="Anki 的算法是符合遗忘曲线的，也就是说，如果你每一次复习都记住了，那么 Anki 会认为你对这张卡片的熟练度越来越高，遗忘的越来越慢，就给你安排越来越长的间隔，把复习时间留给新加入的卡片："><div><strong>高三有哪些复习各科的高效学习方法？</strong></div><span>Anki 的算法是符合遗忘曲线的，也就是说，如果你每一次复习都记住了，那么 Anki 会认为你对这张卡片的熟练度越来越高，遗忘的越来越慢，就给你安排越来越长的间隔，把复习时间留给新加入的卡片：</span></a><a class="backlink" href="./1420705020.html" data-title="Anki 为什么新记住的东西必须要等到四天以后才能再次复习记忆？" data-author="Thoughts Memo" data-votes="34" data-minutes="1" data-excerpt="Anki 默认计划，新卡片的毕业间隔就是 1 天呀，4 天是简单间隔。"><div><strong>Anki 为什么新记住的东西必须要等到四天以后才能再次复习记忆？</strong></div><span>Anki 默认计划，新卡片的毕业间隔就是 1 天呀，4 天是简单间隔。</span></a><a class="backlink" href="./1408959119.html" data-title="anki如何设置三个时间间隔？" data-author="Thoughts Memo" data-votes="23" data-minutes="4" data-excerpt="这三个时间间隔是由 Anki 的安排算法计算得出的。 关于 Anki 算法的通俗介绍可以看这篇文章： [文章: Anki 算法与术语浅谈] 嫌简单？那继续往下看吧！ Anki 术语新卡片graduating interv"><div><strong>anki如何设置三个时间间隔？</strong></div><span>这三个时间间隔是由 Anki 的安排算法计算得出的。 关于 Anki 算法的通俗介绍可以看这篇文章： [文章: Anki 算法与术语浅谈] 嫌简单？那继续往下看吧！ Anki 术语新卡片graduating interv</span></a><a class="backlink" href="./168386543.html" data-title="【经验】他人牌组食用指北|Anki" data-author="Thoughts Memo" data-votes="272" data-minutes="4" data-excerpt="…过难（学习者不理解这个内容），那么 Anki 的难度系数就兜不住了，而且收敛速度会很慢（每一次遗忘 -20% 难度系数，而初始值是 250%，6 次遗忘就是最难的情况）。而难度系数越小，复习就越频繁，导致非常头疼。"><div><strong>【经验】他人牌组食用指北|Anki</strong></div><span>…过难（学习者不理解这个内容），那么 Anki 的难度系数就兜不住了，而且收敛速度会很慢（每一次遗忘 -20% 难度系数，而初始值是 250%，6 次遗忘就是最难的情况）。而难度系数越小，复习就越频繁，导致非常头疼。</span></a><a class="backlink" href="./959753274.html" data-title="手机上的anki app  复习的间隔时间可以改吗  在哪里改？" data-author="Thoughts Memo" data-votes="40" data-minutes="1" data-excerpt="请问题主用的是 ankidroid（安卓） 还是 ankimobile（ios）？ 如果是安卓，请在主界面长按「牌组/记忆库」&gt;&gt; 点击牌组选项 [图片] 你就会看到：「选项组」、「组管理」、「新卡片」、「复习」等选项。"><div><strong>手机上的anki app  复习的间隔时间可以改吗  在哪里改？</strong></div><span>请问题主用的是 ankidroid（安卓） 还是 ankimobile（ios）？ 如果是安卓，请在主界面长按「牌组/记忆库」&gt;&gt; 点击牌组选项 [图片] 你就会看到：「选项组」、「组管理」、「新卡片」、「复习」等选项。</span></a><a class="backlink" href="./97488347.html" data-title="【FAQ】Anki 高考牌组「精简版」答疑（安卓版）TOP 10" data-author="Thoughts Memo" data-votes="41" data-minutes="4" data-excerpt="专栏里的教程有点分散，电子书里的教程有点不全，导致很多使用「精简版」Anki 高考牌组的同学在使用过程中有点摸不着头脑。 还不知道 Anki 高考牌组「精简版」的同学可以看这篇： 叶峻峣：Anki 高考牌组「精简版」修订"><div><strong>【FAQ】Anki 高考牌组「精简版」答疑（安卓版）TOP 10</strong></div><span>专栏里的教程有点分散，电子书里的教程有点不全，导致很多使用「精简版」Anki 高考牌组的同学在使用过程中有点摸不着头脑。 还不知道 Anki 高考牌组「精简版」的同学可以看这篇： 叶峻峣：Anki 高考牌组「精简版」修订</span></a><a class="backlink" href="./881945657.html" data-title="anki与墨墨背单词是不是一个原理?" data-author="Thoughts Memo" data-votes="11" data-minutes="1" data-excerpt="不太清楚墨墨背单词的算法，不过从体验上来讲，至少是有多次重复的。 至于 Anki 的原理，算法部分见这一章： [文章: Anki 算法与术语浅谈] 补充一下，两款软件都运用了间隔重复和测试效应： [文章: 【理论】Stu"><div><strong>anki与墨墨背单词是不是一个原理?</strong></div><span>不太清楚墨墨背单词的算法，不过从体验上来讲，至少是有多次重复的。 至于 Anki 的原理，算法部分见这一章： [文章: Anki 算法与术语浅谈] 补充一下，两款软件都运用了间隔重复和测试效应： [文章: 【理论】Stu</span></a><a class="backlink" href="./861947986.html" data-title="anki有些设置不懂怎么办?" data-author="Thoughts Memo" data-votes="104" data-minutes="3" data-excerpt="原文： [文章: Anki 算法与术语浅谈] 直奔主题！先拿三个图来展示一下 [图片] [图片] 19/08/19 补充： [图片] 新卡片-步伐：第一个数字是学习新卡片选择【重来】的间隔，1 表示重来的间隔是 1 分钟"><div><strong>anki有些设置不懂怎么办?</strong></div><span>原文： [文章: Anki 算法与术语浅谈] 直奔主题！先拿三个图来展示一下 [图片] [图片] 19/08/19 补充： [图片] 新卡片-步伐：第一个数字是学习新卡片选择【重来】的间隔，1 表示重来的间隔是 1 分钟</span></a><a class="backlink" href="./857281485.html" data-title="有没有谁用过Anki，可以说说它的原理或心得？" data-author="Thoughts Memo" data-votes="17" data-minutes="1" data-excerpt="关于 Anki 的复习算法，这篇： [文章: Anki 算法与术语浅谈] 关于一些每日学习量的模拟，这两篇： [文章: 【硬核】参数模拟——每天 40 张新卡片，365 天后我要复习多少？] [文章: 【硬核】参数模拟("><div><strong>有没有谁用过Anki，可以说说它的原理或心得？</strong></div><span>关于 Anki 的复习算法，这篇： [文章: Anki 算法与术语浅谈] 关于一些每日学习量的模拟，这两篇： [文章: 【硬核】参数模拟——每天 40 张新卡片，365 天后我要复习多少？] [文章: 【硬核】参数模拟(</span></a><a class="backlink" href="./832701388.html" data-title="面对anki的入门门槛高，信息繁多，难以迅速实际应用到自己想要的科目或领域，大家是不是想找个引路人？" data-author="Thoughts Memo" data-votes="263" data-minutes="3" data-excerpt="很愿意做一名在高考方面使用 Anki 的引路人，但是自己实力有限，能帮一个是一个。 下面是我整理的，一年多来我专栏上分享的文章，希望能帮到有缘人。 路标： Anki 工具使用入门(必看)：B 站 Ankidroid 视频"><div><strong>面对anki的入门门槛高，信息繁多，难以迅速实际应用到自己想要的科目或领域，大家是不是想找个引路人？</strong></div><span>很愿意做一名在高考方面使用 Anki 的引路人，但是自己实力有限，能帮一个是一个。 下面是我整理的，一年多来我专栏上分享的文章，希望能帮到有缘人。 路标： Anki 工具使用入门(必看)：B 站 Ankidroid 视频</span></a><a class="backlink" href="./809390415.html" data-title="如何设置anki才能按照遗忘曲线的时间点来提醒使用者记忆？anki中的统计图表又该如何分析？" data-author="Thoughts Memo" data-votes="11" data-minutes="2" data-excerpt="卡片类型：反映牌组中不同熟悉程度的卡片所占的百分比。关于平均难度、最低简化和最高减轻，请见这一篇文章：Anki 算法与术语浅谈"><div><strong>如何设置anki才能按照遗忘曲线的时间点来提醒使用者记忆？anki中的统计图表又该如何分析？</strong></div><span>卡片类型：反映牌组中不同熟悉程度的卡片所占的百分比。关于平均难度、最低简化和最高减轻，请见这一篇文章：Anki 算法与术语浅谈</span></a><a class="backlink" href="./79388985.html" data-title="缘分、传火、路标——不知从何处看起的朋友，不妨来这看看" data-author="Thoughts Memo" data-votes="75" data-minutes="4" data-excerpt="目录：缘分——我的 故事 ；传火—— 投稿 须知；路标——阅读 指引 。缘分：17 年 3 月 17 日，我在知乎上留下了第一个回答。至此不久，我便开始了漫长的学习方法探索与实践之旅。 一路上，我遇到了余时行、Leo、老"><div><strong>缘分、传火、路标——不知从何处看起的朋友，不妨来这看看</strong></div><span>目录：缘分——我的 故事 ；传火—— 投稿 须知；路标——阅读 指引 。缘分：17 年 3 月 17 日，我在知乎上留下了第一个回答。至此不久，我便开始了漫长的学习方法探索与实践之旅。 一路上，我遇到了余时行、Leo、老</span></a><a class="backlink" href="./78398403.html" data-title="【硬核】参数模拟——每天 40 张新卡片，365 天后我要复习多少？" data-author="Thoughts Memo" data-votes="302" data-minutes="5" data-excerpt="提示：该问题涉及到的知识在本文和Anki 算法与术语浅谈中都覆盖到了，只要理解了就能解释清楚。"><div><strong>【硬核】参数模拟——每天 40 张新卡片，365 天后我要复习多少？</strong></div><span>提示：该问题涉及到的知识在本文和Anki 算法与术语浅谈中都覆盖到了，只要理解了就能解释清楚。</span></a><a class="backlink" href="./74724514.html" data-title="Anki 统计数据怎么看？" data-author="Thoughts Memo" data-votes="52" data-minutes="2" data-excerpt="关于平均难度、最低简化和最高减轻，请见这一篇文章：Anki 算法与术语浅谈"><div><strong>Anki 统计数据怎么看？</strong></div><span>关于平均难度、最低简化和最高减轻，请见这一篇文章：Anki 算法与术语浅谈</span></a><a class="backlink" href="./57637220.html" data-title="「一周年」专栏整理" data-author="Thoughts Memo" data-votes="190" data-minutes="4" data-excerpt="复习算法：Anki 算法与术语浅谈"><div><strong>「一周年」专栏整理</strong></div><span>复习算法：Anki 算法与术语浅谈</span></a><a class="backlink" href="./621749420.html" data-title="anki下的统计图表怎么看？" data-author="Thoughts Memo" data-votes="17" data-minutes="2" data-excerpt="关于平均难度、最低简化和最高减轻，请见这一篇文章：Anki 算法与术语浅谈"><div><strong>anki下的统计图表怎么看？</strong></div><span>关于平均难度、最低简化和最高减轻，请见这一篇文章：Anki 算法与术语浅谈</span></a><a class="backlink" href="./56368086.html" data-title="用 Anki 建立高效复习错题体系" data-author="Thoughts Memo" data-votes="137" data-minutes="2" data-excerpt="PS:考虑到如果每天都有 10 道错题，一个月后每天复习的错题可能有 40 道，可能有点多，可以考虑把间隔系数(间隔修饰符)调整到 200% ，这样学习任务就会减轻一半哦，详见：Anki 算法与术语浅谈。"><div><strong>用 Anki 建立高效复习错题体系</strong></div><span>PS:考虑到如果每天都有 10 道错题，一个月后每天复习的错题可能有 40 道，可能有点多，可以考虑把间隔系数(间隔修饰符)调整到 200% ，这样学习任务就会减轻一半哦，详见：Anki 算法与术语浅谈。</span></a><a class="backlink" href="./56194501.html" data-title="为什么改变原有的学习习惯如此困难？" data-author="Thoughts Memo" data-votes="57" data-minutes="3" data-excerpt="让算法来帮我们安排间隔：既然是这个专栏的文章，怎么能不「吹」一下 Anki 呢？Anki 的算法我也介绍过，效率和可靠性都很高。具体参见：Anki算法与术语浅谈"><div><strong>为什么改变原有的学习习惯如此困难？</strong></div><span>让算法来帮我们安排间隔：既然是这个专栏的文章，怎么能不「吹」一下 Anki 呢？Anki 的算法我也介绍过，效率和可靠性都很高。具体参见：Anki算法与术语浅谈</span></a><a class="backlink" href="./490366830.html" data-title="用anki做错题本怎么做比较好？" data-author="Thoughts Memo" data-votes="17" data-minutes="1" data-excerpt="可以参考：Anki算法与术语浅谈"><div><strong>用anki做错题本怎么做比较好？</strong></div><span>可以参考：Anki算法与术语浅谈</span></a><a class="backlink" href="./35235203.html" data-title="简单专栏介绍及目录" data-author="Thoughts Memo" data-votes="156" data-minutes="3" data-excerpt="Anki算法与术语浅谈"><div><strong>简单专栏介绍及目录</strong></div><span>Anki算法与术语浅谈</span></a></div></details></aside>
+
+<hr>
+<div class="column" style="margin: 1em 0; padding: 0.5em 1em; border: 2px solid #999; border-radius: 5px;" data-pagefind-ignore>
+<h2>专栏：AnkiX高考</h2>
+<p>围绕「Anki」和高考备考，面向广大高中生，交流作者们对「Anki」和高考的认识与见解，分享同学们整理的高中知识牌组，带每个考生高效学习！</p>
+</div>
+<hr>
+<p data-pagefind-ignore><a href="./">← 返回目录</a></p>
+</article>
+<footer>
+<p style="color: #999; font-size: 0.85em; text-align: center; margin-top: 2em;">
+本页面由 <a href="https://github.com/L-M-Sherlock/ZhiHuArchive" target="_blank" rel="noopener noreferrer">ZhiHuArchive</a> 渲染，模板参考 <a href="https://github.com/frostming/fxzhihu" target="_blank" rel="noopener noreferrer">FxZhihu</a>。
+</p>
+</footer>
+<script src="https://giscus.app/client.js"
+data-repo="L-M-Sherlock/ZhiHuArchive"
+data-repo-id="MDEwOlJlcG9zaXRvcnkzNDk5NDE0MzM="
+data-category="Announcements"
+data-category-id="DIC_kwDOFNuuuc4Ck92x"
+data-mapping="title"
+data-strict="0"
+data-reactions-enabled="1"
+data-emit-metadata="0"
+data-input-position="top"
+data-theme="preferred_color_scheme"
+data-lang="zh-CN"
+data-loading="lazy"
+crossorigin="anonymous"
+async>
+</script>
+</div></div>
+</body>
+</html>

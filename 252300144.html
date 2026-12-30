@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<title>教育工厂模式 | ZhiHu Archive</title>
+<meta charset="UTF-8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="教育工厂模式 | ZhiHu Archive">
+<meta property="og:site_name" content="ZhiHu Archive for Thoughts Memo">
+<meta property="og:url" content="https://l-m-sherlock.github.io/ZhiHuArchive/252300144.html">
+<meta property="og:image" content="https://picx.zhimg.com/v2-a55a053f31eea7e072a71bb208e24e6b_r.jpg?source=172ae18b">
+<meta property="og:description" content="当教育被视为一个工业过程时，我们可以用教育工厂模式 来代表一个教育系统 。许多国家的多数 学校 [1]都采用 工厂教育模式 。学校教育是大规模的。有大规模的原材料投入：孩子。大量低质量产品产出：受过轻微教育的毕业生。在装配线上，孩子们按照 课程 [2]规定得…">
+<meta name="description" content="当教育被视为一个工业过程时，我们可以用教育工厂模式 来代表一个教育系统 。许多国家的多数 学校 [1]都采用 工厂教育模式 。学校教育是大规模的。有大规模的原材料投入：孩子。大量低质量产品产出：受过轻微教育的毕业生。在装配线上，孩子们按照 课程 [2]规定得…">
+<meta data-pagefind-meta="title" content="教育工厂模式">
+<meta data-pagefind-meta="image" content="https://picx.zhimg.com/v2-a55a053f31eea7e072a71bb208e24e6b_r.jpg?source=172ae18b">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="教育工厂模式 | ZhiHu Archive">
+<meta name="twitter:description" content="当教育被视为一个工业过程时，我们可以用教育工厂模式 来代表一个教育系统 。许多国家的多数 学校 [1]都采用 工厂教育模式 。学校教育是大规模的。有大规模的原材料投入：孩子。大量低质量产品产出：受过轻微教育的毕业生。在装配线上，孩子们按照 课程 [2]规定得…">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+<meta name="google-site-verification" content="U7ZAFUgGNK60mmMqaRygg5vy-k8pwbPbDFXNjDCu7Xk" />
+<link rel="canonical" href="https://l-m-sherlock.github.io/ZhiHuArchive/252300144.html">
+<link rel="alternate" type="application/rss+xml" title="ZhiHu Archive for Thoughts Memo" href="https://l-m-sherlock.github.io/ZhiHuArchive/feed.xml">
+<link rel="stylesheet" href="https://gcore.jsdelivr.net/npm/yue.css@0.4.0/yue.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"教育工厂模式","description":"当教育被视为一个工业过程时，我们可以用教育工厂模式 来代表一个教育系统 。许多国家的多数 学校 [1]都采用 工厂教育模式 。学校教育是大规模的。有大规模的原材料投入：孩子。大量低质量产品产出：受过轻微教育的毕业生。在装配线上，孩子们按照 课程 [2]规定得…","author":{"@type":"Person","name":"Thoughts Memo","url":"https://www.zhihu.com/people/L.M.Sherlock"},"datePublished":"2020-09-18T09:42:40+08:00","dateModified":"2026-10-27T16:49:18+08:00","mainEntityOfPage":{"@type":"WebPage","@id":"https://l-m-sherlock.github.io/ZhiHuArchive/252300144.html"},"url":"https://l-m-sherlock.github.io/ZhiHuArchive/252300144.html","isPartOf":{"@type":"WebSite","name":"ZhiHu Archive for Thoughts Memo","url":"https://l-m-sherlock.github.io/ZhiHuArchive/"},"image":["https://picx.zhimg.com/v2-a55a053f31eea7e072a71bb208e24e6b_r.jpg?source=172ae18b"]}</script>
+<script>
+const redirect = false;
+if (redirect) {
+window.location.replace("https://zhuanlan.zhihu.com/p/252300144");
+}
+</script>
+<style>
+.origin_image {
+width: 100%;
+}
+figure {
+margin: 1.4em 0;
+}
+figure img {
+width: 100%;
+}
+img {
+vertical-align: middle;
+}
+.author {
+display: flex;
+gap: 1em;
+align-items: center;
+}
+#avatar {
+width: 100px;
+height: 100px;
+}
+.author > div {
+flex: 1;
+}
+a {
+color: #2563eb;
+text-decoration: none;
+border-bottom: 1px solid rgba(37, 99, 235, 0.3);
+border-radius: 4px;
+padding: 0 0.1em;
+transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+a:hover,
+a:focus-visible {
+color: #1d4ed8;
+border-bottom-color: rgba(29, 78, 216, 0.6);
+background-color: rgba(37, 99, 235, 0.08);
+}
+a:focus-visible {
+outline: none;
+box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25);
+}
+a[data-draft-type="link-card"] {
+display: block;
+border-bottom: none;
+text-decoration: underline;
+text-decoration-color: rgba(37, 99, 235, 0.3);
+padding: 0;
+background: none;
+}
+.references {
+font-size: 0.85em;
+}
+.formula-display {
+display: block;
+text-align: center;
+}
+.archive-restoration-notice {
+margin: 1.25em 0;
+padding: 0.75em 1em;
+border-left: 4px solid #ea580c;
+background: #fff7ed;
+color: #7c2d12;
+}
+.archive-restoration-notice p {
+margin: 0.35em 0 0;
+}
+.archive-restored-content {
+padding-left: 0.85em;
+border-left: 4px solid #f97316;
+background: #fff7ed;
+}
+</style>
+<script>(function(){var k='zhihu-archive-theme',p='auto';try{var s=localStorage.getItem(k);if(s==='light'||s==='dark'||s==='auto')p=s;}catch(e){}var d=p==='dark'||(p==='auto'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);var r=document.documentElement;r.dataset.theme=d?'dark':'light';r.dataset.themePref=p;})();</script>
+<link rel="stylesheet" href="./theme.css">
+<script src="./theme.js" defer></script><link rel="stylesheet" href="./references.css?v=63aec40cd002"><script src="./references.js?v=99618d829422" defer></script>
+</head>
+<body style="max-width: 1000px; margin: 0 auto; padding: 0 1em 0 1em;" class="yue">
+<div class="ref-track"><div class="ref-source">
+<div class="top-bar" data-pagefind-ignore>
+<p class="top-bar-link"><a href="./">← 返回目录</a></p>
+<div class="theme-switcher" role="group" aria-label="主题模式" data-pagefind-ignore><button type="button" class="theme-btn" data-theme-option="auto" aria-pressed="false" title="跟随系统主题">自动</button><button type="button" class="theme-btn" data-theme-option="light" aria-pressed="false" title="浅色模式">浅色</button><button type="button" class="theme-btn" data-theme-option="dark" aria-pressed="false" title="深色模式">深色</button></div>
+</div>
+<hr>
+<header>
+<img class="origin_image" src="https://picx.zhimg.com/v2-a55a053f31eea7e072a71bb208e24e6b_r.jpg?source=172ae18b"/>
+<h1><a href="https://zhuanlan.zhihu.com/p/252300144" target="_blank" rel="noopener noreferrer">教育工厂模式</a></h1>
+<div class="author">
+<img class="avatar" id="avatar" src="https://pic1.zhimg.com/v2-9796ebe52ff0c65c579f5fd38297bab8_l.jpg?source=172ae18b" />
+<div>
+<h2 rel="author">
+<a href="https://www.zhihu.com/people/L.M.Sherlock" target="_blank" rel="noopener noreferrer">@Thoughts Memo</a>
+</h2>
+<p>学校≠教育≠技能；文凭溢价=80%信号传递+20%人力资本</p>
+</div>
+</div>
+<time datetime="2020-09-18T01:42:40">发表于 2020年09月18日</time>
+<p rel="stats"style="color: #999; font-size: 0.9em;">36 👍 / 0 💬</p>
+</header>
+<article data-pagefind-body>
+
+<p data-pid="V3yw9Omw">当教育被视为一个工业过程时，我们可以用教育工厂模式<b>来代表一个教育系统</b>。</p><p data-pid="Iy0OzTYV">许多国家的多数<a class="wrap external" href="https://supermemo.guru/wiki/School" rel="nofollow noreferrer noopener" target="_blank">学校</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="1" data-text="学校" data-url="https://zhuanlan.zhihu.com/p/614575198">[1]</sup>都采用<b>工厂教育模式</b>。学校教育是大规模的。有大规模的原材料投入：孩子。大量低质量产品产出：受过轻微教育的毕业生。在装配线上，孩子们按照<a class="wrap external" href="https://supermemo.guru/wiki/Curriculum" rel="nofollow noreferrer noopener" target="_blank">课程</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="2" data-text="课程" data-url="http://zhuanlan.zhihu.com/p/469943493">[2]</sup>规定得到统一的待遇。有装配线工人：教师，他们负责组装产品：年轻人头脑中的知识。儿童大脑被视为记录<a class="wrap external" href="https://supermemo.guru/wiki/Tape_recorder" rel="nofollow noreferrer noopener" target="_blank">适当</a>内容的<a class="wrap external" href="https://supermemo.guru/wiki/Pedagogical_content_knowledge" rel="nofollow noreferrer noopener" target="_blank">录音机</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="3" data-text="教育的录音机模型" data-url="http://zhuanlan.zhihu.com/p/468808447">[3]</sup>。</p><p data-pid="YCVuRmsl"><a class="wrap external" href="http://audreywatters.com/" rel="nofollow noreferrer noopener" target="_blank">奥黛丽·沃特斯</a>的<b>《教育工厂模式的发明史</b>》是一本伟大的书，充满教育史上的趣事。这本书的问题在于它谴责像<a class="wrap external" href="https://supermemo.guru/wiki/Khan_Academy" rel="nofollow noreferrer noopener" target="_blank">萨尔可汗</a>这样的创新者(见：<a class="wrap external" href="https://supermemo.guru/wiki/Experts_do_not_understand_Khan_Academy" rel="nofollow noreferrer noopener" target="_blank">专家不了解可汗学院</a>)<sup data-draft-node="inline" data-draft-type="reference" data-numero="4" data-text="专家对可汗学院一无所知" data-url="https://zhuanlan.zhihu.com/p/595868172">[4]</sup>。他被视为一个试图"自动化"教育的人。在现实中，可汗实际上解放了学生的思想，让他们选择课程，按照<a class="wrap external" href="https://supermemo.guru/wiki/Self-paced_learning" rel="nofollow noreferrer noopener" target="_blank">自己的节奏进行</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="5" data-text="自我导向/自定进度/自学" data-url="http://zhuanlan.zhihu.com/p/353404375">[5]</sup>。这就是学校应该追求的目标：<a class="wrap external" href="https://supermemo.guru/wiki/Free_learning" rel="nofollow noreferrer noopener" target="_blank">自由学习</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="6" data-text="自由学习" data-url="https://zhuanlan.zhihu.com/p/272543239">[6]</sup>。这是学校缓慢而不情愿地发展的方向。</p><p data-pid="pkl5nUM7">这本书的结论是</p><blockquote data-pid="C0RlSXzK">因此，我们还发明了“教育工厂模式”的历史，以证明“升级”是合理的--新的软件和硬件将做与学校几代人做过的事情大同小异的事情，只是(据说)效率更高，控制权从劳动者(教师)手中转移到新一代工程师手中，从政府领域转移到市场领域。</blockquote><p data-pid="uVGOy0CA">我觉得这也是写给我的。当我「兜售」<a class="wrap external" href="https://supermemo.guru/wiki/Incremental_reading" rel="nofollow noreferrer noopener" target="_blank">渐进阅读</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="7" data-text="渐进阅读" data-url="https://www.yuque.com/supermemo/wiki/incremental_reading">[7]</sup>时，我理应兜售技术升级。事实上，新技术为大脑的探索提供了支持。<a class="wrap external" href="https://supermemo.guru/wiki/SuperMemo" rel="nofollow noreferrer noopener" target="_blank">SuperMemo </a>和<a class="wrap external" href="https://supermemo.guru/wiki/Khan_Academy" rel="nofollow noreferrer noopener" target="_blank">可汗学院</a>是新来的。控制权不会转移到新的工程师阶层。<b>控制权转移到学生本人手中。</b></p><p data-pid="Keof0Q8x">尽管有可能在一百年后的另一篇关于“发明的历史”的文章中被提及，但我预测，学校很快就会发生变化，或者<a class="wrap external" href="https://supermemo.guru/wiki/Gray:_Coercive_school_system_will_collapse_soon" rel="nofollow noreferrer noopener" target="_blank">将发生大规模的消亡</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="8" data-text="格雷：强迫性的学校系统很快就会崩溃" data-url="https://www.zhihu.com/question/446974649/answer/1810330645">[8]</sup>。任何有机会将<a class="wrap external" href="https://supermemo.guru/wiki/Khan_Academy" rel="nofollow noreferrer noopener" target="_blank">可汗学院</a>的经历与坐在长凳上的经历进行比较的人都知道，孩子们将不再容忍<a class="wrap external" href="https://supermemo.guru/wiki/Pleasure_of_learning" rel="nofollow noreferrer noopener" target="_blank">学校教育带来的不快</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="9" data-text="学习的乐趣" data-url="https://www.zhihu.com/question/429432467/answer/1578551193">[9]</sup><sup data-draft-node="inline" data-draft-type="reference" data-numero="10" data-text="学习的乐趣" data-url="https://zhuanlan.zhihu.com/p/602150910">[10]</sup>。旧的教育工厂模式正在消亡。它的真实历史对它即将到来的厄运并不重要，也无关紧要。</p><h2>教育从工厂模式转向<a class="wrap external" href="https://supermemo.guru/wiki/Free_learning" rel="nofollow noreferrer noopener" target="_blank">自由学习</a><sup data-draft-node="inline" data-draft-type="reference" data-numero="6" data-text="自由学习" data-url="https://zhuanlan.zhihu.com/p/272543239">[6]</sup><b>。</b>学习的自由也可能意味着不受技术的影响，只要学生选择以自己独特的方式学习。</h2>
+<aside class="backlinks" id="backlinks" data-pagefind-ignore><h2>引用本文的内容 <span>23</span></h2><div class="backlink-grid"><a class="backlink" href="./2067297071401637178.html" data-title="为什么不成立一个计划经济特区？" data-author="Thoughts Memo" data-votes="1597" data-minutes="11" data-excerpt="不需要再成立一个，现成的例子就在你我身边。 学校教育本身就是计划经济的最典型案例。如果我们把教育看作一种生产活动，那么学校同时开动着两条生产线，一条生产知识，一条生产劳动力。在两条生产线上，市场都被切断了：学生（家长）作"><div><strong>为什么不成立一个计划经济特区？</strong></div><span>不需要再成立一个，现成的例子就在你我身边。 学校教育本身就是计划经济的最典型案例。如果我们把教育看作一种生产活动，那么学校同时开动着两条生产线，一条生产知识，一条生产劳动力。在两条生产线上，市场都被切断了：学生（家长）作</span></a><a class="backlink" href="./2014988415939151609.html" data-title="数学学不好是因为笨吗？" data-author="Thoughts Memo" data-votes="249" data-minutes="9" data-excerpt="首先，停止自我怀疑。天天怀疑自己笨，不如怀疑这套破旧的普鲁士教育流水线是不是该报废了。"><div><strong>数学学不好是因为笨吗？</strong></div><span>首先，停止自我怀疑。天天怀疑自己笨，不如怀疑这套破旧的普鲁士教育流水线是不是该报废了。</span></a><a class="backlink" href="./2011019017331183995.html" data-title="“我宁愿孩子快乐地倒数，也不愿他抑郁地第一”这样的教育选择你敢吗？" data-author="Thoughts Memo" data-votes="326" data-minutes="5" data-excerpt="…新技能是刻在基因里的本能。如果学习不能带来多巴胺和奖励信号的释放，人类根本活不到今天。那么，是谁把学习变成了苦差事？是那些无视前置知识、无视学生认知负荷、强行用统一课标进行授课的教育工厂。"><div><strong>“我宁愿孩子快乐地倒数，也不愿他抑郁地第一”这样的教育选择你敢吗？</strong></div><span>…新技能是刻在基因里的本能。如果学习不能带来多巴胺和奖励信号的释放，人类根本活不到今天。那么，是谁把学习变成了苦差事？是那些无视前置知识、无视学生认知负荷、强行用统一课标进行授课的教育工厂。</span></a><a class="backlink" href="./75146401021.html" data-title="现在的中国教育用什么形容最合适?" data-author="Thoughts Memo" data-votes="531" data-minutes="2" data-excerpt="我以前用的类比有「普鲁士」、「流水线」、「监狱」，但这些都是从国外的教育者那里偷来的，不够中国特色。"><div><strong>现在的中国教育用什么形容最合适?</strong></div><span>我以前用的类比有「普鲁士」、「流水线」、「监狱」，但这些都是从国外的教育者那里偷来的，不够中国特色。</span></a><a class="backlink" href="./58331676288.html" data-title="你如何看待现在中国教育的局面？" data-author="Thoughts Memo" data-votes="106" data-minutes="7" data-excerpt="这个账号之前发布过许多批判普鲁士工厂教育制度的文章。在这里，我们再向大家解释驯化的概念。"><div><strong>你如何看待现在中国教育的局面？</strong></div><span>这个账号之前发布过许多批判普鲁士工厂教育制度的文章。在这里，我们再向大家解释驯化的概念。</span></a><a class="backlink" href="./699431664.html" data-title="发现式学习的意义难以量化" data-author="Thoughts Memo" data-votes="75" data-minutes="6" data-excerpt="整个争论的根源在于目标的不一致。教育政策制定者希望把孩子从 A 点带到 B 点，而这正是直接教学法能大显身手的地方。它不需要天才教师，也不要求学生是天才。它就像工厂一样运作。"><div><strong>发现式学习的意义难以量化</strong></div><span>整个争论的根源在于目标的不一致。教育政策制定者希望把孩子从 A 点带到 B 点，而这正是直接教学法能大显身手的地方。它不需要天才教师，也不要求学生是天才。它就像工厂一样运作。</span></a></div><details><summary>其余 17 篇</summary><div class="backlink-grid"><a class="backlink" href="./3455224281.html" data-title="为什么很多人都在抨击中式教育呢?" data-author="Thoughts Memo" data-votes="737" data-minutes="6" data-excerpt="这个账号之前发布过许多批判普鲁士工厂教育制度的文章。在这里，我们再向大家解释驯化的概念。"><div><strong>为什么很多人都在抨击中式教育呢?</strong></div><span>这个账号之前发布过许多批判普鲁士工厂教育制度的文章。在这里，我们再向大家解释驯化的概念。</span></a><a class="backlink" href="./642497766.html" data-title="学校侵蚀智能的基石" data-author="Thoughts Memo" data-votes="45" data-minutes="13" data-excerpt="然而，如果没有任何研究的支持，学校教育的工厂模式的整个机器会很快停滞不前。为了纳税人的钱，研究人员发明了学习、创造力和智力的荒谬指标。只要打捞出一点数据，不需要太多，就可以衡量学校教育的好处。"><div><strong>学校侵蚀智能的基石</strong></div><span>然而，如果没有任何研究的支持，学校教育的工厂模式的整个机器会很快停滞不前。为了纳税人的钱，研究人员发明了学习、创造力和智力的荒谬指标。只要打捞出一点数据，不需要太多，就可以衡量学校教育的好处。</span></a><a class="backlink" href="./633210529.html" data-title="辍学者" data-author="Thoughts Memo" data-votes="156" data-minutes="14" data-excerpt="…确的教训。像大多数成年人一样，他把孩子看作是拥有成年人大脑的存在。他信奉学校教育的工厂模型。他的教育投资计划是崇高的，但不一定是最优的（见：比尔·盖茨对教育的看法错了）。要是他如我所希望地那样读了我的书…"><div><strong>辍学者</strong></div><span>…确的教训。像大多数成年人一样，他把孩子看作是拥有成年人大脑的存在。他信奉学校教育的工厂模型。他的教育投资计划是崇高的，但不一定是最优的（见：比尔·盖茨对教育的看法错了）。要是他如我所希望地那样读了我的书…</span></a><a class="backlink" href="./614575198.html" data-title="学校" data-author="Thoughts Memo" data-votes="52" data-minutes="2" data-excerpt="不好的方面：我主要批评普鲁士学校教育模式或学校教育工厂模式、被动的授课方式以及在强制或强迫教育过程中对自由的限制。我还批评了学校教育中高度有害的社会化形式，因为学校是按年龄隔离的封闭系统。"><div><strong>学校</strong></div><span>不好的方面：我主要批评普鲁士学校教育模式或学校教育工厂模式、被动的授课方式以及在强制或强迫教育过程中对自由的限制。我还批评了学校教育中高度有害的社会化形式，因为学校是按年龄隔离的封闭系统。</span></a><a class="backlink" href="./604405780.html" data-title="鱼缸视角" data-author="Thoughts Memo" data-votes="116" data-minutes="2" data-excerpt="此外，我们都会养成一套与个人情境相匹配的行为。这套行为构成了行为系统。在学校中所展现的行为系统被严重污染了。学校限制自由、成绩，并且惩罚所有违反为学校工厂系统持续运作而制定的规则的行为。"><div><strong>鱼缸视角</strong></div><span>此外，我们都会养成一套与个人情境相匹配的行为。这套行为构成了行为系统。在学校中所展现的行为系统被严重污染了。学校限制自由、成绩，并且惩罚所有违反为学校工厂系统持续运作而制定的规则的行为。</span></a><a class="backlink" href="./2804992705.html" data-title="有教育投资行业推荐吗？" data-author="Thoughts Memo" data-votes="56" data-minutes="12" data-excerpt="比尔·盖茨在我的计划仍中有一席之地。自由和学习内驱力不适合所有人。我们还需要为所有需要帮助的人提供工厂式学校的管理系统。这是很适合政府和慈善家的领域。"><div><strong>有教育投资行业推荐吗？</strong></div><span>比尔·盖茨在我的计划仍中有一席之地。自由和学习内驱力不适合所有人。我们还需要为所有需要帮助的人提供工厂式学校的管理系统。这是很适合政府和慈善家的领域。</span></a><a class="backlink" href="./2769373143.html" data-title="中国教育的现状如何？" data-author="Thoughts Memo" data-votes="1549" data-minutes="6" data-excerpt="这个账号之前发布过许多批判普鲁士工厂教育制度的文章。在这里，我们再向大家解释驯化的概念。"><div><strong>中国教育的现状如何？</strong></div><span>这个账号之前发布过许多批判普鲁士工厂教育制度的文章。在这里，我们再向大家解释驯化的概念。</span></a><a class="backlink" href="./581054626.html" data-title="比尔·盖茨对教育的看法错了" data-author="Thoughts Memo" data-votes="57" data-minutes="12" data-excerpt="比尔·盖茨在我的计划仍中有一席之地。自由和学习内驱力不适合所有人。我们还需要为所有需要帮助的人提供工厂式学校的管理系统。这是很适合政府和慈善家的领域。"><div><strong>比尔·盖茨对教育的看法错了</strong></div><span>比尔·盖茨在我的计划仍中有一席之地。自由和学习内驱力不适合所有人。我们还需要为所有需要帮助的人提供工厂式学校的管理系统。这是很适合政府和慈善家的领域。</span></a><a class="backlink" href="./2512507437.html" data-title="学校教育的问题有哪些？" data-author="Thoughts Memo" data-votes="24" data-minutes="2" data-excerpt="世界各地的学校制度主要以被动的学校教育为基础，而被动的学校教育源于普鲁士教育模式，也被贬称为教育工厂模式。"><div><strong>学校教育的问题有哪些？</strong></div><span>世界各地的学校制度主要以被动的学校教育为基础，而被动的学校教育源于普鲁士教育模式，也被贬称为教育工厂模式。</span></a><a class="backlink" href="./2493723742.html" data-title="教育部印发 2022 年义务教育新课程标准，有哪些值得关注的变化？" data-author="Thoughts Memo" data-votes="64" data-minutes="9" data-excerpt="教育工厂体系没有培养出一大批开明、自主的人，而是大量培养出缺乏自尊的毕业生"><div><strong>教育部印发 2022 年义务教育新课程标准，有哪些值得关注的变化？</strong></div><span>教育工厂体系没有培养出一大批开明、自主的人，而是大量培养出缺乏自尊的毕业生</span></a><a class="backlink" href="./2407608810.html" data-title="专家认为「中国 90% 的大学都应该进行职业教育，中国并不需要那么多学术型人才」，你如何看待此观点？" data-author="Thoughts Memo" data-votes="17" data-minutes="1" data-excerpt="当教育被视为一个工业过程时，我们可以用教育工厂模式 来代表一个教育系统。许多国家的多数 学校 都采用工厂教育模式。学校教育是大规模的。有大规模的原材料投入：孩子。大量低质量产品产出：受过轻微教育的毕业生。在装配线上，孩子"><div><strong>专家认为「中国 90% 的大学都应该进行职业教育，中国并不需要那么多学术型人才」，你如何看待此观点？</strong></div><span>当教育被视为一个工业过程时，我们可以用教育工厂模式 来代表一个教育系统。许多国家的多数 学校 都采用工厂教育模式。学校教育是大规模的。有大规模的原材料投入：孩子。大量低质量产品产出：受过轻微教育的毕业生。在装配线上，孩子</span></a><a class="backlink" href="./359037513.html" data-title="被动的学校教育" data-author="Thoughts Memo" data-votes="39" data-minutes="2" data-excerpt="世界各地的学校制度主要以被动的学校教育为基础，而被动的学校教育源于普鲁士教育模式，也被贬称为教育工厂模式。"><div><strong>被动的学校教育</strong></div><span>世界各地的学校制度主要以被动的学校教育为基础，而被动的学校教育源于普鲁士教育模式，也被贬称为教育工厂模式。</span></a><a class="backlink" href="./353614809.html" data-title="无语义课标" data-author="Thoughts Memo" data-votes="28" data-minutes="9" data-excerpt="…我有阅读障碍」、「我从来没有语言天赋」、「我很懒」、「我是个拖延症患者」等等。教育工厂体系没有培养出一大批开明、自主的人，而是大量培养出缺乏自尊的毕业生。这种不自信完全是诱导出来的，是没有道理的。它慢慢地呈现出一…"><div><strong>无语义课标</strong></div><span>…我有阅读障碍」、「我从来没有语言天赋」、「我很懒」、「我是个拖延症患者」等等。教育工厂体系没有培养出一大批开明、自主的人，而是大量培养出缺乏自尊的毕业生。这种不自信完全是诱导出来的，是没有道理的。它慢慢地呈现出一…</span></a><a class="backlink" href="./348663583.html" data-title="谬误：学生天生懒惰，不喜欢学习" data-author="Thoughts Memo" data-votes="58" data-minutes="6" data-excerpt="…他对学校很了解。他努力研究一种新的制度，以便更好地评估学校质量。当他听到「破坏的体制」或「工厂式的学校教育」时，他的怒火就会升腾起来。他的理由是，学校体系在不断改进，因此不能被贴上破坏的标签。他表示，现在的学校“比…"><div><strong>谬误：学生天生懒惰，不喜欢学习</strong></div><span>…他对学校很了解。他努力研究一种新的制度，以便更好地评估学校质量。当他听到「破坏的体制」或「工厂式的学校教育」时，他的怒火就会升腾起来。他的理由是，学校体系在不断改进，因此不能被贴上破坏的标签。他表示，现在的学校“比…</span></a><a class="backlink" href="./1483257582.html" data-title="如何评价文章《绩点为王：中国顶尖高校年轻人的囚徒困境》？" data-author="Thoughts Memo" data-votes="123" data-minutes="1" data-excerpt="只不过在批量生产工具人罢了（暴论）"><div><strong>如何评价文章《绩点为王：中国顶尖高校年轻人的囚徒困境》？</strong></div><span>只不过在批量生产工具人罢了（暴论）</span></a><a class="backlink" href="./251148900.html" data-title="普鲁士教育模式" data-author="Thoughts Memo" data-votes="328" data-minutes="2" data-excerpt="…]，而当改革没有到来时，普鲁士体系与纪律、服从、奉承、从众、等级、死板的课程、盲目的记忆、创造力的抑制以及现代教育的其他负面影响相关。由于这些原因，该术语通常与教育工厂模式互换使用。"><div><strong>普鲁士教育模式</strong></div><span>…]，而当改革没有到来时，普鲁士体系与纪律、服从、奉承、从众、等级、死板的课程、盲目的记忆、创造力的抑制以及现代教育的其他负面影响相关。由于这些原因，该术语通常与教育工厂模式互换使用。</span></a><a class="backlink" href="./73367196.html" data-title="22 术语表" data-author="Thoughts Memo" data-votes="20" data-minutes="4" data-excerpt="教育工厂模式——基于大规模生产理念的教育"><div><strong>22 术语表</strong></div><span>教育工厂模式——基于大规模生产理念的教育</span></a></div></details></aside>
+<hr><section data-pagefind-ignore><h2>参考</h2><span id="ref-1">1. 学校 <a href="./614575198.html" target="_blank" rel="noopener noreferrer" data-title="学校" data-author="Thoughts Memo" data-votes="52" data-minutes="2" data-excerpt="学校 是学习的地方。在这本 书 [1]中，我对现代教育中学校的作用提出了严厉的批评。这就是为什么我需要解释，当提到学校的负面影响时，我总是使用含贬义的术语「 学校教育 」，而当提到好坏学校的总体影响时，我只是简单地用「 学校 」一词。 不好的方面 ：我主要批评 …">站内阅读 ↗</a></span><br><span id="ref-2">2. 课程 <a href="./469943493.html" target="_blank" rel="noopener noreferrer" data-title="课标" data-author="Thoughts Memo" data-votes="25" data-minutes="3" data-excerpt="定义 课标 是一个详细的学习计划。对于上学的学生来说， 课标 规定了哪些科目应该学习，以何种顺序学习，以及在什么年龄段学习。 课标 的目标是确定一个好公民应该知道的最低限度的必要知识。例如，在荷兰，小学阶段只设定了 58 个一般目标，学校可以制定自己的 …">站内阅读 ↗</a></span><br><span id="ref-3">3. 教育的录音机模型 <a href="./468808447.html" target="_blank" rel="noopener noreferrer" data-title="教育的录音机模型" data-author="Thoughts Memo" data-votes="10" data-minutes="2" data-excerpt="教育的录音机模型 基于这样的幻梦：教育过程中完美地输入知识，而学生能分毫不差地将其记住，并像录音机一样，在需要的时候完美地「回放」。目光短浅的教育家认为， 课程表 [1]可以优化至完美。这样的课程表可以反映每个孩子应该拥有的最佳知识。他们还认为，…">站内阅读 ↗</a></span><br><span id="ref-4">4. 专家对可汗学院一无所知 <a href="./595868172.html" target="_blank" rel="noopener noreferrer" data-title="专家对可汗学院一无所知" data-author="Thoughts Memo" data-votes="121" data-minutes="10" data-excerpt="教师们活在「鱼缸」里 非学校教育者 [1]非常喜爱 可汗学院 。与此同时，有很多老师对萨尔 · 可汗大批特批。这些批评主要源自老师的 鱼缸视角 [2]。有些所谓的好教师，可能在 学校系统 [3]呆了几十年，也不了解 自由学习 [4]的基本原则，因为学校教育那哈哈镜般的视…">站内阅读 ↗</a></span><br><span id="ref-5">5. 自我导向/自定进度/自学 <a href="./353404375.html" target="_blank" rel="noopener noreferrer" data-title="自我导向/自定进度/自学" data-author="Thoughts Memo" data-votes="199" data-minutes="3" data-excerpt="自学原文： Self-learning - supermemo.guru 自学 就是一个人自己学。自学不需要老师。自学的最好形式是 自我导向 （即基于自己选择的材料和方向）和 自定进度 （即基于自己的最佳学习速度）。自学使人们能够在完全符合 学习的基本规律 [1]的情况下自然地运用 学习内…">站内阅读 ↗</a></span><br><span id="ref-6">6. 自由学习 <a href="./272543239.html" target="_blank" rel="noopener noreferrer" data-title="自由学习" data-author="Thoughts Memo" data-votes="299" data-minutes="4" data-excerpt="自由学习的定义 自由学习 是指所有的选择都由学生自己决定的学习。自由学习通常以 自学 [1]为基础，是 自我指导 [1]和 自我节奏 [1]的学习。在 自由学习 中，没有时间、空间、速度、方法、方向或主题的限制。 自由学习 被定义为与 被动的学校教育 [2]或 直接教学法 [3]截然…">站内阅读 ↗</a></span><br><span id="ref-7">7. 渐进阅读 <a href="https://www.yuque.com/supermemo/wiki/incremental_reading" target="_blank" rel="noopener noreferrer">https://www.yuque.com/supermemo/wiki/incremental_reading</a></span><br><span id="ref-8">8. 格雷：强迫性的学校系统很快就会崩溃 <a href="./1810330645.html" target="_blank" rel="noopener noreferrer" data-title="我有生之年能看到衡水模式在中国消失吗？" data-author="Thoughts Memo" data-votes="44" data-minutes="4" data-excerpt="有人预言美国的强迫性的学校系统很快就会崩溃，我希望中国能走在前头： Gray: Coercive school system will collapse soon格雷：强迫性的学校系统很快就会崩溃Dr Peter Gray believes that the coercive education system in the US will collapse…">站内阅读 ↗</a></span><br><span id="ref-9">9. 学习的乐趣 <a href="./1578551193.html" target="_blank" rel="noopener noreferrer" data-title="普通人怎么才会像打游戏一样爱上学习？" data-author="Thoughts Memo" data-votes="1582" data-minutes="70" data-excerpt="No pleasure, no good learning!以下内容来自我的翻译文集： [文章: 0 目录《我永远不会送我的孩子去学校》] 6.1 教育中的主要问题关于教育的主要问题是认为学习可能会引起不快，而且应该 忍受 [1]这种不快从而学的更多。有无数的教育者认为学校应该像工作一样：它令人不快，但它只是需要去做。在这一章中，我将解释相反的才是对的：…">站内阅读 ↗</a></span><br><span id="ref-10">10. 学习的乐趣 <a href="./602150910.html" target="_blank" rel="noopener noreferrer" data-title="学习的乐趣" data-author="Thoughts Memo" data-votes="1155" data-minutes="80" data-excerpt="0 译者前言叶哥提议我写一个译者按。想了想，我决定写写我最初为什么被这篇文章吸引。 有人说，学习中的痛苦是无法避免的。我也不能否认。因为在从小到大受教育的过程中，我也曾被各种大大小小的作业、考试、论文深深折磨过。但是，内心深处，我还是一直怀…">站内阅读 ↗</a></span></section>
+<hr>
+<div class="column" style="margin: 1em 0; padding: 0.5em 1em; border: 2px solid #999; border-radius: 5px;" data-pagefind-ignore>
+<h2>专栏：学校教育问题</h2>
+<p>该专栏翻译有关记忆，学习，睡眠，创造力，解决问题，脑科学，健康和教育的文章</p>
+</div>
+<hr>
+<p data-pagefind-ignore><a href="./">← 返回目录</a></p>
+</article>
+<footer>
+<p style="color: #999; font-size: 0.85em; text-align: center; margin-top: 2em;">
+本页面由 <a href="https://github.com/L-M-Sherlock/ZhiHuArchive" target="_blank" rel="noopener noreferrer">ZhiHuArchive</a> 渲染，模板参考 <a href="https://github.com/frostming/fxzhihu" target="_blank" rel="noopener noreferrer">FxZhihu</a>。
+</p>
+</footer>
+<script src="https://giscus.app/client.js"
+data-repo="L-M-Sherlock/ZhiHuArchive"
+data-repo-id="MDEwOlJlcG9zaXRvcnkzNDk5NDE0MzM="
+data-category="Announcements"
+data-category-id="DIC_kwDOFNuuuc4Ck92x"
+data-mapping="title"
+data-strict="0"
+data-reactions-enabled="1"
+data-emit-metadata="0"
+data-input-position="top"
+data-theme="preferred_color_scheme"
+data-lang="zh-CN"
+data-loading="lazy"
+crossorigin="anonymous"
+async>
+</script>
+</div></div>
+</body>
+</html>
